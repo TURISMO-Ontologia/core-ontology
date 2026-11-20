@@ -14382,13 +14382,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#closesAt"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#opensAt"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="ca">Interval temporal que defineix un període continu d&apos;obertura, delimitat per una hora d&apos;inici i una hora de finalització, i utilitzat per descriure trams horaris dins d&apos;un dia concret.</rdfs:comment>
