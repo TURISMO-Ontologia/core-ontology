@@ -18,7 +18,7 @@
 
 estur-kos:CertificationType a skos:ConceptScheme ; 
     dct:issued "2026-01-24"^^xsd:date ;
-    dct:modified "2026-01-24"^^xsd:date ;
+    dct:modified "2026-11-27"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -223,3 +223,145 @@ estur-certificationtype:VinoDePago a skos:Concept;
   skos:prefLabel "Viño de pago"@gl ;
   skos:prefLabel "Lursail jakin bateko ardoa"@eu ;
   skos:altLabel "VP"@es.
+
+
+## Gastronomic certification 
+estur-certificationtype:GastronomicCertification a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:prefLabel "Gastronomic certification"@en ;
+  skos:prefLabel "Certificación gastronómica"@es ;
+  skos:prefLabel "Certificació gastronòmica"@ca ;
+  skos:prefLabel "Certificació gastronòmica"@ca-valencia ;
+  skos:prefLabel "Certificación gastronómica"@gl ;
+  skos:prefLabel "Gastronomia-ziurtagiria"@eu .
+
+estur-certificationtype:MichelinGuideCertification a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:GastronomicCertification;
+  skos:prefLabel "Michelin Guide Certification"@en ;
+  skos:prefLabel "Certificación de la Guía Michelín"@es ;
+  skos:prefLabel "Certificació de la Guia Michelin"@ca ;
+  skos:prefLabel "Certificació de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Certificación da Guia Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren ziurtagiria"@eu .
+
+estur-certificationtype:MichelinGuideOneStar a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:MichelinGuideCertification;
+  skos:prefLabel "Michelin Guide One Star"@en ;
+  skos:prefLabel "Una estrella de la Guía Michelín"@es ;
+  skos:prefLabel "Una estrella de la Guia Michelin"@ca ;
+  skos:prefLabel "Una estrela de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Unha estrela da Guía Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren izar bat"@eu .
+
+estur-certificationtype:MichelinGuideTwoStars a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:MichelinGuideCertification;
+  skos:prefLabel "Michelin Guide two stars"@en ;
+  skos:prefLabel "Dos estrellas de la Guía Michelín"@es ;
+  skos:prefLabel "Dues estrelles de la Guia Michelin"@ca ;
+  skos:prefLabel "Dos estreles de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Dúas estrelas da Guía Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren bi izar"@eu .
+
+estur-certificationtype:MichelinGuideThreeStars a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:MichelinGuideCertification;
+  skos:prefLabel "Michelin Guide three stars"@en ;
+  skos:prefLabel "Tres estrellas de la Guía Michelín"@es ;
+  skos:prefLabel "Tres estrelles de la Guia Michelin"@ca ;
+  skos:prefLabel "Tres estreles de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Tres estrelas da Guía Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren hiru izar"@eu .
+
+estur-certificationtype:BibGourmand a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:MichelinGuideCertification;
+  skos:prefLabel "Bib Gourmand"@en ;
+  skos:prefLabel "Bib Gourmand"@es ;
+  skos:prefLabel "Bib Gourmand"@ca ;
+  skos:prefLabel "Bib Gourmand"@ca-valencia ;
+  skos:prefLabel "Bib Gourmand"@gl ;
+  skos:prefLabel "Bib Gourmand"@eu .
+
+estur-certificationtype:MichelinGuideSelectedRestaurant a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:MichelinGuideCertification;
+  skos:prefLabel "Michelin Guide selected restaurant"@en ;
+  skos:prefLabel "Restaurante seleccionado de la Guía Michelín"@es ;
+  skos:prefLabel "Restaurant seleccionat de la Guia Michelin"@ca ;
+  skos:prefLabel "Restaurant seleccionat de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Restaurante seleccionado da Guía Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren jatetxe hautatua"@eu .
+
+estur-certificationtype:RepsolGuideCertification a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:GastronomicCertification;
+  skos:prefLabel "Michelin Guide Certification"@en ;
+  skos:prefLabel "Certificación de la Guía Michelín"@es ;
+  skos:prefLabel "Certificació de la Guia Michelin"@ca ;
+  skos:prefLabel "Certificació de la Guia Michelin"@ca-valencia ;
+  skos:prefLabel "Certificación da Guia Michelin"@gl ;
+  skos:prefLabel "Michelin Gidaren ziurtagiria"@eu .
+
+estur-certificationtype:RepsolGuideOneSun a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide One Sun"@en ;
+  skos:prefLabel "Un sol de la Guía Repsol"@es ;
+  skos:prefLabel "Un sol de la Guia Repsol"@ca ;
+  skos:prefLabel "Un sol de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Un sol da Guia Repsol"@gl ;
+  skos:prefLabel "Repsol Gidaren eguzki bat"@eu .
+
+estur-certificationtype:RepsolGuideTwoSuns a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide two suns"@en ;
+  skos:prefLabel "Dos soles de la Guía Repsol"@es ;
+  skos:prefLabel "Dos sols de la Guia Repsol"@ca ;
+  skos:prefLabel "Dos sols de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Dous soles da Guia Repsol"@gl ;
+  skos:prefLabel "Repsol Gidaren bi eguzki"@eu .
+
+estur-certificationtype:RepsolGuideThreeSuns a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide three suns"@en ;
+  skos:prefLabel "Tres soles de la Guía Repsol"@es ;
+  skos:prefLabel "Tres sols de la Guia Repsol"@ca ;
+  skos:prefLabel "Tres sols de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Tres soles da Guia Repsol"@gl ;
+  skos:prefLabel "Repsol Gidaren hiru eguzki"@eu .
+
+estur-certificationtype:RepsolGuideRecommendedRestaurant a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide recommended restaurant"@en ;
+  skos:prefLabel "Restaurante recomendado de la Guía Repsol"@es ;
+  skos:prefLabel "Restaurant recomanat de la Guia Repsol"@ca ;
+  skos:prefLabel "Restaurant recomanat de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Restaurante recomendado da Guía Repsol"@gl ;
+  skos:prefLabel "Repsol Gidak gomendatutako jatetxea"@eu .
+
+estur-certificationtype:RepsolGuideSolete a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide Solete"@en ;
+  skos:prefLabel "Solete de la Guía Repsol"@es ;
+  skos:prefLabel "Solete de la Guia Repsol"@ca ;
+  skos:prefLabel "Solete de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Solete da Guía Repsol"@gl ;
+  skos:prefLabel "Repsol Gidaren Solete saria"@eu .
+
+estur-certificationtype:RepsolGuideSustainableSun a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:RepsolGuideCertification;
+  skos:prefLabel "Repsol Guide sustainable sun"@en ;
+  skos:prefLabel "Sol Sostenible de la Guía Repsol"@es ;
+  skos:prefLabel "Sol Sostenible de la Guia Repsol"@ca ;
+  skos:prefLabel "Sol Sostenible de la Guia Repsol"@ca-valencia ;
+  skos:prefLabel "Sol Sustentable da Guía Repsol"@gl ;
+  skos:prefLabel "Repsol Gidaren Eguzki Jasangarria"@eu .
+
