@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="3">
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="3">
   <diagram name="fig5-1-tourism-or-related-facility-hierarchy" id="Nn8YjaEfyQuHlfxZx5jk">
     <mxGraphModel dx="2068" dy="2016" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -353,7 +353,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="J2wFFcarXy35znyZ6Uqf" name="fig5-2-accommodation-establishment">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2186" dy="938" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -484,7 +484,7 @@
             <mxPoint x="60" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aHv7fvNCiAlBWrzD75vr-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;skos:Concept&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;lt;&amp;lt;estur-kos:AccommodationRating&amp;gt;&amp;gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="aHv7fvNCiAlBWrzD75vr-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;skos:Concept&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;lt;&amp;lt;estur-kos:AccommodationRatingSystem&amp;gt;&amp;gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="271" x="780" y="240" as="geometry" />
         </mxCell>
         <mxCell id="aHv7fvNCiAlBWrzD75vr-8" edge="1" parent="1" source="TEu0e14STvAw70j_VAjA-7" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aHv7fvNCiAlBWrzD75vr-9" value="">
@@ -508,25 +508,26 @@
     </mxGraphModel>
   </diagram>
   <diagram id="dfX4X3lJ7ZB2CRY3k7fr" name="fig5-3-food-establishment">
-    <mxGraphModel dx="1696" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2133" dy="901" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Food establishment&lt;br&gt;(Establecimiento de restauración" vertex="1">
+        <mxCell id="1xnDM_p9ip8HnYp2jmWk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Food establishment&lt;br&gt;(Establecimiento de restauración)" vertex="1">
           <mxGeometry height="30" width="196" x="394" y="220" as="geometry" />
         </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-2" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-11">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="1xnDM_p9ip8HnYp2jmWk-2" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-11">
+          <mxGeometry relative="1" x="-0.0447" as="geometry">
             <Array as="points">
-              <mxPoint x="433.2" y="320" />
-              <mxPoint x="265" y="320" />
+              <mxPoint x="410" y="284" />
+              <mxPoint x="410" y="320" />
+              <mxPoint x="145" y="320" />
             </Array>
             <mxPoint x="360" y="444" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-3" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="serves cuisine&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;(sirve tipo de cocina)&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.45" as="geometry">
-            <mxPoint x="-115" y="58" as="offset" />
+          <mxGeometry relative="1" x="-0.5158" as="geometry">
+            <mxPoint x="-202" y="50" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-4" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-9" value="x">
@@ -559,45 +560,51 @@
           <mxGeometry height="50" width="280" x="961" y="230" as="geometry" />
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:CuisineType&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="190" x="170" y="440" as="geometry" />
+          <mxGeometry height="50" width="190" x="50" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-12" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.752;exitY=1.011;exitDx=0;exitDy=0;exitPerimeter=0;" target="1xnDM_p9ip8HnYp2jmWk-14" value="">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="1xnDM_p9ip8HnYp2jmWk-12" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-14" value="">
+          <mxGeometry relative="1" x="-0.2783" as="geometry">
             <Array as="points">
-              <mxPoint x="541.4" y="320" />
-              <mxPoint x="745" y="320" />
+              <mxPoint x="570.4" y="310" />
+              <mxPoint x="855" y="310" />
             </Array>
-            <mxPoint x="540" y="300" as="sourcePoint" />
-            <mxPoint x="630" y="247" as="targetPoint" />
+            <mxPoint x="570.4000000000005" y="273.9999999999998" as="sourcePoint" />
+            <mxPoint x="745" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-13" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="menu o&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ptions&amp;nbsp;&lt;br&gt;(opciones de menú)&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.0104" y="-1" as="geometry">
-            <mxPoint x="61" y="59" as="offset" />
+          <mxGeometry relative="1" x="-0.2873" y="-1" as="geometry">
+            <mxPoint x="154" y="59" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:MenuOptions&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="170" x="660" y="440" as="geometry" />
+          <mxGeometry height="50" width="170" x="770" y="440" as="geometry" />
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Price specification&lt;br&gt;(Especificacion de precio)" vertex="1">
           <mxGeometry height="30" width="196" x="-26" y="210" as="geometry" />
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Gastronomic resource&lt;br&gt;(Recurso gastronómico)" vertex="1">
-          <mxGeometry height="30" width="196" x="394" y="450" as="geometry" />
+          <mxGeometry height="50" width="196" x="270" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-17" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-16" value="">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="1xnDM_p9ip8HnYp2jmWk-17" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.3;exitY=1;exitDx=0;exitDy=0;" target="1xnDM_p9ip8HnYp2jmWk-16" value="">
+          <mxGeometry relative="1" x="0.0207" as="geometry">
             <Array as="points">
-              <mxPoint x="492" y="390" />
-              <mxPoint x="492" y="390" />
+              <mxPoint x="450" y="284" />
+              <mxPoint x="450" y="390" />
+              <mxPoint x="368" y="390" />
             </Array>
-            <mxPoint x="610" y="330" as="sourcePoint" />
+            <mxPoint x="450" y="290" as="sourcePoint" />
             <mxPoint x="765" y="503" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-18" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;offers gastronomic resource&lt;br&gt;(ofrece recurso gastronómico)&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.0104" y="-1" as="geometry">
-            <mxPoint x="1" y="14" as="offset" />
+          <mxGeometry relative="1" x="0.0128" y="-1" as="geometry">
+            <mxPoint x="-43" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A08qocKIxNP97rvV4-Bc-6" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;food establishment rating&lt;br&gt;(clasificación del establecimiento de restauración)&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0128" y="-1" as="geometry">
+            <mxPoint x="163" y="-19" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-19" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-15">
@@ -615,6 +622,19 @@
           <mxGeometry relative="1" x="0.5425" y="1" as="geometry">
             <mxPoint x="48" y="4" as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="A08qocKIxNP97rvV4-Bc-1" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="endArrow=classic;html=1;rounded=0;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A08qocKIxNP97rvV4-Bc-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.6" y="390" />
+              <mxPoint x="625.5" y="390" />
+            </Array>
+            <mxPoint x="950" y="444" as="sourcePoint" />
+            <mxPoint x="1190" y="409" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A08qocKIxNP97rvV4-Bc-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=left;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;skos:Concept&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;lt;&amp;lt;estur-kos:FoodEstablishmentRatingSystem&amp;gt;&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="271" x="490" y="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
