@@ -611,7 +611,6 @@ It is possible that this annotation property is taken out in the future from the
     <!-- https://ontologia.segittur.es/turismo/def/core#adversityType -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#adversityType">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
         <rdfs:range>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -2031,6 +2030,34 @@ It is possible that this annotation property is taken out in the future from the
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#hasAlert -->
+
+    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAlert">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
+        <rdfs:range rdf:resource="https://ontologia.segittur.es/turismo/def/core#Alert"/>
+        <rdfs:comment xml:lang="en">A notice concerning an emergency situation or an event of force majeure that affects or may affect the safety of tourists or the normal course of tourist activity at a destination, and which requires the communication of exceptional measures, restrictions or recommendations.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Aviso relativo a unha situación de emerxencia ou a un suceso de forza maior que afecte ou poida afectar a seguridade dos turistas ou o normal desenvolvemento da actividade turística nun destino, e que requira a comunicación de medidas, restricións ou recomendacións de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecti o pugui afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requereixi la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Larrialdi-egoera bati edo ezinbesteko gertaera bati buruzko abisua, helmuga bateko turisten segurtasunari edo turismo-jardueraren ohiko garapenari eragiten diona edo eragin diezaiokeena, eta ezohiko neurriak, murrizketak edo gomendioak komunikatzea eskatzen duena.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
+        <rdfs:label xml:lang="eu">alerta du</rdfs:label>
+        <rdfs:label xml:lang="en">has alert</rdfs:label>
+        <rdfs:label xml:lang="gl">ten alerta</rdfs:label>
+        <rdfs:label xml:lang="es">tiene alerta</rdfs:label>
+        <rdfs:label xml:lang="ca">té alerta</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">té alerta</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+        <estur-annot:tooltip xml:lang="eu">Erregistratu soilik larrialdi-egoeretatik edo ezinbesteko arrazoietatik eratorritako alertak. Zehaztu aplika daitezkeen neurriak edo gomendioak eta, hala badagokio, eraginpeko eremu geografikoa eta indarraldia.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="en">Register only alerts arising from emergency situations or force majeure. Specify the applicable measures or recommendations and, where appropriate, the geographical area affected and the period of validity.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="ca">Registra únicament alertes derivades de situacions d&apos;emergència o força major. Especifica les mesures o recomanacions aplicables i, quan escaigui, l&apos;àmbit geogràfic afectat i el període de vigència.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="es">Registra únicamente alertas derivadas de situaciones de emergencia o fuerza mayor. Especifica las medidas o recomendaciones aplicables y, cuando proceda, el ámbito geográfico afectado y el periodo de vigencia.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="gl">Rexistra unicamente alertas derivadas de situacións de emerxencia ou forza maior. Especifica as medidas ou recomendacións aplicables e, cando proceda, o ámbito xeográfico afectado e o período de vixencia.</estur-annot:tooltip>
+        <estur-annot:tooltip>Registra únicament alertes derivades de situacions d&apos;emergència o força major. Especifica les mesures o recomanacions aplicables i, quan escaiga, l&apos;àmbit geogràfic afectat i el període de vigència.</estur-annot:tooltip>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#hasBeachService -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasBeachService">
@@ -2120,19 +2147,6 @@ It is possible that this annotation property is taken out in the future from the
     <!-- https://ontologia.segittur.es/turismo/def/core#hasDescription -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasDescription">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Certification"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Label"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#OpeningHours"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Promotion"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Schedule"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
         <rdfs:range rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
         <rdfs:comment xml:lang="en">A clear and concise textual explanation of the item, intended to convey its key characteristics.</rdfs:comment>
         <rdfs:comment xml:lang="eu">Elementuaren azalpen argia, haren ezaugarri nagusiak erakusteko helburuarekin.</rdfs:comment>
@@ -2424,35 +2438,6 @@ It is possible that this annotation property is taken out in the future from the
         <rdfs:label xml:lang="es">tiene servicios de río</rdfs:label>
         <rdfs:label xml:lang="ca">té serveis de riu</rdfs:label>
         <rdfs:label xml:lang="ca-valencia">té servicis de riu</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#hasRulesAndTips -->
-
-    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasRulesAndTips">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Route"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-        <rdfs:comment xml:lang="en">A set of principles, standards and recommendations established by a tourism destination with the aim of ensuring a safe, respectful and satisfying experience for tourists, the local community and the environment.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Conjunt de principis, normes i recomanacions que estableix una destinació turística amb l&apos;objectiu de garantir una experiència segura, respectuosa i satisfactòria tant per als turistes com per a la comunitat local i l&apos;entorn.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Conjunt de principis, normes i recomanacions que establix una destinació turística amb l&apos;objectiu de garantir una experiència segura, respectuosa i satisfactòria tant per als turistes com per a la comunitat local i l&apos;entorn.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Conjunto de principios, normas y recomendaciones que establece un destino turístico con el objetivo de garantizar una experiencia segura, respetuosa y satisfactoria tanto para los turistas como para la comunidad local y el entorno.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Conxunto de principios, normas e recomendacións que establece un destino turístico co obxectivo de garantir unha experiencia segura, respectuosa e satisfactoria tanto para os turistas como para a comunidade local e o contorno.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Helmuga turistiko batek ezartzen dituen printzipio, arau eta gomendioen multzoa, turistentzat zein tokiko komunitatearentzat eta ingurunearentzat esperientzia segurua, errespetuzkoa eta gogobetegarria bermatzeko helburuarekin.</rdfs:comment>
-        <rdfs:label xml:lang="eu">arauak eta aholkuak ditu</rdfs:label>
-        <rdfs:label xml:lang="en">has rules and tips</rdfs:label>
-        <rdfs:label xml:lang="gl">ten regras e consellos</rdfs:label>
-        <rdfs:label xml:lang="es">tiene reglas y consejos</rdfs:label>
-        <rdfs:label xml:lang="ca">té regles i consells</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">té regles i consells</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:ObjectProperty>
     
@@ -3225,7 +3210,14 @@ It is possible that this annotation property is taken out in the future from the
     <!-- https://ontologia.segittur.es/turismo/def/core#refPointOfInterest -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Alert"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -4926,6 +4918,50 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#gamification -->
+
+    <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#gamification">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Multimedia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+        <rdfs:comment xml:lang="es">Contenido de gamificación asociado a un recurso multimedia.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Contido de gamificación asociado a un recurso multimedia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Contingut de gamificació associat a un recurs multimèdia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Contingut de gamificació associat a un recurs multimèdia.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Gamification content associated with a multimedia resource.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Multimedia-baliabide bati lotutako gamifikazio-edukia.</rdfs:comment>
+        <rdfs:label xml:lang="ca">Gamificació</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Gamificació</rdfs:label>
+        <rdfs:label xml:lang="es">Gamificación</rdfs:label>
+        <rdfs:label xml:lang="gl">Gamificación</rdfs:label>
+        <rdfs:label xml:lang="en">Gamification</rdfs:label>
+        <rdfs:label xml:lang="eu">Gamifikazio</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#gpx -->
+
+    <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#gpx">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Multimedia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+        <rdfs:comment xml:lang="es">Contenido geográfico en GPX asociado a un recurso multimedia.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Contido xeográfico en GPX asociado a un recurso multimedia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Contingut geogràfic en GPX associat a un recurs multimèdia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Contingut geogràfic en GPX associat a un recurs multimèdia.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Geographical GPX content associated with a multimedia resource.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Multimedia-baliabide bati lotutako GPX formatuko eduki geografikoa.</rdfs:comment>
+        <rdfs:label xml:lang="ca">GPX</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">GPX</rdfs:label>
+        <rdfs:label xml:lang="en">GPX</rdfs:label>
+        <rdfs:label xml:lang="es">GPX</rdfs:label>
+        <rdfs:label xml:lang="eu">GPX</rdfs:label>
+        <rdfs:label xml:lang="gl">GPX</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#highestAltitude -->
 
     <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#highestAltitude">
@@ -5464,17 +5500,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#name -->
 
     <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#name">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Keyword"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Place"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Promotion"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
         <rdfs:comment xml:lang="ca">Denominació oficial o comunament acceptada utilitzada per identificar una organització, esdeveniment, servei o punt d&apos;interès turístic.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Denominació oficial o comunament acceptada utilitzada per identificar una organització, esdeveniment, servici o punt d&apos;interès turístic.</rdfs:comment>
@@ -5870,50 +5895,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">PDF</rdfs:label>
         <rdfs:label xml:lang="eu">PDF</rdfs:label>
         <rdfs:label xml:lang="gl">PDF</rdfs:label>
-        <rdfs:label>PDF</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">PDF</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:DatatypeProperty>
     
-    <!-- https://ontologia.segittur.es/turismo/def/core#gpx -->
-
-    <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#gpx">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Multimedia"/>
-        <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-        <rdfs:comment xml:lang="es">Contenido geográfico en GPX asociado a un recurso multimedia.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Contido xeográfico en GPX asociado a un recurso multimedia.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Contingut geogràfic en GPX associat a un recurs multimèdia.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Contingut geogràfic en GPX associat a un recurs multimèdia.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Multimedia-baliabide bati lotutako GPX formatuko eduki geografikoa.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Geographical GPX content associated with a multimedia resource.</rdfs:comment>
-        <rdfs:label xml:lang="ca">GPX</rdfs:label>
-        <rdfs:label xml:lang="en">GPX</rdfs:label>
-        <rdfs:label xml:lang="es">GPX</rdfs:label>
-        <rdfs:label xml:lang="eu">GPX</rdfs:label>
-        <rdfs:label xml:lang="gl">GPX</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">GPX</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:DatatypeProperty>
-    
-
-<!-- https://ontologia.segittur.es/turismo/def/core#gamification -->
-
-    <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#gamification">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Multimedia"/>
-        <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-        <rdfs:comment xml:lang="es">Contenido de gamificación asociado a un recurso multimedia.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Contido de gamificación asociado a un recurso multimedia.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Contingut de gamificació associat a un recurs multimèdia.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Contingut de gamificació associat a un recurs multimèdia.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Multimedia-baliabide bati lotutako gamifikazio-edukia.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Gamification content associated with a multimedia resource.</rdfs:comment>
-        <rdfs:label xml:lang="ca">Gamificació</rdfs:label>
-        <rdfs:label xml:lang="en">Gamification</rdfs:label>
-        <rdfs:label xml:lang="es">Gamificación</rdfs:label>
-        <rdfs:label xml:lang="eu">Gamifikazio</rdfs:label>
-        <rdfs:label xml:lang="gl">Gamificación</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Gamificació</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:DatatypeProperty>
 
 
     <!-- https://ontologia.segittur.es/turismo/def/core#petAdmissionDeposit -->
@@ -6819,15 +6804,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#validFrom -->
 
     <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#validFrom">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Certification"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#OpeningHours"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
         <rdfs:comment xml:lang="ca">Inici del període de validesa de la certificació, horari d&apos;obertura, regla o consell.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Inici del període de validesa de la certificació, horari d&apos;obertura, regla o consell.</rdfs:comment>
@@ -6851,15 +6827,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#validThrough -->
 
     <owl:DatatypeProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#validThrough">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Certification"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#OpeningHours"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
         <rdfs:comment xml:lang="en">End of the validity period of the certification, opening hours, rule or tip.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Fi del període de validesa de la certificació, horari d&apos;obertura, regla o consell.</rdfs:comment>
@@ -6933,10 +6900,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="es">Web utilizada como punto de contacto</rdfs:comment>
         <rdfs:comment xml:lang="eu">harremanetarako puntu gisa erabilitako webgunea.</rdfs:comment>
         <rdfs:comment xml:lang="ca">web utilitzada com a punt de contacte.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">web utilizada como punto de contacto.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">web utilitzada com a punt de contacte.</rdfs:comment>
-        <rdfs:label xml:lang="ca-valencia">web</rdfs:label>
+        <rdfs:comment xml:lang="gl">web utilizada como punto de contacto.</rdfs:comment>
         <rdfs:label xml:lang="ca">web</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">web</rdfs:label>
         <rdfs:label xml:lang="en">web</rdfs:label>
         <rdfs:label xml:lang="es">web</rdfs:label>
         <rdfs:label xml:lang="eu">web</rdfs:label>
@@ -7315,27 +7282,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/def/core#Advice -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Advice">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-        <rdfs:comment xml:lang="en">Communication to the user of advice and good practices.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Comunicació a l&apos;usuari de consells i bones pràctiques.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Comunicació a l&apos;usuari de consells i bones pràctiques.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Comunicación al usuario de consejos y buenas prácticas.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Comunicación ao usuario de consellos e boas prácticas.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Erabiltzaileari aholkuak eta jardunbide egokiak jakinaraztea.</rdfs:comment>
-        <rdfs:label xml:lang="en">Advice</rdfs:label>
-        <rdfs:label xml:lang="eu">Gomendioa</rdfs:label>
-        <rdfs:label xml:lang="ca">Recomanació</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Recomanació</rdfs:label>
-        <rdfs:label xml:lang="es">Recomendación</rdfs:label>
-        <rdfs:label xml:lang="gl">Recomendación</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/def/core#AgrotourismExperience -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#AgrotourismExperience">
@@ -7505,6 +7451,79 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="gl">Alcázar</rdfs:label>
         <rdfs:label xml:lang="eu">Alkazarra</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#Alert -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Alert">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#adversityType"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Place"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#name"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#validFrom"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#validThrough"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A notice concerning an emergency situation or an event of force majeure that affects or may affect the safety of tourists or the normal course of tourist activity at a destination, and which requires the communication of exceptional measures, restrictions or recommendations.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Aviso relativo a unha situación de emerxencia ou a un suceso de forza maior que afecte ou poida afectar a seguridade dos turistas ou o normal desenvolvemento da actividade turística nun destino, e que requira a comunicación de medidas, restricións ou recomendacións de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecti o pugui afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requereixi la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Larrialdi-egoera bati edo ezinbesteko gertaera bati buruzko abisua, helmuga bateko turisten segurtasunari edo turismo-jardueraren ohiko garapenari eragiten diona edo eragin diezaiokeena, eta ezohiko neurriak, murrizketak edo gomendioak komunikatzea eskatzen duena.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
+        <rdfs:label xml:lang="eu">Abisu</rdfs:label>
+        <rdfs:label xml:lang="en">Alert</rdfs:label>
+        <rdfs:label xml:lang="ca">Alerta</rdfs:label>
+        <rdfs:label xml:lang="es">Alerta</rdfs:label>
+        <rdfs:label xml:lang="gl">Alerta</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Alerta</rdfs:label>
+        <estur-annot:tooltip xml:lang="eu">Erregistratu soilik larrialdi-egoeretatik edo ezinbesteko arrazoietatik eratorritako alertak. Zehaztu aplika daitezkeen neurriak edo gomendioak eta, hala badagokio, eraginpeko eremu geografikoa eta indarraldia.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="en">Register only alerts arising from emergency situations or force majeure. Specify the applicable measures or recommendations and, where appropriate, the geographical area affected and the period of validity.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="ca">Registra únicament alertes derivades de situacions d&apos;emergència o força major. Especifica les mesures o recomanacions aplicables i, quan escaigui, l&apos;àmbit geogràfic afectat i el període de vigència.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="es">Registra únicamente alertas derivadas de situaciones de emergencia o fuerza mayor. Especifica las medidas o recomendaciones aplicables y, cuando proceda, el ámbito geográfico afectado y el periodo de vigencia.</estur-annot:tooltip>
+        <estur-annot:tooltip xml:lang="gl">Rexistra unicamente alertas derivadas de situacións de emerxencia ou forza maior. Especifica as medidas ou recomendacións aplicables e, cando proceda, o ámbito xeográfico afectado e o período de vixencia.</estur-annot:tooltip>
+        <estur-annot:tooltip>Registra únicament alertes derivades de situacions d&apos;emergència o força major. Especifica les mesures o recomanacions aplicables i, quan escaiga, l&apos;àmbit geogràfic afectat i el període de vigència.</estur-annot:tooltip>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
     </owl:Class>
     
 
@@ -8900,12 +8919,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#web"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#email"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
             </owl:Restriction>
@@ -8920,6 +8933,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#telephone"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#web"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -11501,7 +11520,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#pdf"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#gamification"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -11513,7 +11532,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#gamification"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#pdf"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -13296,12 +13315,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasRulesAndTips"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#locomotionMode"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
@@ -13431,94 +13444,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">Ruta</rdfs:label>
         <rdfs:label xml:lang="gl">Ruta</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#Rule -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Rule">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
-        <rdfs:comment xml:lang="eu">Jokabidea, ekintza bat behar bezala egitea edo jarduera bat behar bezala garatzea bideratzeko ezartzen den printzipioa.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Principi que s&apos;imposa per dirigir la conducta, la realització correcta d&apos;una acció o el desenvolupament correcte d&apos;una activitat.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Principi que s&apos;imposa per dirigir la conducta, la realització correcta d&apos;una acció o el desenvolupament correcte d&apos;una activitat.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Principio que se impone para dirigir la conducta, la correcta realización de una acción o el correcto desarrollo de una actividad.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Principio que se impón para dirixir a conduta, a correcta realización dunha acción ou o correcto desenvolvemento dunha actividade.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Principle that is imposed to direct behavior, the correct performance of an action or the correct development of an activity.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Araua</rdfs:label>
-        <rdfs:label xml:lang="ca">Regla</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Regla</rdfs:label>
-        <rdfs:label xml:lang="es">Regla</rdfs:label>
-        <rdfs:label xml:lang="gl">Regra</rdfs:label>
-        <rdfs:label xml:lang="en">Rule</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#RulesAndTips -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#RulesAndTips">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#adversityType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
-                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
-                <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#name"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#name"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#validFrom"/>
-                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#validThrough"/>
-                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">A set of principles, standards and recommendations established by a tourism destination with the aim of ensuring a safe, respectful and satisfying experience for tourists, the local community and the environment.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Conjunt de principis, normes i recomanacions que estableix una destinació turística amb l&apos;objectiu de garantir una experiència segura, respectuosa i satisfactòria tant per als turistes com per a la comunitat local i l&apos;entorn.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Conjunt de principis, normes i recomanacions que establix una destinació turística amb l&apos;objectiu de garantir una experiència segura, respectuosa i satisfactòria tant per als turistes com per a la comunitat local i l&apos;entorn.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Conjunto de principios, normas y recomendaciones que establece un destino turístico con el objetivo de garantizar una experiencia segura, respetuosa y satisfactoria tanto para los turistas como para la comunidad local y el entorno.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Conxunto de principios, normas e recomendacións que establece un destino turístico co obxectivo de garantir unha experiencia segura, respectuosa e satisfactoria tanto para os turistas como para a comunidade local e o contorno.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Helmuga turistiko batek ezartzen dituen printzipio, arau eta gomendioen multzoa, turistentzat zein tokiko komunitatearentzat eta ingurunearentzat esperientzia segurua, errespetuzkoa eta gogobetegarria bermatzeko helburuarekin.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Arauak eta aholkuak</rdfs:label>
-        <rdfs:label xml:lang="es">Reglas y consejos</rdfs:label>
-        <rdfs:label xml:lang="ca">Regles i consells</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Regles i consells</rdfs:label>
-        <rdfs:label xml:lang="gl">Regras e consellos</rdfs:label>
-        <rdfs:label xml:lang="en">Rules and tips</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
     </owl:Class>
     
 
@@ -14695,8 +14620,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasRulesAndTips"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#RulesAndTips"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAlert"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Alert"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
