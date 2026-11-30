@@ -1,6 +1,6 @@
 <mxfile host="Electron" pages="5">
-  <diagram name="fig1-1-general-tourism-entity-hierarchy" id="jVrTnlClCYGp7qtO65k2">
-    <mxGraphModel dx="869" dy="1762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="fig1-1-tourism-entity-hierarchy" id="jVrTnlClCYGp7qtO65k2">
+    <mxGraphModel dx="1006" dy="1856" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="EIYfKzSaZLtxbz_NE5ZB-0" />
         <mxCell id="EIYfKzSaZLtxbz_NE5ZB-1" parent="EIYfKzSaZLtxbz_NE5ZB-0" />
@@ -99,8 +99,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="fig1-2-general-tourism-entity-classes" id="eAOqJ0BXf-P5dzee3z8q">
-    <mxGraphModel dx="869" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <diagram name="fig1-2-tourism-entity-classes" id="eAOqJ0BXf-P5dzee3z8q">
+    <mxGraphModel dx="1212" dy="828" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -331,8 +331,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="fig1-3-general-tourism-entity-classes" id="hgzUDmLVi7MU_vW7gotj">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <diagram name="fig1-3-tourism-entity-classes" id="hgzUDmLVi7MU_vW7gotj">
+    <mxGraphModel dx="1341" dy="916" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="7jw0QeUOmdHhHlZSSN_B-0" />
         <mxCell id="7jw0QeUOmdHhHlZSSN_B-1" parent="7jw0QeUOmdHhHlZSSN_B-0" />
@@ -470,8 +470,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="fig1-4-general-tourism-entity-classes" id="tR4M8brZseG4_dWcsxDB">
-    <mxGraphModel dx="966" dy="659" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <diagram name="fig1-4-tourism-entity-classes" id="tR4M8brZseG4_dWcsxDB">
+    <mxGraphModel dx="1006" dy="687" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="MTnwAurSu9pCzluyi6Bo-0" />
         <mxCell id="MTnwAurSu9pCzluyi6Bo-1" parent="MTnwAurSu9pCzluyi6Bo-0" />
@@ -569,7 +569,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="4WYYZu2Csjev0PbyBfJa" name="fig1-5-tourism-entity-with-data-properties">
-    <mxGraphModel dx="179" dy="687" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
