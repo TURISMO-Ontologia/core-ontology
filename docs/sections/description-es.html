@@ -215,7 +215,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <h4>3.3.6. Evento</h4>
 <p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>, y un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
   
-<p><center><img src="images/fig7-Event-event-with-relations-dp.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 8.1. La clase Evento, sus propiedades y relaciones.</figcaption></center></p> 
+<p><center><img src="images/fig8-1-event.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 8.1. La clase Evento, sus propiedades y relaciones.</figcaption></center></p> 
 
 <p>Las principales propiedades que describen a los eventos son <a href="#saleStartDate">fecha de comienzo de la venta</a>, <a href="#saleEndDate">fecha de fin de la venta</a>, si es un <a href="#outdoorEvent">evento al aire libre</a>, si tiene <a href="#numberedSeats">entradas numeradas</a> y cuál es la <a href="#maximumAttendeeCapacity">capacidad máxima de asistentes</a>.</p>
     
@@ -226,18 +226,13 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <p>Finalmente, un Evento puede ser parte de otro o contener otros eventos. Esto se modela con las relaciones <a href="#hasSuperEvent">tiene superevento</a> y <a href="#hasSubEvent">tiene subevento</a>. Y tiene una <a href="#Schedule">Programación</a> asociada, donde se dan diversas indicaciones sobre el momento en el que ocurre.</p>
 
 <h4>3.3.7. Servicio Público</h4>
-<p>Un servicio público puede ser de varios tipos tal como se ilustra en la Figura 20.</p>
- 
-<p><center><img src="images/fig10-PublicService.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 20. La clase Servicio público</figcaption></center></p> 
-
-<h4>Infraestructura de transporte</h4>
-<p>Existen varios tipos de Infraestructura de transporte. Algunos están ejemplificados en la Figura 21 tales como Aeropuerto, Sistema de bicicleta compartidas, Aparcamiento, Carril bici, Parada de transporte público o Estación de tren.</p>
-
-<p><center><img src="images/fig12-TransportInfrastructure.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 21. La clase Infraestructura de transporte</figcaption></center></p> 
-
-<p>La Infraestructura de transporte ofrece servicio adicional de la infraestructura de transporte que es una lista normalizada de valores (por ejemplo, “Parking”). Asimismo, el Aparcamiento ofrece servicio adicional del aparcamiento. La Parada de transporte público tiene un tipo de estación.</p> 
+<p>Un <a href="#PublicService">Servicio público</a> es una actividad o función proporcionada por la administración pública con el propósito de satisfacer las necesidades básicas de la sociedad y promover el bienestar común (por ejemplo, <a href="#PoliceStation">Comisarías de policía</a>, <a href="#PublicHospital">Hospitales públicos</a>, etc.). Puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
     
-<p>Tanto el Aparcamiento como el Sistema de bicicleta compartidas tiene especificación del precio.</p> 
+<p>Esta clase no tiene muchas propieades o relaciones específicas (únicamente <a href="#additionalClassification">clasificación adicional</a> y <a href="#hasAcknowledgement">tiene reconocimiento</a>). Ambas han sido ya utilizadas en otras clases que han sido descritas en esta documentación. Además de estas propiedades y relaciones, hereda las propiedas y relaciones aplicables a <a href="#TourismEntity">Entidad turística</a> y <a href="#Place">Lugar</a>.</p>
+    
+<p>La Figura 9.1 muestra esta clase con sus subclases, indicando algunas propiedades y relaciones específicas en algunas de ellas (concretamente en las que tienen que ver con puestos de información turística, donde se especifica el <a href="#availableLanguage">idioma disponible</a> y en las instalaciones deportivas, donde se pueden especificar los <a href="#hasAdditionalSportFacilityService">servicios adicionales de instalaciones deportivas</a>).</p>
+
+<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p> 
 
 <h4>3.3.8. Propuesta especial</h4>
 <p>Las relaciones de la clase Oferta especial pueden verse en la Figura 22.</p> 
