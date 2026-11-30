@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="3">
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="3">
   <diagram name="&lt;&lt;old&gt;&gt;tourism-service-original" id="JmaWduUsX43SKmoXSJPZ">
     <mxGraphModel dx="869" dy="1762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -105,7 +105,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="fig3-1-tourism-service-hierarchy" id="Nn8YjaEfyQuHlfxZx5jk">
-    <mxGraphModel dx="1696" dy="1762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1833" dy="1856" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="TK3qZutq_bcLfkljU9on-0" />
         <mxCell id="TK3qZutq_bcLfkljU9on-1" parent="TK3qZutq_bcLfkljU9on-0" />
@@ -124,9 +124,9 @@
         <mxCell id="TK3qZutq_bcLfkljU9on-6" parent="TK3qZutq_bcLfkljU9on-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Destination experience (Experiencia en destino)" vertex="1">
           <mxGeometry height="30" width="150" x="306" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="TK3qZutq_bcLfkljU9on-7" edge="1" parent="TK3qZutq_bcLfkljU9on-1" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" value="">
+        <mxCell id="TK3qZutq_bcLfkljU9on-7" edge="1" parent="TK3qZutq_bcLfkljU9on-1" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="eV9n5Eihyi_PIkfT5Cl_-1" value="">
           <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="420" y="68" as="sourcePoint" />
+            <mxPoint x="417" y="68" as="sourcePoint" />
             <mxPoint x="420" y="-20" as="targetPoint" />
           </mxGeometry>
         </mxCell>
