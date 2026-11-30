@@ -10,12 +10,12 @@
     
 <p>La Figura 1.1 muestra la jerarquía de <a href="#TourismEntity">Entidad turística</a> con sus subclases.</p>
 
-<p><center><img src="images/fig1-1-general-tourism-entity-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>
+<p><center><img src="images/fig1-1-tourism-entity-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.1. Clase Entidad Turística y sus subclases.</figcaption></center></p> 
     
 <p>Las relaciones entre las subclases de la <a href="#TourismEntity">Entidad turística</a> se presentan en las Figuras 1.2, 1.3 y 1.4.</p>
    
-<p><center><img src="images/fig1-2-general-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
+<p><center><img src="images/fig1-2-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servicio turístico, Organización turística, Recurso turístico, Destino turístico e Instalación turística o vinculada.</figcaption></center></p> 
 
 <p>La Figura 1.2 ilustra varias de las subclases de <a href="#TourismEntity">Entidad turística</a> y las principales relaciones entre ellas: <a href="#TourismService">Servicio turístico</a>, <a href="#TourismOrganization">Organización turística</a>, <a href="#TourismResource">Recurso turístico</a>, <a href="#TourismDestination">Destino turístico</a> e <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>.</p>  
@@ -34,7 +34,7 @@ Figura 1.2. Relaciones entre las clases Entidad turística y sus subclases Servi
 
 <p>La Figura 1.3 ilustra algunas otras subclases más particulares de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#Event">Evento</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>. Se mantienen en la figura algunas de las subclases anteriores, para mostrar algunas de sus relaciones principales con las mismas. </p> 
     
-<p><center><img src="images/fig1-3-general-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
+<p><center><img src="images/fig1-3-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.3. Relaciones entre la clase Entidad turística y sus subclases Evento, Servicio público e Infraestructura de transporte.</figcaption></center></p> 
     
 <p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Asimismo, un <a href="#TourismService">Servicio turístico</a> puede tener uno o varios <a href="#relatedEvent">eventos relacionados</a>. Un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
@@ -45,10 +45,16 @@ Figura 1.3. Relaciones entre la clase Entidad turística y sus subclases Evento,
     
 <p>Finalmente, la Figura 1.4 ilustra la subclase <a href="#SpecialOffer">Propuesta especial</a> y sus relaciones con otras subclases de la clase <a href="#TourismEntity">Entidad turística</a>.</p>
    
-<p><center><img src="images/fig1-4-general-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
+<p><center><img src="images/fig1-4-tourism-entity-classes.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.4. Relaciones entre la clase Entidad turística, su subclase Propuesta especial y algunas otras de sus subclases.</figcaption></center></p> 
    
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
+    
+<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.4.
+    
+<p><center><img src="images/fig1-5-tourism-entity-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>
+Figura 1.5. Propiedades y relaciones de la clase Entidad turística.</figcaption></center></p> 
+
     
 <h4>3.1.2. Lugar</h4>
     
@@ -231,21 +237,14 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Tanto el Aparcamiento como el Sistema de bicicleta compartidas tiene especificación del precio.</p> 
 
-<h4>3.3.8. Oferta especial</h4>
+<h4>3.3.8. Propuesta especial</h4>
 <p>Las relaciones de la clase Oferta especial pueden verse en la Figura 22.</p> 
 
 <p><center><img src="images/fig11-SpecialOffer.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 22. La clase Oferta especial</figcaption></center></p>
 
 <p>La Oferta especial tiene especificación del precio, unidad de viaje, y tiene programación de la oferta. También puede corresponder a un tipo de turista el cual es una lista normalizada de valores.</p>
     
-<h4>3.3.9. Lugar</h4>
-<p>La Figura 23 ilustra las relaciones de la clase Lugar.</p>
- 
-<p><center><img src="images/fig6-Place-place-with-relation.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 23. La clase Lugar y sus relaciones</figcaption></center></p>
-
-<p>Un Lugar está relacionado con una Entidad turística. El Lugar tiene horario de apertura, tiene punto de contacto  y tiene información adicional.</p> 
-    
-<h4>3.3.10. Entidad turística</h4> 
+<h4>3.3.9. Entidad turística</h4> 
 <p>La Entidad turística tiene relaciones con varias clases de identificación del negocio tal como se ilustra en la Figura 24.</p>
  
 <p><center><img src="images/fig1-General-tourism-entity-identifying-business-classes.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 24. Relación de Entidad turística con clases de identificación del negocio</figcaption></center></p>
