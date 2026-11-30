@@ -189,22 +189,15 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <p>Con respecto al <a href="#FoodEstablishment">Establecimiento de restauración</a>, también tiene una serie de propiedades o atributos (<a href="#averagePricePerPerson">precio medio por persona</a>), y relaciones cuyos valores son otras instancias (<a href="#hasPriceSpecification">especificación de precio</a> y <a href="#offersGastronomicResource">ofrece recurso gastronómico</a>) o listas normalizadas de valores: <a href="#hasPriceClass">gama de precios</a>, <a href="#servesCuisine">sirve tipo de cocina</a>, <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a>, <a href="#menuOptions">opciones de menú</a> y <a href="#offersAdditionalFoodEstablishmentService">ofrece servicio adicional de establecimiento de restauración</a>.</p>
 
 <h4>3.3.4. Recurso turístico</h4>
-<p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. Un <a href="#TourismResource">Recurso turístico</a> puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
-<p>Un Recurso turístico puede ser un Recurso gastronómico, Recursos histórico o cultural, Recursos natural o una Ruta tal como puede verse en la Figura 15.</p>
- 
-<p><center><img src="images/fig8-TourismResource-tourism-resource.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 15. <p>La clase Recurso turístico</figcaption></center></p> 
+<p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. La jerarquía de clases principal, así como los atributos principales, se presentan en la figura 6.1.</p>
 
-<p>Un recurso turístico tiene reconocimiento y puede tener un perfil en redes sociales. El recurso puede tener además un canal de reserva.</p>
+<p><center><img src="images/fig6-1-tourism-resource-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 6.1. La clase Recurso turístico y su jerarquía de subclases, propiedades y relaciones principales.</figcaption></center></p> 
     
-<p>En la Figura 16 se presentan los atributos de la clase principal y los atributos y relaciones de sus subclases.</p>
- 
-<p><center><img src="images/fig8-TourismResource-tourism-resource-with-datatype-properties.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 16. La clase Recurso turístico y sus subclases con atributos y relaciones</figcaption></center></p> 
-
-<p>Las clases Recurso hisórico o cultural, Recurso natural y Ruta tienen un método de pago, una unidad de viaje,  y ofrece un servicio adicional de recurso turístico. En particular, el Recurso hisórico o cultural ofrece servicio adicional del recurso histórico o cultural.</p> 
+<p>Es importante destacar que, excepto la clase <a href="#GastronomicResource">Recurso gastronómico</a>, todas las demás son también subclases de la clase <a href="#Place">Lugar</a>, por lo que serán aplicables todas las propiedades de esta clase, como por ejemplo las que se muestran en la figura: <a href="#hasOpeningHours">tiene horario de apertura</a>, <a href="#hasLocation">tiene localización</a> y <a href="#hasContactPoint">tiene punto de contacto</a>. En este último caso, para las tres subclases correspondientes se establece en un máximo de uno el <a href="#BookingChannel">Canal de reservas</a>.</p>
     
-<p>La conceptualización de la Ruta se ilustra en la Figura 17.</p>
- 
-<p><center><img src="images/fig8-TourismResource-route.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 17. La clase Ruta</figcaption></center></p> 
+<p>En la figura también se muestra que estas tres clases tienen propiedades específicas que no son aplicables a <a href="#GastronomicResource">Recurso gastronómico</a>: <a href="#travelUnit">unidad de viaje</a>, <a href="#touristType">tipo de turista</a> y <a href="#paymentMethod">método de pago</a>.</p>
+    
+<p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases.</p>
 
 <h4>3.3.5. Destino turístico</h4>
 <p>Un Destino turístico tiene varias relaciones como se ilustra en la Figura 18.</p>

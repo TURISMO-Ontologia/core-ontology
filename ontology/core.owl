@@ -2038,9 +2038,9 @@ It is possible that this annotation property is taken out in the future from the
         <rdfs:comment xml:lang="en">A notice concerning an emergency situation or an event of force majeure that affects or may affect the safety of tourists or the normal course of tourist activity at a destination, and which requires the communication of exceptional measures, restrictions or recommendations.</rdfs:comment>
         <rdfs:comment xml:lang="es">Aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Aviso relativo a unha situación de emerxencia ou a un suceso de forza maior que afecte ou poida afectar a seguridade dos turistas ou o normal desenvolvemento da actividade turística nun destino, e que requira a comunicación de medidas, restricións ou recomendacións de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecti o pugui afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requereixi la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="eu">Larrialdi-egoera bati edo ezinbesteko gertaera bati buruzko abisua, helmuga bateko turisten segurtasunari edo turismo-jardueraren ohiko garapenari eragiten diona edo eragin diezaiokeena, eta ezohiko neurriak, murrizketak edo gomendioak komunikatzea eskatzen duena.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:label xml:lang="eu">alerta du</rdfs:label>
         <rdfs:label xml:lang="en">has alert</rdfs:label>
         <rdfs:label xml:lang="gl">ten alerta</rdfs:label>
@@ -5891,11 +5891,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="eu">Multimedia-baliabide bati lotutako testu-edukia.</rdfs:comment>
         <rdfs:comment xml:lang="en">Textual content associated with a multimedia resource.</rdfs:comment>
         <rdfs:label xml:lang="ca">PDF</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">PDF</rdfs:label>
         <rdfs:label xml:lang="en">PDF</rdfs:label>
         <rdfs:label xml:lang="es">PDF</rdfs:label>
         <rdfs:label xml:lang="eu">PDF</rdfs:label>
         <rdfs:label xml:lang="gl">PDF</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">PDF</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:DatatypeProperty>
     
@@ -7508,15 +7508,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="en">A notice concerning an emergency situation or an event of force majeure that affects or may affect the safety of tourists or the normal course of tourist activity at a destination, and which requires the communication of exceptional measures, restrictions or recommendations.</rdfs:comment>
         <rdfs:comment xml:lang="es">Aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Aviso relativo a unha situación de emerxencia ou a un suceso de forza maior que afecte ou poida afectar a seguridade dos turistas ou o normal desenvolvemento da actividade turística nun destino, e que requira a comunicación de medidas, restricións ou recomendacións de carácter excepcional.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecti o pugui afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requereixi la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:comment xml:lang="eu">Larrialdi-egoera bati edo ezinbesteko gertaera bati buruzko abisua, helmuga bateko turisten segurtasunari edo turismo-jardueraren ohiko garapenari eragiten diona edo eragin diezaiokeena, eta ezohiko neurriak, murrizketak edo gomendioak komunikatzea eskatzen duena.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Avís relatiu a una situació d&apos;emergència o a un succés de força major que afecte o puga afectar la seguretat dels turistes o el desenvolupament normal de l&apos;activitat turística en una destinació, i que requerisca la comunicació de mesures, restriccions o recomanacions de caràcter excepcional.</rdfs:comment>
         <rdfs:label xml:lang="eu">Abisu</rdfs:label>
         <rdfs:label xml:lang="en">Alert</rdfs:label>
         <rdfs:label xml:lang="ca">Alerta</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Alerta</rdfs:label>
         <rdfs:label xml:lang="es">Alerta</rdfs:label>
         <rdfs:label xml:lang="gl">Alerta</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Alerta</rdfs:label>
         <estur-annot:tooltip xml:lang="eu">Erregistratu soilik larrialdi-egoeretatik edo ezinbesteko arrazoietatik eratorritako alertak. Zehaztu aplika daitezkeen neurriak edo gomendioak eta, hala badagokio, eraginpeko eremu geografikoa eta indarraldia.</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Register only alerts arising from emergency situations or force majeure. Specify the applicable measures or recommendations and, where appropriate, the geographical area affected and the period of validity.</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="ca">Registra únicament alertes derivades de situacions d&apos;emergència o força major. Especifica les mesures o recomanacions aplicables i, quan escaigui, l&apos;àmbit geogràfic afectat i el període de vigència.</estur-annot:tooltip>
@@ -10487,36 +10487,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#paymentMethod"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#touristType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#travelUnit"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
             </owl:Restriction>
@@ -11668,36 +11638,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#NaturalResource">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#Place"/>
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismResource"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#paymentMethod"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#touristType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#travelUnit"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#maximumAttendeeCapacity"/>
@@ -13309,37 +13249,13 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismResourceService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#locomotionMode"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#paymentMethod"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#touristType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#trailType"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#travelUnit"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -15019,20 +14935,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasLocation"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Location"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasMultimedia"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Multimedia"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -15051,12 +14955,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#paymentMethod"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
