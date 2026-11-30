@@ -43,7 +43,7 @@
             <mxPoint x="27" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="FgEbLr8Wk-2dR1j9gQMw-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Social media profile&lt;br&gt;(perfil de redes sociales)" vertex="1">
+        <mxCell id="FgEbLr8Wk-2dR1j9gQMw-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Social media profile&lt;br&gt;(Perfil en redes sociales)" vertex="1">
           <mxGeometry height="40" width="180" x="65" y="260" as="geometry" />
         </mxCell>
         <mxCell id="FgEbLr8Wk-2dR1j9gQMw-12" edge="1" parent="1" source="FgEbLr8Wk-2dR1j9gQMw-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FgEbLr8Wk-2dR1j9gQMw-1">
@@ -113,7 +113,7 @@
             <mxPoint x="670" y="362" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="EtiH8W7sSrHSjF9dSYs--5" connectable="0" parent="EtiH8W7sSrHSjF9dSYs--4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism destination&lt;br&gt;(destino turístico relacionado)" vertex="1">
+        <mxCell id="EtiH8W7sSrHSjF9dSYs--5" connectable="0" parent="EtiH8W7sSrHSjF9dSYs--4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism destination&lt;br&gt;(destino turístico asociado)" vertex="1">
           <mxGeometry relative="1" x="0.6308" y="-1" as="geometry">
             <mxPoint x="-16" y="41" as="offset" />
           </mxGeometry>

@@ -41,7 +41,7 @@
         <mxCell id="AaxtExWeeUEQ91VViyhK-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Tour guide&amp;nbsp;&lt;br&gt;(Guía turístico)" vertex="1">
           <mxGeometry height="30" width="110" x="978.13" y="482" as="geometry" />
         </mxCell>
-        <mxCell id="AaxtExWeeUEQ91VViyhK-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Ferry operator (Operador de ferries)" vertex="1">
+        <mxCell id="AaxtExWeeUEQ91VViyhK-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Ferry operator (Operador de ferris)" vertex="1">
           <mxGeometry height="30" width="115" x="654.38" y="700" as="geometry" />
         </mxCell>
         <mxCell id="AaxtExWeeUEQ91VViyhK-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Bus operator&lt;br&gt;(Operador de autocares)" vertex="1">
@@ -168,7 +168,7 @@
             <mxPoint x="1284" y="273" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1leN6_B61faljLxWH1Cz-7" connectable="0" parent="1leN6_B61faljLxWH1Cz-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="hasContactPoint" vertex="1">
+        <mxCell id="1leN6_B61faljLxWH1Cz-7" connectable="0" parent="1leN6_B61faljLxWH1Cz-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has contact point&lt;br&gt;(tiene punto de contacto)" vertex="1">
           <mxGeometry relative="1" x="0.2008" as="geometry">
             <mxPoint x="-11" as="offset" />
           </mxGeometry>
@@ -186,7 +186,7 @@
             <mxPoint x="1034" y="260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1leN6_B61faljLxWH1Cz-10" connectable="0" parent="1leN6_B61faljLxWH1Cz-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has social media p&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;rofile&lt;br&gt;(tiene perfil en redes sociales)&lt;/span&gt;" vertex="1">
+        <mxCell id="1leN6_B61faljLxWH1Cz-10" connectable="0" parent="1leN6_B61faljLxWH1Cz-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has social media p&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;rofile&lt;br&gt;(tiene perfil de redes sociales)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0088" y="-1" as="geometry">
             <mxPoint x="-52" y="-1" as="offset" />
           </mxGeometry>
@@ -219,7 +219,7 @@
       <root>
         <mxCell id="JuoWmsIPhFJ_dWQABLtc-0" />
         <mxCell id="JuoWmsIPhFJ_dWQABLtc-1" parent="JuoWmsIPhFJ_dWQABLtc-0" />
-        <mxCell id="LVJCrJYEI1J5U4zU-gEs-0" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="additional type (tipo adicional)" vertex="1">
+        <mxCell id="LVJCrJYEI1J5U4zU-gEs-0" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="additional classification&lt;br&gt;(clasificación adicional)" vertex="1">
           <mxGeometry height="30" width="200" x="520.31" y="-550" as="geometry" />
         </mxCell>
         <mxCell id="miCwyxtUTzGL4PBKfEeP-0" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" source="miCwyxtUTzGL4PBKfEeP-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endArrow=none;endFill=0;">
@@ -256,7 +256,7 @@
         <mxCell id="miCwyxtUTzGL4PBKfEeP-5" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Tour guide&amp;nbsp;&lt;br&gt;(Guía turístico)" vertex="1">
           <mxGeometry height="30" width="137.5" x="518.75" y="-418" as="geometry" />
         </mxCell>
-        <mxCell id="miCwyxtUTzGL4PBKfEeP-6" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Ferry operator (Operador de ferries)" vertex="1">
+        <mxCell id="miCwyxtUTzGL4PBKfEeP-6" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Ferry operator (Operador de ferris)" vertex="1">
           <mxGeometry height="30" width="115" x="195" y="-180" as="geometry" />
         </mxCell>
         <mxCell id="miCwyxtUTzGL4PBKfEeP-7" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Bus operator&lt;br&gt;(Operador de autocares)" vertex="1">
@@ -421,7 +421,7 @@
             <mxPoint x="-6" y="-11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="miCwyxtUTzGL4PBKfEeP-35" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:VehicleRental&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;AgencyService&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="miCwyxtUTzGL4PBKfEeP-35" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:&lt;br&gt;AdditionalVehicleRental&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;AgencyService&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="260" x="480" y="-80" as="geometry" />
         </mxCell>
         <mxCell id="miCwyxtUTzGL4PBKfEeP-36" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="miCwyxtUTzGL4PBKfEeP-35" value="">
@@ -435,7 +435,7 @@
             <mxPoint x="560" y="-88.75" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="miCwyxtUTzGL4PBKfEeP-37" connectable="0" parent="miCwyxtUTzGL4PBKfEeP-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional vehicle r&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ental agency service&lt;br&gt;(tiene servicio adicional de empresa de alquiler de vehículos)&lt;/span&gt;" vertex="1">
+        <mxCell id="miCwyxtUTzGL4PBKfEeP-37" connectable="0" parent="miCwyxtUTzGL4PBKfEeP-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional vehicle r&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ental agency service&lt;br&gt;(tiene servicio adicional de agencia de alquiler de vehículos)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.2289" y="1" as="geometry">
             <mxPoint x="99" as="offset" />
           </mxGeometry>
@@ -446,9 +446,6 @@
         <mxCell id="GueSRF_T3zU7grPYdck3-0" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Tourism organisation&lt;br&gt;(Organización turística)" vertex="1">
           <mxGeometry height="50" width="200" x="518.75" y="-600" as="geometry" />
         </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-1" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" source="LVJCrJYEI1J5U4zU-gEs-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.501;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;" target="LVJCrJYEI1J5U4zU-gEs-0">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="GueSRF_T3zU7grPYdck3-3" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
@@ -458,7 +455,7 @@
             <mxPoint x="852.88" y="-81.25" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-4" connectable="0" parent="GueSRF_T3zU7grPYdck3-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;DMC service&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;tiene servicio adicional de operador receptivo&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="GueSRF_T3zU7grPYdck3-4" connectable="0" parent="GueSRF_T3zU7grPYdck3-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;DMC service&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(tiene servicio adicional del operador receptivo)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.5956" y="2" as="geometry">
             <mxPoint x="3" y="14" as="offset" />
           </mxGeometry>
@@ -468,19 +465,16 @@
             <mxPoint x="1085.25" y="-141.25" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-6" connectable="0" parent="GueSRF_T3zU7grPYdck3-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Travel agency service&lt;br&gt;(tiene servicio adicional de agencia de viajes)&lt;/span&gt;" vertex="1">
+        <mxCell id="GueSRF_T3zU7grPYdck3-6" connectable="0" parent="GueSRF_T3zU7grPYdck3-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has additional&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;travel agency service&lt;br&gt;(tiene servicio adicional de agencia de viajes)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="0.1475" as="geometry">
             <mxPoint y="-13" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-9" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" source="GueSRF_T3zU7grPYdck3-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="miCwyxtUTzGL4PBKfEeP-14" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-7" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:DMC&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Service&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="GueSRF_T3zU7grPYdck3-7" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:&lt;br&gt;AdditionalDMC&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Service&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="160" x="772.88" y="-80" as="geometry" />
         </mxCell>
-        <mxCell id="GueSRF_T3zU7grPYdck3-8" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:TravelAgencyService&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="200" x="985.25" y="-80" as="geometry" />
+        <mxCell id="GueSRF_T3zU7grPYdck3-8" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:&lt;br&gt;AdditionalTravelAgencyService&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="975.25" y="-80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

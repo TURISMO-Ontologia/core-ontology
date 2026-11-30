@@ -34,7 +34,7 @@
         <mxCell id="dQBhShL-RlTvm4UvvZqC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Event&lt;br&gt;(Evento)" vertex="1">
           <mxGeometry height="30" width="260" x="860" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="dQBhShL-RlTvm4UvvZqC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="&lt;div&gt;sale start date (fecha de comienzo de la venta)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;sale end date (fecha de fin de la venta)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;outdoor event (evento al aire libre)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;numbered seats (entradas numeradas)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-align: center;&quot;&gt;maximum attendee capacity (capacidad máxima de asistentes)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-align: center;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="dQBhShL-RlTvm4UvvZqC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="&lt;div&gt;sale start date (fecha de inicio de la venta)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;sale end date (fecha de fin de la venta)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;outdoor event (evento al aire libre)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;numbered seats (entradas numeradas)&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-align: center;&quot;&gt;maximum attendee capacity (capacidad máxima de asistentes)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-align: center;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="260" x="860" y="210" as="geometry" />
         </mxCell>
         <mxCell id="dQBhShL-RlTvm4UvvZqC-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp; skos:Concept&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;lt;&amp;lt;estur-kos:EventType&amp;gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
@@ -52,7 +52,7 @@
             <mxPoint x="900" y="150" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="dQBhShL-RlTvm4UvvZqC-19" connectable="0" parent="dQBhShL-RlTvm4UvvZqC-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offeredBy" vertex="1">
+        <mxCell id="dQBhShL-RlTvm4UvvZqC-19" connectable="0" parent="dQBhShL-RlTvm4UvvZqC-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offered by&lt;br&gt;(ofrecido por)" vertex="1">
           <mxGeometry relative="1" x="-0.1619" y="2" as="geometry">
             <mxPoint x="47" y="28" as="offset" />
           </mxGeometry>
@@ -79,7 +79,7 @@
         <mxCell id="31Zr_duVWGesvQ9jqyTx-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Schedule&lt;div&gt;(Programación)&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="240" x="1090" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="31Zr_duVWGesvQ9jqyTx-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;start date time (fecha y hora de comienzo)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;end date time (fecha y hora de finalización)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;byMonthDay (por día del mes)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;byMonthWeek (por mes del año)&lt;/div&gt;&lt;div&gt;duration (duración)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;except date (excepto fecha)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="31Zr_duVWGesvQ9jqyTx-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;start date time (fecha y hora de comienzo)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;end date time (fecha y hora de finalización)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;by month day (por día del mes)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;by month week (por semana del mes)&lt;/div&gt;&lt;div&gt;duration (duración)&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;except date (excepto fecha)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="240" x="1090" y="480" as="geometry" />
         </mxCell>
         <mxCell id="31Zr_duVWGesvQ9jqyTx-10" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.74;exitY=0.995;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;exitPerimeter=0;" target="31Zr_duVWGesvQ9jqyTx-8">
@@ -93,7 +93,7 @@
             <mxPoint x="15" y="12" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="31Zr_duVWGesvQ9jqyTx-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Place" vertex="1">
+        <mxCell id="31Zr_duVWGesvQ9jqyTx-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Place&lt;br&gt;(Lugar)" vertex="1">
           <mxGeometry height="30" width="140" x="900" y="590" as="geometry" />
         </mxCell>
         <mxCell id="31Zr_duVWGesvQ9jqyTx-14" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.1;entryY=0;entryDx=0;entryDy=0;" target="31Zr_duVWGesvQ9jqyTx-12">
@@ -142,7 +142,7 @@
             <mxPoint x="30" y="-4" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="4W6HVhScycpZ4O-DBBbr-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Booking channel&lt;br&gt;(Canal de reservas)" vertex="1">
+        <mxCell id="4W6HVhScycpZ4O-DBBbr-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Booking channel&lt;br&gt;(Canal de reserva)" vertex="1">
           <mxGeometry height="30" width="160" x="414" y="190" as="geometry" />
         </mxCell>
         <mxCell id="4W6HVhScycpZ4O-DBBbr-7" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.9;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="4W6HVhScycpZ4O-DBBbr-6">
@@ -214,7 +214,7 @@
             <mxPoint x="1406" y="523" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="4W6HVhScycpZ4O-DBBbr-21" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has description" vertex="1">
+        <mxCell id="4W6HVhScycpZ4O-DBBbr-21" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has description&lt;br&gt;(tiene descripción)" vertex="1">
           <mxGeometry relative="1" x="0.2563" y="1" as="geometry">
             <mxPoint x="-21" y="1" as="offset" />
           </mxGeometry>
@@ -306,7 +306,7 @@
             <mxPoint x="810" y="180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="4W6HVhScycpZ4O-DBBbr-40" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has social media profile&lt;br&gt;(tiene perfil en redes sociales)" vertex="1">
+        <mxCell id="4W6HVhScycpZ4O-DBBbr-40" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has social media profile&lt;br&gt;(tiene perfil de redes sociales)" vertex="1">
           <mxGeometry relative="1" x="0.6049" y="3" as="geometry">
             <mxPoint x="30" y="-8" as="offset" />
           </mxGeometry>
@@ -322,7 +322,7 @@
             <mxPoint x="-7" y="-3" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="4W6HVhScycpZ4O-DBBbr-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Price specification&lt;br&gt;(Especificación de precio)" vertex="1">
+        <mxCell id="4W6HVhScycpZ4O-DBBbr-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Price specification&lt;br&gt;(Especificación del precio)" vertex="1">
           <mxGeometry height="30" width="160" x="414" y="290" as="geometry" />
         </mxCell>
         <mxCell id="4W6HVhScycpZ4O-DBBbr-45" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="4W6HVhScycpZ4O-DBBbr-44">
@@ -335,7 +335,7 @@
             <mxPoint x="780" y="248" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="4W6HVhScycpZ4O-DBBbr-46" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has price specification&lt;br&gt;(tiene especificación de precio)" vertex="1">
+        <mxCell id="4W6HVhScycpZ4O-DBBbr-46" connectable="0" parent="4W6HVhScycpZ4O-DBBbr-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has price specification&lt;br&gt;(tiene especificación del precio)" vertex="1">
           <mxGeometry relative="1" x="0.0423" y="3" as="geometry">
             <mxPoint x="-66" y="-8" as="offset" />
           </mxGeometry>

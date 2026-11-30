@@ -411,7 +411,7 @@
             <mxPoint x="637" y="300" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="7jw0QeUOmdHhHlZSSN_B-18" connectable="0" parent="7jw0QeUOmdHhHlZSSN_B-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;destination&lt;br&gt;(destino turístico relacionado)&lt;/span&gt;" vertex="1">
+        <mxCell id="7jw0QeUOmdHhHlZSSN_B-18" connectable="0" parent="7jw0QeUOmdHhHlZSSN_B-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;destination&lt;br&gt;(destino turístico asociado)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0784" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -422,7 +422,7 @@
             <mxPoint x="917" y="300" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="7jw0QeUOmdHhHlZSSN_B-20" connectable="0" parent="7jw0QeUOmdHhHlZSSN_B-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism &lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;destination&lt;br&gt;(destino turístico relacionado)&lt;/span&gt;" vertex="1">
+        <mxCell id="7jw0QeUOmdHhHlZSSN_B-20" connectable="0" parent="7jw0QeUOmdHhHlZSSN_B-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism &lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;destination&lt;br&gt;(destino turístico asociado)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="0.1136" as="geometry">
             <mxPoint x="6" as="offset" />
           </mxGeometry>
@@ -625,7 +625,7 @@
             <mxPoint x="-125" y="-29" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="h8f-KKK0lK9afajQlNgX-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="&lt;div&gt;access tip (acceso público)&lt;/div&gt;&lt;div&gt;conditions (condiciones)&lt;/div&gt;&lt;div&gt;curiosities (curiosidades)&lt;/div&gt;&lt;div&gt;remarks (observaciones)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="h8f-KKK0lK9afajQlNgX-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="&lt;div&gt;access tip (consejo para acceder)&lt;/div&gt;&lt;div&gt;conditions (condiciones)&lt;/div&gt;&lt;div&gt;curiosities (curiosidades)&lt;/div&gt;&lt;div&gt;remarks (observaciones)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="81" width="196.5" x="1270" y="82" as="geometry" />
         </mxCell>
         <mxCell id="h8f-KKK0lK9afajQlNgX-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Pet admission policy&lt;div&gt;(Política de admisión de mascotas)&lt;/div&gt;" vertex="1">
@@ -667,7 +667,7 @@
         <mxCell id="h8f-KKK0lK9afajQlNgX-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="question (pregunta)&lt;div&gt;answer (respuesta)&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="203.5" x="1756.5" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="h8f-KKK0lK9afajQlNgX-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="pet weight limitation (limitación de peso de la mascota)&lt;div&gt;minimum pet age (edad mínima de la mascota)&lt;/div&gt;&lt;div&gt;...&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="h8f-KKK0lK9afajQlNgX-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="pet weight limitation (límite de peso de la mascota)&lt;div&gt;minimum pet age (edad mínima de la mascota)&lt;/div&gt;&lt;div&gt;...&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="65" width="303.5" x="1756.5" y="140" as="geometry" />
         </mxCell>
         <mxCell id="h8f-KKK0lK9afajQlNgX-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;short description (descripción corta)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;long description (descripción larga)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
@@ -679,7 +679,7 @@
             <mxPoint x="1683" y="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="h8f-KKK0lK9afajQlNgX-78" connectable="0" parent="h8f-KKK0lK9afajQlNgX-77" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism destination&lt;br&gt;(destino turístico relacionado)" vertex="1">
+        <mxCell id="h8f-KKK0lK9afajQlNgX-78" connectable="0" parent="h8f-KKK0lK9afajQlNgX-77" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism destination&lt;br&gt;(destino turístico asociado)" vertex="1">
           <mxGeometry relative="1" x="0.66" y="-2" as="geometry">
             <mxPoint x="-60" y="-26" as="offset" />
           </mxGeometry>
@@ -687,7 +687,7 @@
         <mxCell id="h8f-KKK0lK9afajQlNgX-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Multimedia&lt;div&gt;(Multimedia)&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="209" x="1270" y="351" as="geometry" />
         </mxCell>
-        <mxCell id="h8f-KKK0lK9afajQlNgX-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="&lt;div&gt;pdf (pdf)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;audio (audio)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;video (video)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;gpx (gpx)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;gamification (gamificación)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;logo (logo)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;main image (imagen principal)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;secondary image (imagen secundaria)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="h8f-KKK0lK9afajQlNgX-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;dashPattern=8 8;align=left;" value="&lt;div&gt;pdf (pdf)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;audio (audio)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;video (vídeo)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;gpx (gpx)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;gamification (gamificación)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;logo (logo)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;main image (imagen principal)&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;secondary image (imagen secundaria)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="129" width="209" x="1270" y="391" as="geometry" />
         </mxCell>
         <mxCell id="h8f-KKK0lK9afajQlNgX-82" edge="1" parent="1" source="h8f-KKK0lK9afajQlNgX-26" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="h8f-KKK0lK9afajQlNgX-81" value="">

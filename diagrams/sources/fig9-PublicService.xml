@@ -7,7 +7,7 @@
         <mxCell id="QEmUfLNBnDGG-hfxusas-7" edge="1" parent="1" source="exIC15uFAE1NDBUlPI90-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QEmUfLNBnDGG-hfxusas-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="QEmUfLNBnDGG-hfxusas-8" connectable="0" parent="QEmUfLNBnDGG-hfxusas-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="has acknowledgment&lt;br&gt;(tiene reconocimiento)" vertex="1">
+        <mxCell id="QEmUfLNBnDGG-hfxusas-8" connectable="0" parent="QEmUfLNBnDGG-hfxusas-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="has acknowledgement&lt;br&gt;(tiene reconocimiento)" vertex="1">
           <mxGeometry relative="1" x="-0.0879" y="-2" as="geometry">
             <mxPoint y="1" as="offset" />
           </mxGeometry>
@@ -190,7 +190,7 @@
             <mxPoint x="525" y="732" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="iZeMZYjQZBzReXVMBA3Y-11" connectable="0" parent="iZeMZYjQZBzReXVMBA3Y-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="has additional sport facility service&lt;div&gt;(tiene servicio adicional de instalación deportiva)&lt;/div&gt;" vertex="1">
+        <mxCell id="iZeMZYjQZBzReXVMBA3Y-11" connectable="0" parent="iZeMZYjQZBzReXVMBA3Y-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="has additional sport facility service&lt;div&gt;(tiene servicio adicional de la instalación deportiva)&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0462" y="-2" as="geometry">
             <mxPoint x="2" y="2" as="offset" />
           </mxGeometry>
