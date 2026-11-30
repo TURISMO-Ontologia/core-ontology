@@ -203,16 +203,23 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>En la figura también se muestra que estas tres clases tienen propiedades específicas que no son aplicables a <a href="#GastronomicResource">Recurso gastronómico</a>: <a href="#travelUnit">unidad de viaje</a>, <a href="#touristType">tipo de turista</a> y <a href="#paymentMethod">método de pago</a>.</p>
     
-<p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases.</p>
+<p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases, representando tipos de recursos específicos en ambas categorías. Esta relación de subclases podrá ir expandiéndose con el tiempo según se vayan añadiendo nuevos casos de uso al espacio de datos.</p>
 
 <h4>3.3.5. Destino turístico</h4>
+<p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
+    
+<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href=""></a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#severityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a>, <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
+
+<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p> 
+
+<!--Existen varias relaciones con las clases que se presentan en esta figura, para representar que puede tener uno o varios <a href="#relatedTourismDestination">destinos turísticos asociados</a>, que está <a href="#nearTo">cerca de</a> alguna <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, o que es <a href="#offeredBy">ofrecido por</a> un <a href="#TourismService">Servicio turístico</a>.</p> 
 <p>Un Destino turístico tiene varias relaciones como se ilustra en la Figura 18.</p>
  
-<p><center><img src="images/fig9-TourismDestination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 18. La clase Destino turístico</figcaption></center></p> 
 
 <p>Un Destino turístico tiene reconocimiento. También puede tener un perfil en redes sociales y tiene reglas y consejos.</p>
     
 <p>Adicionalmente, puede tener un tipo de destino (por ejemplo, “destino de costa”), ofrece servicio de destino turístico (por ejemplo, “tarjeta turística”) y se relaciona con determinados tipo de turista. Estas relaciones corresponden a listas normalizadas de valores.</p>
+-->
 
 <h4>3.3.6. Evento</h4>
 <p>Un Evento tiene relaciones con otros conceptos y con listas normalizadas de valores tal como se representa en la Figura 19.</p>
