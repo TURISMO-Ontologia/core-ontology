@@ -13850,12 +13850,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalTourismOrRelatedFacilityService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="es">Espacios diseñados y equipados específicamente para brindar servicios y oportunidades relacionadas con actividades deportivas y recreativas para turistas, visitantes y residentes.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Espais dissenyats i equipats específicament per oferir serveis i oportunitats relacionats amb activitats esportives i recreatives per a turistes, visitants i residents.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Espais dissenyats i equipats específicament per oferir servicis i oportunitats relacionats amb activitats esportives i recreatives per a turistes, visitants i residents.</rdfs:comment>
@@ -15142,12 +15136,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TouristInformationOffice">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#PublicService"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAcknowledgement"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Acknowledgement"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#availableLanguage"/>
