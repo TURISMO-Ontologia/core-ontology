@@ -208,27 +208,22 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <h4>3.3.5. Destino turístico</h4>
 <p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
     
-<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href=""></a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#severityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a>, <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
+<p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href=""></a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#severityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
 
 <p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p> 
 
-<!--Existen varias relaciones con las clases que se presentan en esta figura, para representar que puede tener uno o varios <a href="#relatedTourismDestination">destinos turísticos asociados</a>, que está <a href="#nearTo">cerca de</a> alguna <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, o que es <a href="#offeredBy">ofrecido por</a> un <a href="#TourismService">Servicio turístico</a>.</p> 
-<p>Un Destino turístico tiene varias relaciones como se ilustra en la Figura 18.</p>
- 
-
-<p>Un Destino turístico tiene reconocimiento. También puede tener un perfil en redes sociales y tiene reglas y consejos.</p>
-    
-<p>Adicionalmente, puede tener un tipo de destino (por ejemplo, “destino de costa”), ofrece servicio de destino turístico (por ejemplo, “tarjeta turística”) y se relaciona con determinados tipo de turista. Estas relaciones corresponden a listas normalizadas de valores.</p>
--->
-
 <h4>3.3.6. Evento</h4>
-<p>Un Evento tiene relaciones con otros conceptos y con listas normalizadas de valores tal como se representa en la Figura 19.</p>
+<p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>, y un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
   
-<p><center><img src="images/fig7-Event-event-with-relations-dp.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 19. <p>La clase Evento</figcaption></center></p> 
+<p><center><img src="images/fig7-Event-event-with-relations-dp.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 8.1. La clase Evento, sus propiedades y relaciones.</figcaption></center></p> 
 
-<p>Un Evento tiene agenda asociada. La agenda tiene un sub evento y un evento puede tener un super evento. El Evento tiene especificación de precio y tiene una programación del evento. El evento tiene reconocimiento, tiene punto de contacto y un punto de interés de referencia que es un Lugar.</p>
+<p>Las principales propiedades que describen a los eventos son <a href="#saleStartDate">fecha de comienzo de la venta</a>, <a href="#saleEndDate">fecha de fin de la venta</a>, si es un <a href="#outdoorEvent">evento al aire libre</a>, si tiene <a href="#numberedSeats">entradas numeradas</a> y cuál es la <a href="#maximumAttendeeCapacity">capacidad máxima de asistentes</a>.</p>
     
-<p>Adicionalmente, puede tener un tipo de evento (por ejemplo, “Evento artístico”), ofrece servicio adicional de evento (por ejemplo “Catering”), asiste cierto tipo de turista, se realiza en al menos un idioma disponible y tiene una unidad de viaje. Estas relaciones corresponden a listas normalizadas de valores.</p>
+<p>También hay varias propiedades cuyos valores pertenecen a listas controladas de valores, como <a href="#availableLanguage">idioma disponible</a>, <a href="#eventType">tipo de evento</a> (por ejemplo, “Evento artístico”) y <a href="#hasAdditionalEventService">tiene servicio adicional de evento</a> (por ejemplo “Catering”), y los ya habituales para otras clases: <a href="#touristType">tipo de turista</a> y <a href="#travelUnit">unidad de viaje</a>.</p>
+    
+<p>Los eventos también pueden estar relacionados con la clase <a href="#Place">Lugar</a> mediante tres relaciones: <a href="#venue">lugar de celebración</a>, <a href="#nearTo">cerca de</a> y <a href="#referencePointofInterest">punto de interés de referencia</a>.</p>
+    
+<p>Finalmente, un Evento puede ser parte de otro o contener otros eventos. Esto se modela con las relaciones <a href="#hasSuperEvent">tiene superevento</a> y <a href="#hasSubEvent">tiene subevento</a>. Y tiene una <a href="#Schedule">Programación</a> asociada, donde se dan diversas indicaciones sobre el momento en el que ocurre.</p>
 
 <h4>3.3.7. Servicio Público</h4>
 <p>Un servicio público puede ser de varios tipos tal como se ilustra en la Figura 20.</p>
