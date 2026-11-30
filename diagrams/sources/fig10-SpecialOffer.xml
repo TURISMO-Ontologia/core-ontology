@@ -1,0 +1,142 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36">
+  <diagram name="fig10-1-special-offer" id="8xuBjW3A4IBK74YmmfGM">
+    <mxGraphModel dx="1006" dy="687" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JE64_HAqPeArkQYEK_KH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="&lt;div&gt;Special offer&lt;/div&gt;&lt;div&gt;(Propuesta especial)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="645" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:TravelUnit&amp;gt;&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="1070" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-3" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="JE64_HAqPeArkQYEK_KH-1">
+          <mxGeometry relative="1" x="0.7915" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="760" />
+              <mxPoint x="870" y="780" />
+            </Array>
+            <mxPoint x="920" y="802" as="sourcePoint" />
+            <mxPoint x="790" y="854" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-4" connectable="0" parent="JE64_HAqPeArkQYEK_KH-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;travel unit&lt;br&gt;(unidad de viaje)&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.8028" y="-1" as="geometry">
+            <mxPoint x="101" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Tourism or related facility&lt;br&gt;&lt;div&gt;(Instalación turística o vinculada)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="225" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-6" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.7;exitDx=0;exitDy=0;" target="JE64_HAqPeArkQYEK_KH-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="790" />
+              <mxPoint x="610" y="840" />
+            </Array>
+            <mxPoint x="650" y="867" as="sourcePoint" />
+            <mxPoint x="510" y="867" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-7" connectable="0" parent="JE64_HAqPeArkQYEK_KH-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="related tourism or related facility&lt;br&gt;(instalación turística o vinculada relacionada)" vertex="1">
+          <mxGeometry relative="1" x="0.3859" as="geometry">
+            <mxPoint x="27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Schedule&lt;div&gt;(Programación)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="225" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-9" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="JE64_HAqPeArkQYEK_KH-1">
+          <mxGeometry relative="1" x="0.2308" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="780" />
+            </Array>
+            <mxPoint x="510" y="800" as="sourcePoint" />
+            <mxPoint x="650" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-10" connectable="0" parent="JE64_HAqPeArkQYEK_KH-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;offer schedule&lt;br&gt;(ofrece programación)&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2385" y="-1" as="geometry">
+            <mxPoint x="-41" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Price specification&lt;br&gt;(Especificación de precio)" vertex="1">
+          <mxGeometry height="40" width="180" x="225" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-12" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="JE64_HAqPeArkQYEK_KH-1">
+          <mxGeometry relative="1" x="0.6518" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="720" />
+              <mxPoint x="610" y="772" />
+            </Array>
+            <mxPoint x="510" y="710" as="sourcePoint" />
+            <mxPoint x="700" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-13" connectable="0" parent="JE64_HAqPeArkQYEK_KH-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="has price specification&lt;br&gt;(tiene especificación de precio)" vertex="1">
+          <mxGeometry relative="1" x="-0.2612" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:TouristType&amp;gt;&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="1070" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-15" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.7;exitDx=0;exitDy=0;" target="JE64_HAqPeArkQYEK_KH-14" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0794" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="788" />
+              <mxPoint x="870" y="810" />
+            </Array>
+            <mxPoint x="790" y="870" as="sourcePoint" />
+            <mxPoint x="840" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-16" connectable="0" parent="JE64_HAqPeArkQYEK_KH-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="tourist type&lt;div&gt;(tipo de turista)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1163" as="geometry">
+            <mxPoint x="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Tourism organisation&lt;div&gt;(Organización turística)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="140" x="750" y="942" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Tourism destination&lt;br&gt;(Desitno turístico)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="140" x="600" y="942" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="U" vertex="1">
+          <mxGeometry height="32" width="30" x="730" y="882" as="geometry" />
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-40" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JE64_HAqPeArkQYEK_KH-37">
+          <mxGeometry relative="1" x="0.5498" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="928" />
+              <mxPoint x="820" y="928" />
+            </Array>
+            <mxPoint x="1210" y="974" as="sourcePoint" />
+            <mxPoint x="1330" y="958" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-41" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JE64_HAqPeArkQYEK_KH-38">
+          <mxGeometry relative="1" x="-0.1134" as="geometry">
+            <Array as="points">
+              <mxPoint x="739" y="928" />
+              <mxPoint x="670" y="928" />
+            </Array>
+            <mxPoint x="850" y="948" as="sourcePoint" />
+            <mxPoint x="922" y="976" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-42" edge="1" parent="1" source="JE64_HAqPeArkQYEK_KH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="JE64_HAqPeArkQYEK_KH-39">
+          <mxGeometry relative="1" x="-0.3553" as="geometry">
+            <mxPoint x="830" y="918.5" as="sourcePoint" />
+            <mxPoint x="948" y="870.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JE64_HAqPeArkQYEK_KH-43" connectable="0" parent="JE64_HAqPeArkQYEK_KH-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offered by&lt;div&gt;(ofrecido por)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3846" y="1" as="geometry">
+            <mxPoint x="-1" y="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

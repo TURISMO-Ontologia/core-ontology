@@ -235,13 +235,15 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p> 
 
 <h4>3.3.8. Propuesta especial</h4>
-<p>Las relaciones de la clase Oferta especial pueden verse en la Figura 22.</p> 
-
-<p><center><img src="images/fig11-SpecialOffer.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 22. La clase Oferta especial</figcaption></center></p>
-
-<p>La Oferta especial tiene especificación del precio, unidad de viaje, y tiene programación de la oferta. También puede corresponder a un tipo de turista el cual es una lista normalizada de valores.</p>
+<p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganization">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<h4>3.3.9. Entidad turística</h4> 
+<p>En la Figura 1.4 ya se mostraron algunas de estas relaciones. En la figura 10.1 añadimos también algunas otras relaciones para que la representación completa sea exhaustiva.</p>
+
+<p><center><img src="images/fig10-1-special-offer.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 10.1. La clase Propuesta especial y sus relaciones</figcaption></center></p>
+
+<p>Como se puede ver en la figura, una Propuesta especial puede también tener asociada una o varias <a href="#hasPriceSpecification">especificaciones de precio</a>, <a href="#travelUnit">unidades de viaje</a> y <a href="#touristType">tipos de turista</a>, y puede tener una <a href="#offerSchedule">programación</a> de la propuesta.</p>
+    
+<!--<h4>3.3.9. Entidad turística</h4> 
 <p>La Entidad turística tiene relaciones con varias clases de identificación del negocio tal como se ilustra en la Figura 24.</p>
  
 <p><center><img src="images/fig1-General-tourism-entity-identifying-business-classes.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 24. Relación de Entidad turística con clases de identificación del negocio</figcaption></center></p>
@@ -252,7 +254,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 
 <p>Otras clases de identificación del negocio se representan en la Figura 25.</p>
 
-<p><center><img src="images/fig1-General-other-identifying-business-classes.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 25. Clases de identificación del negocio: Descripción, Especificación de precio, Programación</figcaption></center></p>
+<p><center><img src="images/fig1-General-other-identifying-business-classes.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 25. Clases de identificación del negocio: Descripción, Especificación de precio, Programación</figcaption></center></p>-->
 
 <h3>3.4. Visibilidad de recursos</h3>
 <p>En esta sección se describe la parte del modelo que se utiliza para la representación de datos relacionados con la visibilidad de los recursos según distintos criterios de ordenación (para evitar problemas de estacionalización, centralización, etc.).</p> 
