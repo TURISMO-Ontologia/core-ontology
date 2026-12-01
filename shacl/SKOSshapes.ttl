@@ -1583,10 +1583,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
   sh:message "adventureActivityType: The instance of AdventureActivityCentre has a adventureActivityType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdventureActivityType."@en .
 
 <http://ontologia.segittur.es/turismo/shapes/TourismServiceShape> a sh:NodeShape;
-  rdfs:label "Servicio turístico"@es, "Tourism Service"@en;
+  rdfs:label "Servicio turístico"@es, "Tourism service"@en;
   sh:description "Prestación destinada a satisfacer las necesidades del turista en el destino."@es,
     "Service designed to meet the needs of tourists at the destination."@en;
-  sh:name "Servicio turístico"@es, "Tourism Service"@en;
+  sh:name "Servicio turístico"@es, "Tourism service"@en;
   sh:nodeKind sh:IRI;
   sh:targetClass estur:TourismService;
   sh:property <http://ontologia.segittur.es/turismo/shapes/TourismServiceAvailableLanguageSKOS> .

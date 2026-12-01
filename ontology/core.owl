@@ -14973,7 +14973,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">Organització turística</rdfs:label>
         <rdfs:label xml:lang="es">Organización turística</rdfs:label>
         <rdfs:label xml:lang="gl">Organización turística</rdfs:label>
-        <rdfs:label xml:lang="en">Tourism Organisation</rdfs:label>
+        <rdfs:label xml:lang="en">Tourism organisation</rdfs:label>
         <rdfs:label xml:lang="eu">Turismo-erakundea</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
@@ -15125,7 +15125,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">Servici turístic</rdfs:label>
         <rdfs:label xml:lang="es">Servicio turístico</rdfs:label>
         <rdfs:label xml:lang="gl">Servizo turístico</rdfs:label>
-        <rdfs:label xml:lang="en">Tourism Service</rdfs:label>
+        <rdfs:label xml:lang="en">Tourism service</rdfs:label>
         <rdfs:label xml:lang="eu">Turismo-zerbitzua</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
