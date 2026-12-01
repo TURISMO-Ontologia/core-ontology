@@ -653,7 +653,7 @@ estur-eventtype:Spectacle a skos:Concept;
   skos:note "Valor xerado a partir da ontoloxía orixinal de SEGITTUR"@gl;
   skos:note "SEGITTURen jatorrizko ontologiatik sortutako balioa"@eu;
   skos:prefLabel "Spectacle"@en ;
-  skos:prefLabel "Especáculo"@es ;
+  skos:prefLabel "Espectáculo"@es ;
   skos:prefLabel "Espectacle"@ca ;
   skos:prefLabel "Espectacle"@ca-valencia ;
   skos:prefLabel "Espectáculo"@gl ;
