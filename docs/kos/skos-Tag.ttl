@@ -81,6 +81,26 @@ estur-tag:Art a skos:Concept;
   skos:prefLabel "Arte"@gl ;
   skos:prefLabel "Artea"@eu .
 
+estur-tag:Preromanesque a skos:Concept;
+  skos:inScheme estur-kos:Tag;
+  skos:broader estur-tag:Art;
+  skos:prefLabel "Preromanesque"@en ;
+  skos:prefLabel "Prerrománico"@es ;
+  skos:prefLabel "Preromànic"@ca ;
+  skos:prefLabel "Preromànic"@ca-valencia ;
+  skos:prefLabel "Prerrománico"@gl ;
+  skos:prefLabel "Erromaniko aurrekoa"@eu .
+
+estur-tag:CaveArt a skos:Concept;
+  skos:inScheme estur-kos:Tag;
+  skos:broader estur-tag:Art;
+  skos:prefLabel "Cave art"@en ;
+  skos:prefLabel "Arte rupestre"@es ;
+  skos:prefLabel "Art rupestre"@ca ;
+  skos:prefLabel "Art rupestre"@ca-valencia ;
+  skos:prefLabel "Arte rupestre"@gl ;
+  skos:prefLabel "Labar-artea"@eu .
+
 estur-tag:History a skos:Concept;
   skos:inScheme estur-kos:Tag;
   skos:prefLabel "History"@en ;

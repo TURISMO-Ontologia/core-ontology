@@ -162,12 +162,97 @@ estur-certificationtype:StarlightCertification a skos:Concept;
 estur-certificationtype:UNESCOGlobalGeoparks a skos:Concept;
   skos:inScheme estur-kos:CertificationType;
   skos:broader estur-certificationtype:EnvironmentCertification;
+  skos:broader estur-certificationtype:UNESCODesignation;
   skos:prefLabel "UNESCO global geoparks"@en ;
   skos:prefLabel "Geoparques UNESCO"@es ;
   skos:prefLabel "Geoparcs UNESCO"@ca ;
   skos:prefLabel "Geoparcs UNESCO"@ca-valencia ;
   skos:prefLabel "Xeoparques UNESCO"@gl ;
   skos:prefLabel "UNESCO geoparkeak"@eu .
+
+## UNESCO certification
+estur-certificationtype:UNESCODesignation a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:prefLabel "UNESCO designation"@en ;
+  skos:prefLabel "Reconocimiento UNESCO"@es ;
+  skos:prefLabel "Reconeixement UNESCO"@ca ;
+  skos:prefLabel "Reconeixement UNESCO"@ca-valencia ;
+  skos:prefLabel "Recoñecemento UNESCO"@gl ;
+  skos:prefLabel "UNESCOren aintzatespena"@eu .
+
+estur-certificationtype:WorldHeritage a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:UNESCODesignation;
+  skos:prefLabel "World Heritage"@en ;
+  skos:prefLabel "Patrimonio de la Humanidad"@es ;
+  skos:prefLabel "Patrimoni de la Humanitat"@ca ;
+  skos:prefLabel "Patrimoni de la Humanitat"@ca-valencia ;
+  skos:prefLabel "Patrimonio da Humanidade"@gl ;
+  skos:prefLabel "Gizateriaren Ondarea"@eu .
+
+estur-certificationtype:WorldHeritage a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:UNESCODesignation;
+  skos:prefLabel "Biosphere Reserve"@en ;
+  skos:prefLabel "Reserva de la Biosfera"@es ;
+  skos:prefLabel "Reserva de la Biosfera"@ca ;
+  skos:prefLabel "Reserva de la Biosfera"@ca-valencia ;
+  skos:prefLabel "Reserva da Biosfera"@gl ;
+  skos:prefLabel "Biosfera Erreserba"@eu .
+
+## Natural heritage protection
+
+estur-certificationtype:NaturalHeritageProtection a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:prefLabel "Natural heritage protection"@en ;
+  skos:prefLabel "Figura de protección del patrimonio natural"@es ;
+  skos:prefLabel "Figura de protecció del patrimoni natural"@ca ;
+  skos:prefLabel "Figura de protecció del patrimoni natural"@ca-valencia ;
+  skos:prefLabel "Figura de protección do patrimonio natural"@gl ;
+  skos:prefLabel "Natura-ondarearen babes-figura"@eu .
+
+estur-certificationtype:PartialNaturalReserve a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:NaturalHeritageProtection;
+  skos:prefLabel "Partial natural reserve"@en ;
+  skos:prefLabel "Reserva natural parcial"@es ;
+  skos:prefLabel "Reserva natural parcial"@ca ;
+  skos:prefLabel "Reserva natural parcial"@ca-valencia ;
+  skos:prefLabel "Reserva natural parcial"@gl ;
+  skos:prefLabel "Erreserba natural partziala"@eu .
+
+estur-certificationtype:NationalPark a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:NaturalHeritageProtection;
+  skos:prefLabel "National park"@en ;
+  skos:prefLabel "Parque nacional"@es ;
+  skos:prefLabel "Parc nacional"@ca ;
+  skos:prefLabel "Parc nacional"@ca-valencia ;
+  skos:prefLabel "Parque nacional"@gl ;
+  skos:prefLabel "Parke nazionala"@eu .
+
+estur-certificationtype:ProtectedLandscape a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:NaturalHeritageProtection;
+  skos:prefLabel "Protected landscape"@en ;
+  skos:prefLabel "Paisaje protegido"@es ;
+  skos:prefLabel "Paisatge protegit"@ca ;
+  skos:prefLabel "Paisatge protegit"@ca-valencia ;
+  skos:prefLabel "Paisaxe protexida"@gl ;
+  skos:prefLabel "Paisaia babestua"@eu .
+
+estur-certificationtype:NaturalMonument a skos:Concept;
+  skos:inScheme estur-kos:CertificationType;
+  skos:broader estur-certificationtype:NaturalHeritageProtection;
+  skos:prefLabel "Natural monument"@en ;
+  skos:prefLabel "Monumento natural"@es ;
+  skos:prefLabel "Monument natural"@ca ;
+  skos:prefLabel "Monument natural"@ca-valencia ;
+  skos:prefLabel "Monumento natural"@gl ;
+  skos:prefLabel "Monumentu naturala"@eu .
+
+
+
 
 
 ## Agricultural product certification 

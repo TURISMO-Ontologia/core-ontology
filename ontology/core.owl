@@ -8441,6 +8441,27 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#CastroFortification -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#CastroFortification">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#ArcheologicalSite"/>
+        <rdfs:comment xml:lang="en">An archaeological site that preserves material remains relevant to our understanding of past societies and human settlements.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Espacio arqueológico que conserva restos materiales relevantes para el conocimiento de sociedades y ocupaciones humanas del pasado.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Iraganeko gizarteak eta giza kokaguneak ulertzeko garrantzitsuak diren aztarna materialak gordetzen dituen aztarnategi arkeologikoa.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Un jaciment arqueològic que conserva restes materials rellevants per a la comprensió de les societats i els assentaments humans del passat.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Un xacemento arqueolóxico que conserva restos materiais relevantes para comprender as sociedades e os asentamentos humanos do pasado.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Un jaciment arqueològic que conserva restes materials rellevants per a la comprensió de les societats i els assentaments humans del passat.</rdfs:comment>
+        <rdfs:label xml:lang="es">Castro</rdfs:label>
+        <rdfs:label xml:lang="en">Castro fortification</rdfs:label>
+        <rdfs:label xml:lang="ca">Fortificació castreña</rdfs:label>
+        <rdfs:label xml:lang="gl">Fortificación castrexa</rdfs:label>
+        <rdfs:label xml:lang="eu">Kastro gotorlekua</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Fortificació castreña</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#Catacomb -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Catacomb">
@@ -11951,6 +11972,27 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#PalaeontologicalSite -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#PalaeontologicalSite">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
+        <rdfs:comment xml:lang="eu">Interes zientifiko, hezitzaile edo turistikoko fosil-hondarrak edo ebidentzia paleontologikoak gordetzen diren lekua.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Lloc on es conserven restes fòssils o evidències paleontològiques d’interés científic, educatiu o turístic.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Lugar en el que se conservan restos fósiles o evidencias paleontológicas de interés científico, educativo o turístico.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Lugar no que se conservan restos fósiles ou evidencias paleontolóxicas de interese científico, educativo ou turístico.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Places where fossil remains or palaeontological evidence of scientific, educational or tourist interest are preserved.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Lloc on es conserven restes fòssils o evidències paleontològiques d’interés científic, educatiu o turístic.</rdfs:comment>
+        <rdfs:label xml:lang="eu">Aztarnategi paleontologikoa</rdfs:label>
+        <rdfs:label xml:lang="ca">Jaciment paleontològic</rdfs:label>
+        <rdfs:label xml:lang="en">Palaeontological site</rdfs:label>
+        <rdfs:label xml:lang="gl">Xacemento paleontolóxico</rdfs:label>
+        <rdfs:label xml:lang="es">Yacimiento paleontológico</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Jaciment paleontològic</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#ParcelAndCourier -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#ParcelAndCourier">
@@ -12709,6 +12751,28 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#Press -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Press">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"/>
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#VernacularArchitecture"/>
+        <rdfs:comment xml:lang="en">A place where apples are crushed to make cider, or grapes are trodden to produce grape must.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Lloc on es tritura la poma per obtenir la sidra o es trepitja el raïm per obtenir el most.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Lugar onde se esmaga a mazá para obter a sidra ou se pisa a uva para obter o mosto.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Sagardoa egiteko sagarra zanpatzen den edo muztioa lortzeko mahatsa zapaltzen den lekua.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Sitio donde se machaca la manzana para obtener la sidra, o se pisa la uva para obtener el mosto.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Lloc on es tritura la poma per a obtenir la sidra o es xafa el raïm per a obtenir el most.</rdfs:comment>
+        <rdfs:label xml:lang="ca">Cup</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Cup</rdfs:label>
+        <rdfs:label xml:lang="eu">Dolarea</rdfs:label>
+        <rdfs:label xml:lang="es">Lagar</rdfs:label>
+        <rdfs:label xml:lang="gl">Lagar</rdfs:label>
+        <rdfs:label xml:lang="en">Press</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#PriceSpecification -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#PriceSpecification">
@@ -13103,6 +13167,27 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">Hipódromo</rdfs:label>
         <rdfs:label xml:lang="gl">Hipódromo</rdfs:label>
         <rdfs:label xml:lang="en">Race track</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#RecreationalArea -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#RecreationalArea">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#LeisureAndCultureFacility"/>
+        <rdfs:comment xml:lang="en">An area designed for rest, leisure and outdoor enjoyment, usually equipped with basic facilities for public use.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Atseden hartzeko, aisialdirako eta aire libreaz gozatzeko egokitutako gunea, normalean erabilera publikoko oinarrizko ekipamenduz hornitua.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Espacio acondicionado para el descanso, el ocio y el disfrute al aire libre, normalmente dotado de equipamientos básicos de uso público.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Espai condicionat per al descans, l’oci i el gaudi a l’aire lliure, normalment dotat d’equipaments bàsics d’ús públic.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Espazo acondicionado para o descanso, o lecer e o goce ao aire libre, normalmente dotado de equipamentos básicos de uso público.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Espai condicionat per al descans, l’oci i el gaudi a l’aire lliure, normalment dotat d’equipaments bàsics d’ús públic.</rdfs:comment>
+        <rdfs:label xml:lang="eu">Aisialdirako eremua</rdfs:label>
+        <rdfs:label xml:lang="en">Recreational area</rdfs:label>
+        <rdfs:label xml:lang="ca">Àrea recreativa</rdfs:label>
+        <rdfs:label xml:lang="es">Área recreativa</rdfs:label>
+        <rdfs:label xml:lang="gl">Área recreativa</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Àrea recreativa</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
@@ -15920,27 +16005,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">Bar de vins</rdfs:label>
         <rdfs:label xml:lang="gl">Bar de viños</rdfs:label>
         <rdfs:label xml:lang="en">Wine bar</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#WinePress -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#WinePress">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#VernacularArchitecture"/>
-        <rdfs:comment xml:lang="en">A vat where grapes were once trodden</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Antzina mahatsa zapaltzen zen ontzia</rdfs:comment>
-        <rdfs:comment xml:lang="es">Depósito donde antiguamente se pisaba la uva</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Depósito onde antigamente se pisaba a uva</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Dipòsit on antigament es trepitjava el raïm</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Dipòsit on antigament es trepitjava el raïm</rdfs:comment>
-        <rdfs:label xml:lang="ca">Cup</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Cup</rdfs:label>
-        <rdfs:label xml:lang="eu">Dolarea</rdfs:label>
-        <rdfs:label xml:lang="es">Lagar</rdfs:label>
-        <rdfs:label xml:lang="gl">Lagar</rdfs:label>
-        <rdfs:label xml:lang="en">Wine press</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
