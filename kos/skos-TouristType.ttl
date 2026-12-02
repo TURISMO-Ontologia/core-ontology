@@ -18,7 +18,7 @@
 
 estur-kos:TouristType a skos:ConceptScheme ; 
     dct:issued "2025-08-18"^^xsd:date ;
-    dct:modified "2026-03-06"^^xsd:date ;
+    dct:modified "2026-12-02"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -125,6 +125,15 @@ estur-touristtype:Wine a skos:Concept;
   skos:prefLabel "Vi"@ca-valencia ;
   skos:prefLabel "Viño"@gl ;
   skos:prefLabel "Ardoa"@eu .
+
+estur-touristtype:Oil a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Oil"@en ;
+  skos:prefLabel "Aceite"@es ;
+  skos:prefLabel "Oli"@ca ;
+  skos:prefLabel "Oli"@ca-valencia ;
+  skos:prefLabel "Aceite"@gl ;
+  skos:prefLabel "Olioa"@eu .
 
 estur-touristtype:Equestrian a skos:Concept;
   skos:inScheme estur-kos:TouristType;

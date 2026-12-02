@@ -18,7 +18,7 @@
 
 estur-kos:AgrotourismExperienceType a skos:ConceptScheme ; 
     dct:issued "2025-08-18"^^xsd:date ;
-    dct:modified "2026-01-24"^^xsd:date ;
+    dct:modified "2026-12-02"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the SEGITTUR tourism ontology."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por la ontología de turismo de SEGITTUR."@es ;
@@ -107,3 +107,12 @@ estur-agrotourismexperiencetype:OilMillBreakfast a skos:Concept;
   skos:prefLabel "Esmorzar de moliner"@ca-valencia ;
   skos:prefLabel "Almorzo de muiñeiro"@gl ;
   skos:prefLabel "Errotari-gosaria"@eu .
+
+estur-agrotourismexperiencetype:ShowCooking a skos:Concept;
+  skos:inScheme estur-kos:AgrotourismExperienceType;
+  skos:prefLabel "Showcooking"@en ;
+  skos:prefLabel "Showcooking"@es ;
+  skos:prefLabel "Demostració de cuina en directe"@ca ;
+  skos:prefLabel "Demostració de cuina en directe"@ca-valencia ;
+  skos:prefLabel "Demostración de cociña en directo"@gl ;
+  skos:prefLabel "Sukaldaritza-erakustaldia"@eu .
