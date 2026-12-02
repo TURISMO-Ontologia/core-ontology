@@ -45,50 +45,50 @@ estur-kos:TouristType a skos:ConceptScheme ;
 #
 #################################################################
 
-estur-touristtype:Adventure a skos:Concept;
+estur-touristtype:AdventureTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Adventure"@en ;
-  skos:prefLabel "Aventura"@es ;
-  skos:prefLabel "Aventura"@ca ;
-  skos:prefLabel "Aventura"@ca-valencia ;
-  skos:prefLabel "Aventura"@gl ;
-  skos:prefLabel "Abentura"@eu .
+  skos:prefLabel "Adventure tourism"@en ;
+  skos:prefLabel "Turismo de aventura"@es ;
+  skos:prefLabel "Turisme d'aventura"@ca ;
+  skos:prefLabel "Turisme d'aventura"@ca-valencia ;
+  skos:prefLabel "Turismo de aventura"@gl ;
+  skos:prefLabel "Abentura-turismoa"@eu .
 
-estur-touristtype:Blue a skos:Concept;
+estur-touristtype:BlueTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Blue"@en ;
-  skos:prefLabel "Azul"@es ;
-  skos:prefLabel "Blau"@ca ;
-  skos:prefLabel "Blau"@ca-valencia ;
-  skos:prefLabel "Azul"@gl ;
-  skos:prefLabel "Urdina"@eu .
+  skos:prefLabel "Blue tourism"@en ;
+  skos:prefLabel "Turismo azul"@es ;
+  skos:prefLabel "Turisme blau"@ca ;
+  skos:prefLabel "Turisme blau"@ca-valencia ;
+  skos:prefLabel "Turismo azul"@gl ;
+  skos:prefLabel "Turismo urdina"@eu .
 
-estur-touristtype:BusinessOrMICE a skos:Concept;
+estur-touristtype:BusinessOrMICETourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Business or MICE"@en ;
-  skos:prefLabel "Negocio o MICE"@es ;
-  skos:prefLabel "Negocis o MICE"@ca ;
-  skos:prefLabel "Negocis o MICE"@ca-valencia ;
-  skos:prefLabel "Negocios ou MICE"@gl ;
-  skos:prefLabel "Negozioak edo MICE"@eu .
+  skos:prefLabel "Business or MICE tourism"@en ;
+  skos:prefLabel "Turismo de negocios o MICE"@es ;
+  skos:prefLabel "Turisme de negocis o MICE"@ca ;
+  skos:prefLabel "Turisme de negocis o MICE"@ca-valencia ;
+  skos:prefLabel "Turismo de negocios ou MICE"@gl ;
+  skos:prefLabel "Negozio-turismoa edo MICE turismoa"@eu .
 
-estur-touristtype:Cruise a skos:Concept;
+estur-touristtype:CruiseTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Cruise"@en ;
-  skos:prefLabel "Cruceros"@es ;
-  skos:prefLabel "Creuers"@ca ;
-  skos:prefLabel "Creuers"@ca-valencia ;
-  skos:prefLabel "Cruceiros"@gl ;
-  skos:prefLabel "Gurutzaldiak"@eu .
+  skos:prefLabel "Cruise tourism"@en ;
+  skos:prefLabel "Turismo de cruceros"@es ;
+  skos:prefLabel "Turisme de creuers"@ca ;
+  skos:prefLabel "Turisme de creuers"@ca-valencia ;
+  skos:prefLabel "Turismo de cruceiros"@gl ;
+  skos:prefLabel "Gurutzaldi-turismoa"@eu .
 
-estur-touristtype:CulturalAndHeritage a skos:Concept;
+estur-touristtype:CulturalAndHeritageTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Cultural and heritage"@en ;
-  skos:prefLabel "Cultura y patrimonio"@es ;
-  skos:prefLabel "Cultura i patrimoni"@ca ;
-  skos:prefLabel "Cultura i patrimoni"@ca-valencia ;
-  skos:prefLabel "Cultura e patrimonio"@gl ;
-  skos:prefLabel "Kultura eta ondarea"@eu .
+  skos:prefLabel "Cultural and heritage tourism"@en ;
+  skos:prefLabel "Turismo cultural y patrimonial"@es ;
+  skos:prefLabel "Turisme cultural i patrimonial"@ca ;
+  skos:prefLabel "Turisme cultural i patrimonial"@ca-valencia ;
+  skos:prefLabel "Turismo cultural e patrimonial"@gl ;
+  skos:prefLabel "Kultura- eta ondare-turismoa"@eu .
 
 estur-touristtype:Ecotourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
@@ -99,165 +99,192 @@ estur-touristtype:Ecotourism a skos:Concept;
   skos:prefLabel "Ecoturismo"@gl ;
   skos:prefLabel "Ekoturismoa"@eu .
 
-estur-touristtype:Education a skos:Concept;
+estur-touristtype:EducationTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Education"@en ;
-  skos:prefLabel "Educación"@es ;
-  skos:prefLabel "Educació"@ca ;
-  skos:prefLabel "Educació"@ca-valencia ;
-  skos:prefLabel "Educación"@gl ;
-  skos:prefLabel "Hezkuntza"@eu .
+  skos:prefLabel "Educational tourism"@en ;
+  skos:prefLabel "Turismo educativo"@es ;
+  skos:prefLabel "Turisme educatiu"@ca ;
+  skos:prefLabel "Turisme educatiu"@ca-valencia ;
+  skos:prefLabel "Turismo educativo"@gl ;
+  skos:prefLabel "Hezkuntza-turismoa"@eu .
 
-estur-touristtype:EventsAndFestivals a skos:Concept;
+estur-touristtype:EventsAndFestivalsTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Events and festivals"@en ;
-  skos:prefLabel "Eventos y festivales"@es ;
-  skos:prefLabel "Esdeveniments i festivals"@ca ;
-  skos:prefLabel "Esdeveniments i festivals"@ca-valencia ;
-  skos:prefLabel "Eventos e festivais"@gl ;
-  skos:prefLabel "Ekitaldiak eta jaialdiak"@eu .
+  skos:prefLabel "Events and festivals tourism"@en ;
+  skos:prefLabel "Turismo de eventos y festivales"@es ;
+  skos:prefLabel "Turisme d'esdeveniments i festivals"@ca ;
+  skos:prefLabel "Turisme d'esdeveniments i festivals"@ca-valencia ;
+  skos:prefLabel "Turismo de eventos e festivais"@gl ;
+  skos:prefLabel "Ekitaldi eta jaialdi-turismoa"@eu .
 
-estur-touristtype:Wine a skos:Concept;
+estur-touristtype:WineTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Wine"@en ;
-  skos:prefLabel "Vino"@es ;
-  skos:prefLabel "Vi"@ca ;
-  skos:prefLabel "Vi"@ca-valencia ;
-  skos:prefLabel "Viño"@gl ;
-  skos:prefLabel "Ardoa"@eu .
+  skos:prefLabel "Wine tourism"@en ;
+  skos:prefLabel "Turismo del vino"@es ;
+  skos:prefLabel "Enoturisme"@ca ;
+  skos:prefLabel "Enoturisme"@ca-valencia ;
+  skos:prefLabel "Enoturismo"@gl ;
+  skos:prefLabel "Ardo-turismoa"@eu .
 
-estur-touristtype:Oil a skos:Concept;
+estur-touristtype:OliveOilTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Oil"@en ;
-  skos:prefLabel "Aceite"@es ;
-  skos:prefLabel "Oli"@ca ;
-  skos:prefLabel "Oli"@ca-valencia ;
-  skos:prefLabel "Aceite"@gl ;
-  skos:prefLabel "Olioa"@eu .
+  skos:prefLabel "Olive oil tourism"@en ;
+  skos:prefLabel "Turismo del aceite"@es ;
+  skos:prefLabel "Oleoturisme"@ca ;
+  skos:prefLabel "Oleoturisme"@ca-valencia ;
+  skos:prefLabel "Oleoturismo"@gl ;
+  skos:prefLabel "Olio-turismoa"@eu .
 
-estur-touristtype:Equestrian a skos:Concept;
+estur-touristtype:EquestrianTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Equestrian"@en ;
-  skos:prefLabel "Ecuestre"@es ;
-  skos:prefLabel "Eqüestre"@ca ;
-  skos:prefLabel "Eqüestre"@ca-valencia ;
-  skos:prefLabel "Ecuestre"@gl ;
-  skos:prefLabel "Zaldikoa"@eu .
+  skos:prefLabel "Equestrian tourism"@en ;
+  skos:prefLabel "Turismo ecuestre"@es ;
+  skos:prefLabel "Turisme eqüestre"@ca ;
+  skos:prefLabel "Turisme eqüestre"@ca-valencia ;
+  skos:prefLabel "Turismo ecuestre"@gl ;
+  skos:prefLabel "Zaldi-turismoa"@eu .
 
-estur-touristtype:Gastronomy a skos:Concept;
+estur-touristtype:GastronomyTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Gastronomy"@en ;
-  skos:prefLabel "Gastronomía"@es ;
-  skos:prefLabel "Gastronomia"@ca ;
-  skos:prefLabel "Gastronomia"@ca-valencia ;
-  skos:prefLabel "Gastronomía"@gl ;
-  skos:prefLabel "Gastronomia"@eu .
+  skos:prefLabel "Gastronomy tourism"@en ;
+  skos:prefLabel "Turismo gastronómico"@es ;
+  skos:prefLabel "Turisme gastronòmic"@ca ;
+  skos:prefLabel "Turisme gastronòmic"@ca-valencia ;
+  skos:prefLabel "Turismo gastronómico"@gl ;
+  skos:prefLabel "Gastronomia-turismoa"@eu .
 
-estur-touristtype:Health a skos:Concept;
+estur-touristtype:HealthTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Health"@en ;
-  skos:prefLabel "Salud"@es ;
-  skos:prefLabel "Salut"@ca ;
-  skos:prefLabel "Salut"@ca-valencia ;
-  skos:prefLabel "Saúde"@gl ;
-  skos:prefLabel "Osasuna"@eu .
+  skos:prefLabel "Health tourism"@en ;
+  skos:prefLabel "Turismo de salud"@es ;
+  skos:prefLabel "Turisme de salut"@ca ;
+  skos:prefLabel "Turisme de salut"@ca-valencia ;
+  skos:prefLabel "Turismo de saúde"@gl ;
+  skos:prefLabel "Osasun-turismoa"@eu .
 
-estur-touristtype:Language a skos:Concept;
+estur-touristtype:LanguageTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Language"@en ;
-  skos:prefLabel "Idioma"@es ;
-  skos:prefLabel "Idioma"@ca ;
-  skos:prefLabel "Idioma"@ca-valencia ;
-  skos:prefLabel "Idioma"@gl ;
-  skos:prefLabel "Hizkuntza"@eu .
+  skos:prefLabel "Language tourism"@en ;
+  skos:prefLabel "Turismo idiomático"@es ;
+  skos:prefLabel "Turisme idiomàtic"@ca ;
+  skos:prefLabel "Turisme idiomàtic"@ca-valencia ;
+  skos:prefLabel "Turismo idiomático"@gl ;
+  skos:prefLabel "Hizkuntza-turismoa"@eu .
 
-estur-touristtype:Nature a skos:Concept;
+estur-touristtype:NatureTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Nature"@en ;
-  skos:prefLabel "Naturaleza"@es ;
-  skos:prefLabel "Natura"@ca ;
-  skos:prefLabel "Natura"@ca-valencia ;
-  skos:prefLabel "Natureza"@gl ;
-  skos:prefLabel "Natura"@eu .
+  skos:prefLabel "Nature tourism"@en ;
+  skos:prefLabel "Turismo de naturaleza"@es ;
+  skos:prefLabel "Turisme de natura"@ca ;
+  skos:prefLabel "Turisme de natura"@ca-valencia ;
+  skos:prefLabel "Turismo de natureza"@gl ;
+  skos:prefLabel "Natur turismoa"@eu .
 
-estur-touristtype:Party a skos:Concept;
+estur-touristtype:PartyTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Party"@en ;
-  skos:prefLabel "Fiesta"@es ;
-  skos:prefLabel "Festa"@ca ;
-  skos:prefLabel "Festa"@ca-valencia ;
-  skos:prefLabel "Festa"@gl ;
-  skos:prefLabel "Jaia"@eu .
+  skos:prefLabel "Party tourism"@en ;
+  skos:prefLabel "Turismo de fiesta"@es ;
+  skos:prefLabel "Turisme de festa"@ca ;
+  skos:prefLabel "Turisme de festa"@ca-valencia ;
+  skos:prefLabel "Turismo de festa"@gl ;
+  skos:prefLabel "Jaia-turismoa"@eu .
 
-estur-touristtype:Pet a skos:Concept;
+estur-touristtype:PetTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Pet"@en ;
-  skos:prefLabel "Mascotas"@es ;
-  skos:prefLabel "Animals de companyia"@ca ;
-  skos:prefLabel "Animals de companyia"@ca-valencia ;
-  skos:prefLabel "Mascotas"@gl ;
-  skos:prefLabel "Maskotak"@eu .
+  skos:prefLabel "Pet tourism"@en ;
+  skos:prefLabel "Turismo con mascotas"@es ;
+  skos:prefLabel "Turisme amb animals de companyia"@ca ;
+  skos:prefLabel "Turisme amb animals de companyia"@ca-valencia ;
+  skos:prefLabel "Turismo con mascotas"@gl ;
+  skos:prefLabel "Maskotekin egindako turismoa"@eu .
 
-estur-touristtype:Religion a skos:Concept;
+estur-touristtype:ReligionTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Religion"@en ;
-  skos:prefLabel "Religión"@es ;
-  skos:prefLabel "Religió"@ca ;
-  skos:prefLabel "Religió"@ca-valencia ;
-  skos:prefLabel "Relixión"@gl ;
-  skos:prefLabel "Erlijioa"@eu .
+  skos:prefLabel "Religious tourism"@en ;
+  skos:prefLabel "Turismo religioso"@es ;
+  skos:prefLabel "Turisme religiós"@ca ;
+  skos:prefLabel "Turisme religiós"@ca-valencia ;
+  skos:prefLabel "Turismo relixioso"@gl ;
+  skos:prefLabel "Erlijio-turismoa"@eu .
 
-estur-touristtype:Rural a skos:Concept;
+estur-touristtype:RuralTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Rural"@en ;
-  skos:prefLabel "Rural"@es ;
-  skos:prefLabel "Rural"@ca ;
-  skos:prefLabel "Rural"@ca-valencia ;
-  skos:prefLabel "Rural"@gl ;
-  skos:prefLabel "Landakoa"@eu .
+  skos:prefLabel "Rural tourism"@en ;
+  skos:prefLabel "Turismo rural"@es ;
+  skos:prefLabel "Turisme rural"@ca ;
+  skos:prefLabel "Turisme rural"@ca-valencia ;
+  skos:prefLabel "Turismo rural"@gl ;
+  skos:prefLabel "Landa-turismoa"@eu .
 
-estur-touristtype:Shopping a skos:Concept;
+estur-touristtype:ShoppingTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Shopping"@en ;
-  skos:prefLabel "Compras"@es ;
-  skos:prefLabel "Compres"@ca ;
-  skos:prefLabel "Compres"@ca-valencia ;
-  skos:prefLabel "Compras"@gl ;
-  skos:prefLabel "Erosketak"@eu .
+  skos:prefLabel "Shopping tourism"@en ;
+  skos:prefLabel "Turismo de compras"@es ;
+  skos:prefLabel "Turisme de compres"@ca ;
+  skos:prefLabel "Turisme de compres"@ca-valencia ;
+  skos:prefLabel "Turismo de compras"@gl ;
+  skos:prefLabel "Erosketa-turismoa"@eu .
 
-estur-touristtype:Sports a skos:Concept;
+estur-touristtype:SportsTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Sports"@en ;
-  skos:prefLabel "Deporte"@es ;
-  skos:prefLabel "Esport"@ca ;
-  skos:prefLabel "Esport"@ca-valencia ;
-  skos:prefLabel "Deporte"@gl ;
-  skos:prefLabel "Kirola"@eu .
+  skos:prefLabel "Sports tourism"@en ;
+  skos:prefLabel "Turismo deportivo"@es ;
+  skos:prefLabel "Turisme esportiu"@ca ;
+  skos:prefLabel "Turisme esportiu"@ca-valencia ;
+  skos:prefLabel "Turismo deportivo"@gl ;
+  skos:prefLabel "Kirol-turismoa"@eu .
 
-estur-touristtype:SunAndBeach a skos:Concept;
+estur-touristtype:SunAndBeachTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Sun and beach"@en ;
-  skos:prefLabel "Sol y playa"@es ;
-  skos:prefLabel "Sol i platja"@ca ;
-  skos:prefLabel "Sol i platja"@ca-valencia ;
-  skos:prefLabel "Sol e praia"@gl ;
-  skos:prefLabel "Eguzkia eta hondartza"@eu .
+  skos:prefLabel "Sun and beach tourism"@en ;
+  skos:prefLabel "Turismo de sol y playa"@es ;
+  skos:prefLabel "Turisme de sol i platja"@ca ;
+  skos:prefLabel "Turisme de sol i platja"@ca-valencia ;
+  skos:prefLabel "Turismo de sol e praia"@gl ;
+  skos:prefLabel "Eguzki- eta hondartza-turismoa"@eu .
 
-estur-touristtype:Thermal a skos:Concept;
+estur-touristtype:ThermalTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Thermal"@en ;
-  skos:prefLabel "Termal"@es ;
-  skos:prefLabel "Termal"@ca ;
-  skos:prefLabel "Termal"@ca-valencia ;
-  skos:prefLabel "Termal"@gl ;
-  skos:prefLabel "Termala"@eu .
+  skos:prefLabel "Thermal tourism"@en ;
+  skos:prefLabel "Turismo termal"@es ;
+  skos:prefLabel "Turisme termal"@ca ;
+  skos:prefLabel "Turisme termal"@ca-valencia ;
+  skos:prefLabel "Turismo termal"@gl ;
+  skos:prefLabel "Turismo termala"@eu .
 
-estur-touristtype:Urban a skos:Concept;
+estur-touristtype:UrbanTourism a skos:Concept;
   skos:inScheme estur-kos:TouristType;
-  skos:prefLabel "Urban"@en ;
-  skos:prefLabel "Ciudad"@es ;
-  skos:prefLabel "Ciutat"@ca ;
-  skos:prefLabel "Ciutat"@ca-valencia ;
-  skos:prefLabel "Cidade"@gl ;
-  skos:prefLabel "Hiria"@eu .
+  skos:prefLabel "Urban tourism"@en ;
+  skos:prefLabel "Turismo urbano"@es ;
+  skos:prefLabel "Turisme urbà"@ca ;
+  skos:prefLabel "Turisme urbà"@ca-valencia ;
+  skos:prefLabel "Turismo urbano"@gl ;
+  skos:prefLabel "Hiri-turismoa"@eu .
+
+estur-touristtype:Astrotourism a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Astrotourism"@en ;
+  skos:prefLabel "Astroturismo"@es ;
+  skos:prefLabel "Astroturisme"@ca ;
+  skos:prefLabel "Astroturisme"@ca-valencia ;
+  skos:prefLabel "Astroturismo"@gl ;
+  skos:prefLabel "Astroturismoa"@eu .
+
+estur-touristtype:CycleTourism a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Cycle tourism"@en ;
+  skos:prefLabel "Cicloturismo"@es ;
+  skos:prefLabel "Cicloturisme"@ca ;
+  skos:prefLabel "Cicloturisme"@ca-valencia ;
+  skos:prefLabel "Cicloturismo"@gl ;
+  skos:prefLabel "Bizikleta-turismoa"@eu .
+
+estur-touristtype:BirdwatchingTourism a skos:Concept;
+  skos:inScheme estur-kos:TouristType;
+  skos:prefLabel "Birdwatching tourism"@en ;
+  skos:prefLabel "Turismo ornitológico"@es ;
+  skos:prefLabel "Turisme ornitològic"@ca ;
+  skos:prefLabel "Turisme ornitològic"@ca-valencia ;
+  skos:prefLabel "Turismo ornitolóxico"@gl ;
+  skos:prefLabel "Hegaztiak behatzeko turismoa"@eu .
 
