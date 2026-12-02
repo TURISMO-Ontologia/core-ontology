@@ -50,7 +50,7 @@ Figura 1.4. Relaciones entre la clase Entidad turística, su subclase Propuesta 
    
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
-<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.4.
+<p>Finalmente, en la Figura 1.5 se muestran las propiedades principales aplicables a los recursos de la clase <a href="#TourismEntity">Entidad turística</a>: <a href="#hasAdditionalInformation">tiene información adicional</a>, <a href="#hasDescription">tiene descripción</a>, <a href="#hasMultimedia">tiene multimedia</a>, y <a href="#isVisible">es visible</a>. Para los tres primeros también se muestran las propiedades aplicables a las clases de destino <a href="#AdditionalInformation">Información adicional</a>, <a href="#Description">Descripción</a> y <a href="#Multimedia">Multimedia</a>. Esta clase también está relacionada con la clase <a href="#Visibility">Visibilidad</a>, que no se muestra en la figura y se describe en la Sección 3.3.
     
 <p><center><img src="images/fig1-5-tourism-entity-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 1.5. Propiedades y relaciones de la clase Entidad turística.</figcaption></center></p> 
@@ -63,7 +63,7 @@ Figura 1.5. Propiedades y relaciones de la clase Entidad turística.</figcaption
 <p><center><img src="images/fig2-1-place-hierarchy.png" style="max-width: 100%; height: auto;"/><figcaption>
 Figura 2.1. La clase Lugar, sus subclases y relaciones con Entidad turística.</figcaption></center></p> 
 
-<p>Varias de las subclases de <a href="#TourismEntity">Entidad turística</a> son también subclases de <a href="#Place">Lugar</a> (<a href="#TourismDestination">Destino turístico</a>, <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>). Asimismo, varias subclases de la clase <a href="#TourismResource">Recurso turístico</a>, tales como los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a>, <a href="#NaturalResource">Recursos Naturales</a> y <a href="#Route">Rutas</a>, son también subclases de <a href="#Place">Lugar</a>. Estas tres clases se describirán con más detalle en la sección 3.3, junto con la clase <a href="#GastronomicResource">Recurso Gastronómico</a>, que es la única que no se considera como un tipo de <a href="#Place">Lugar</a>. El <a href="#Place">Lugar</a> puede estar relacionado con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
+<p>Varias de las subclases de <a href="#TourismEntity">Entidad turística</a> son también subclases de <a href="#Place">Lugar</a> (<a href="#TourismDestination">Destino turístico</a>, <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a>, <a href="#PublicService">Servicio público</a> e <a href="#TransportInfrastructure">Infraestructura de transporte</a>). Asimismo, varias subclases de la clase <a href="#TourismResource">Recurso turístico</a>, tales como los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a>, <a href="#NaturalResource">Recursos Naturales</a> y <a href="#Route">Rutas</a>, son también subclases de <a href="#Place">Lugar</a>. Estas tres clases se describirán con más detalle en la sección 3.2, junto con la clase <a href="#GastronomicResource">Recurso Gastronómico</a>, que es la única que no se considera como un tipo de <a href="#Place">Lugar</a>. El <a href="#Place">Lugar</a> puede estar relacionado con una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
     
 <p>Un aspecto relevante de la clase <a href="#Place">Lugar</a> es el hecho de que puede tener como mucho una <a href="#Location">Localización</a> asociada (mediante la relación <a href="#hasLocation">tiene localización</a>). Esta clase permite representar la dirección postal y/o sus coordenadas geográficas. Esta relación también se puede aplicar a las instancias de las clases <a href="#DestinationExperience">Experiencia en destino</a> y <a href="#Event">Evento</a>. </p>
     
@@ -73,7 +73,8 @@ Figura 2.1. La clase Lugar, sus subclases y relaciones con Entidad turística.</
 
 <p>A continuación se muestra un ejemplo de una instancia de la clase <a href="#Place">Lugar</a>, concretamente una churrería, con su <a href="#Location">Localización</a> correspondiente, que contiene la dirección y el punto geográfico correspondiente.</p>
 
-<pre><textarea style="resize:none" readonly id="code1" name="code" rows="35" cols="100">
+<pre><textarea style="resize:none" readonly id="codechurreria" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
 @prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
 @prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
 @prefix ex: &lt;https://example.org/resource/&gt; .
@@ -84,11 +85,11 @@ ex:ChurreriaSanLorenzo a estur:ChurroShop ;
 
 ex:ChurreriaSanLorenzoLocation a estur:Location ;
   rdfs:label "Localización de la churrería San Lorenzo" ;
-  estur:streetAddress "C/ del Cerro del Aire, 11" ;
-  estur:city "Galapagar" ;
-  estur:province "Madrid" ;
-  estur:autonomousCommunity "Madrid" ;
-  estur:country "España" ;
+  estur:streetAddress "C/ del Cerro del Aire, 11"@es ;
+  estur:municipality "Galapagar"@es ;
+  estur:province "Madrid"@es ;
+  estur:autonomousCommunity "Madrid"@es ;
+  estur:country "España"@es ;
   geosparql:hasGeometry ex:ChurreriaSanLorenzoGeometry .
   
 ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
@@ -109,13 +110,13 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
   geosparql:hasSerialization "https://example.org/resource/ChurreriaSanLorenzoGeometry/data"^^xsd:anyURI .
 </textarea></pre>
     <script>
-      var editor2 = CodeMirror.fromTextArea(document.getElementById("code1"), {
+      var editor12 = CodeMirror.fromTextArea(document.getElementById("codechurreria"), {
         mode: "text/turtle",
         matchBrackets: true
       });
  </script>
     
-<h3>3.3. Descripciones detalladas de clases relevantes</h3>    
+<h3>3.2. Descripciones detalladas de clases relevantes</h3>    
     
 <p>A continuación se describen de forma más detallada las clases más relevantes de la ontología, incluyendo referencias a sus atributos y relaciones principales, y a sus subclases.</p>
     
@@ -123,7 +124,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Cuando el rango de una relación es un <a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a> perteneciente a una lista normalizada de valores (representada como un <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme">skos:ConceptScheme</a>), estos se representan con una caja azul donde se indica el nombre de la lista correspondiente.</p>
 
-<h4>3.3.1. Servicio turístico</h4>
+<h4>3.2.1. Servicio turístico</h4>
 
 <p>Un <a href="#TourismService">Servicio turístico</a> es una prestación destinada a satisfacer las necesidades del turista en el destino. Puede ser de varios tipos (subclases), tal como se ilustra en la Figura 3.1: <a href="#AdventureActivity">Actividad de aventura</a>, <a href="#AgrotourismExperience">Experiencia agroturística</a>, <a href="#DestinationExperience">Experiencia en destino</a>, <a href="#FoodAndBeverageService">Servicio de comidas y bebidas</a>, <a href="#HolidayPackage">Paquete turístico</a>, <a href="#LodgingService">Servicio de hospedaje</a>,  <a href="#TicketOrEntrance">Ticket o Entrada</a>, <a href="#Tour">Visita guiada</a>, <a href="#TransportService">Servicio de transporte</a> y <a href="#VehicleExperience">Experiencia en vehículo</a>. </p> 
 
@@ -131,7 +132,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 
 <p>Un <a href="#TourismService">Servicio turístico</a> puede tener reconocimientos asociados. Un <a href="#Acknowledgement">Reconocimiento</a> representa los logros o distinciones otorgadas a personas, empresas o productos por cumplir con ciertos estándares o criterios específicos. Ejemplos de reconocimientos pueden ser el número de estrellas de un hotel, la consideración de que una playa tiene bandera azul, una estrella Michelín para un restaurante, etc.</p>
     
-<p>Un servicio tiene una <a href="#PriceSpecification">Especificación de precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
+<p>Un servicio tiene una <a href="#PriceSpecification">Especificación del precio</a>. La Especificación de precio consiste en el coste total del producto o servicio, que puede incluir impuestos, cargos o reducciones en las tarifas.</p>
     
 <p>El Servicio turístico tiene una <a href="#Schedule">Programación</a>. La programación permite definir la validez, duración y recurrencia de, por ejemplo, una especificación del precio en condiciones normales y, aún más importante, de promociones y propuestas especiales que las empresas deseen ofrecer.</p>
     
@@ -153,7 +154,45 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Como se ha comentado anteriormente, existen más subclases de la clase <a href="#TourismService">Servicio turístico</a>, cada una de las cuales tiene sus propiedades correspondientes, que no se especifican en esta documentación.</p>
 
-<h4>3.3.2. Organización turística</h4>
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de una <a href="#AgrotourismExperience">Experiencia agroturística</a> relacionada con el aceite de oliva. La experiencia tiene una <a href="#hasPriceClass">gama de precios</a> media, <a href="#includes">incluye</a> una cata de aceites y una visita a un olivar, y es <a href="#offeredBy">ofrecida por</a> la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X. Tiene como <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a> una <a href="#OliveOilMill">Almazara</a> llamada Almazara de Úbeda. Se ofrece en español e inglés (<a href="#availableLanguage">idioma disponible</a>), tiene una <a href="#maximumAttendeeCapacity">capacidad máxima de asistentes</a> de 10 personas y está dirigida al <a href="#touristType">tipo de turista</a> de turismo del aceite. Para simplificar, el ejemplo omite algunos datos: al ser una <a href="#TourismEntity">Entidad turística</a>, la experiencia debería tener también al menos una <a href="#Description">Descripción</a> (<a href="#hasDescription">tiene descripción</a>) y un elemento <a href="#Multimedia">Multimedia</a> (<a href="#hasMultimedia">tiene multimedia</a>).</p>
+    
+<pre><textarea style="resize:none" readonly id="codeagrotourismexperience" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-agrotourismexperiencetype: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceType/&gt; .
+@prefix estur-agrotourismexperiencerelatedproduct: &lt;https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceRelatedProduct/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix estur-language: &lt;https://ontologia.segittur.es/turismo/kos/Language/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:ExperienciaAceiteUbeda a estur:AgrotourismExperience ;
+  estur:name "Cata de aceites y visita a un olivar en Úbeda"@es ;
+  estur:includes "Cata de aceites de oliva virgen extra y visita guiada a un olivar"@es ;
+  estur:agrotourismExperienceType
+    estur-agrotourismexperiencetype:Sampling ,
+    estur-agrotourismexperiencetype:Visit ;
+  estur:agrotourismExperienceRelatedProduct estur-agrotourismexperiencerelatedproduct:Oil ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:availableLanguage estur-language:spa , estur-language:eng ;
+  estur:maximumAttendeeCapacity "10"^^xsd:int ;
+  estur:touristType estur-touristtype:OliveOilTourism ;
+  estur:offeredBy ex:AlmazaraX ;
+  estur:relatedTourismOrRelatedFacility ex:AlmazaraUbeda .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es .
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es .
+</textarea></pre>
+    <script>
+      var editor3 = CodeMirror.fromTextArea(document.getElementById("codeagrotourismexperience"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
+<h4>3.2.2. Organización turística</h4>
 
 <p>Una <a href="#TourismOrganisation">Organización turística</a> tiene una jerarquía de subclases que está representada, junto con las relaciones de la clase principal, en la Figura 4.1.</p>
     
@@ -166,13 +205,84 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 
 <p>Algunas otras propiedades y relaciones relevantes son la de <a href="#additionalClassification">clasificación adicional</a>, que ya se ha descrito en secciones anteriores, y la de <a href="#offers">ofrecer</a> distintos tipos de servicios turísticos, eventos, experiencias en destino o promociones especiales.</p> 
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la <a href="#ComplementaryActivitiesCompany">Empresa de actividades complementarias</a> Almazara-X, que ofrece la experiencia agroturística del ejemplo de la sección anterior (<a href="#offers">ofrece</a>). La empresa tiene un <a href="#ContactPoint">Punto de contacto</a> (<a href="#hasContactPoint">tiene punto de contacto</a>) con teléfono, correo electrónico y web, y está relacionada (<a href="#hasTourismOrRelatedFacility">tiene recurso o instalación asociada</a>) con dos instalaciones: la <a href="#OliveOilMill">Almazara</a> de Úbeda, cuya <a href="#Location">Localización</a> se sitúa en una dirección imaginaria de Úbeda, y un <a href="#OliveGrove">Olivar</a> cercano. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> (<a href="#hasSocialMediaProfile">tiene perfil de redes sociales</a>) en Instagram y en X, y dos <a href="#Acknowledgement">Reconocimientos</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>): una <a href="#Certification">Certificación</a> de producción ecológica de su aceite, de tipo certificación de productos agroalimentarios, y un <a href="#Label">Distintivo</a> de producto de proximidad. Como en el ejemplo anterior, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codecomplementaryactivitiescompany" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix estur-labeltype: &lt;https://ontologia.segittur.es/turismo/kos/LabelType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es ;
+  estur:hasContactPoint ex:AlmazaraXContacto ;
+  estur:hasTourismOrRelatedFacility ex:AlmazaraUbeda , ex:OlivarLomaUbeda ;
+  estur:offers ex:ExperienciaAceiteUbeda ;
+  estur:hasSocialMediaProfile ex:AlmazaraXInstagram , ex:AlmazaraXPerfilX ;
+  estur:hasAcknowledgement ex:AlmazaraXCertificacionEcologica , ex:AlmazaraXProductoProximidad .
+
+# Punto de contacto de la empresa (datos ficticios)
+
+ex:AlmazaraXContacto a estur:ContactPoint ;
+  estur:telephone "+34 953 000 000" ;
+  estur:email "info@almazara-x.example" ;
+  estur:web "https://almazara-x.example"@es .
+
+# Instalaciones turísticas o vinculadas de la empresa
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es ;
+  estur:hasLocation ex:AlmazaraUbedaLocalizacion .
+
+ex:AlmazaraUbedaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Olivo, 12"@es ;
+  estur:postalCode "23400" ;
+  estur:municipality "Úbeda"@es ;
+  estur:province "Jaén"@es ;
+  estur:autonomousCommunity "Andalucía"@es ;
+  estur:country "España"@es .
+
+ex:OlivarLomaUbeda a estur:OliveGrove ;
+  estur:name "Olivar de la Loma de Úbeda"@es .
+
+# Perfiles en redes sociales
+
+ex:AlmazaraXInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/almazara_x_ejemplo" .
+
+ex:AlmazaraXPerfilX a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:X ;
+  estur:url "https://x.com/almazara_x_ejemplo" .
+
+# Reconocimientos: una certificación de producto agroalimentario y un distintivo
+
+ex:AlmazaraXCertificacionEcologica a estur:Certification ;
+  estur:name "Certificación de producción ecológica de aceite de oliva virgen extra"@es ;
+  estur:certificationType estur-certificationtype:AgriculturalProductCertification ;
+  estur:recognizedBy "Entidad certificadora de producción ecológica"@es ;
+  estur:validFrom "2026-01-01"^^xsd:date ;
+  estur:validThrough "2028-12-31"^^xsd:date .
+
+ex:AlmazaraXProductoProximidad a estur:Label ;
+  estur:name "Producto de proximidad"@es ;
+  estur:labelType estur-labeltype:LocallySourcedProduct .
+</textarea></pre>
+    <script>
+      var editor4 = CodeMirror.fromTextArea(document.getElementById("codecomplementaryactivitiescompany"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p>En la Figura 4.2 se presentan los atributos de la clase principal y los atributos y relaciones de algunas de sus subclases.</p>
 
 <p><center><img src="images/fig4-2-tourism-organisation-with-data-properties.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 4.2. La clase Organización turística y algunas de sus subclases, con relaciones y atributos relevantes.</figcaption></center></p>  
 
 <p>Una <a href="#VehicleRentalCompany">Empresa de alquiler de vehículos</a> puede ofrecer distintos <a href="#vehicleType">tipos de vehículo</a>, que están codificados en una lista normalizada de valores. Un <a href="#TourismIntermediary">Intermediario turístico</a> atiende a distintos <a href="#touristType">tipos de turista</a> y <a href="#travelUnit">unidades de viaje</a>. Estas propiedades están también relacionadas con listas normalizadas de valores.</p>
 
-<h4>3.3.3. Instalación turística o vinculada</h4> 
+<h4>3.2.3. Instalación turística o vinculada</h4> 
 
 <p>La clase <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> se utiliza para referirse a las infraestructuras y servicios que están diseñados tanto para satisfacer las necesidades de los turistas como para brindar beneficios a los residentes locales. Esta clase se divide en varias subclases, como se muestra en la figura 5.1: <a href="#AccommodationEstablishment">Establecimiento alojativo</a>, <a href="#AgrotourismFacility">Instalación agroturística</a>, <a href="#EducationalFacility">Instalación educativa</a>, <a href="#EventAttendanceFacility">Instalación para eventos</a>,<a href="#FoodEstablishment">Establecimiento de restauración</a>, <a href="#HealthAndWellnessFacility">Instalación de salud y bienestar</a>, <a href="#LeisureAndCultureFacility">Instalación de cultura y ocio</a>, <a href="#LocalBusiness">Negocio local</a> (que en la figura aparece también con sus subclases), <a href="#PartyAndEntertainmentFacility">Instalación para fiestas y entretenimiento</a>, <a href="#SportFacility">Instalación deportiva</a> y <a href="#VehicleRentalAgency">Agencia de alquiler de vehículos</a>. Todas estas subclases tienen a su vez una jerarquía de subclases adicional, de uno o dos niveles de profundidad.</p>
  
@@ -184,17 +294,171 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
         
 <p>Como se muestra en la parte baja de la figura, con puntos suspensivos, la mayor parte de las subclases de <a href="#TourismOrRelatedFacility">Instalación turística o vinculada</a> tienen una propiedad que permite indicar los servicios adicionales que ofrecen, cuyos valores pertenecen a listas normalizadas de valores.</p> 
     
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de la Almazara de Úbeda, que se ha utilizado en los ejemplos anteriores. Es una <a href="#OliveOilMill">Almazara</a>, una de las subclases de <a href="#AgrotourismFacility">Instalación agroturística</a>, y está <a href="#offeredBy">ofrecida por</a> la empresa Almazara-X. Tiene un <a href="#registrationNumber">número de registro</a>, está dirigida al <a href="#touristType">tipo de turista</a> de turismo del aceite y a la <a href="#travelUnit">unidad de viaje</a> de grupos, y ofrece varios servicios adicionales (<a href="#hasAdditionalTourismOrRelatedFacilityService">tiene servicio adicional de la instalación turística o vinculada</a>): aparcamiento, punto de información y wifi. Además, tiene <a href="#SocialMediaProfile">perfiles en redes sociales</a> en Instagram y TripAdvisor, y una <a href="#Certification">Certificación</a> (<a href="#hasAcknowledgement">tiene reconocimiento</a>) de la Marca Q de Calidad Turística. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeoliveoilmill" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-additionaltourismorrelatedfacilityservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalTourismOrRelatedFacilityService/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es ;
+  estur:registrationNumber "RTA-JA-00123" ;
+  estur:offeredBy ex:AlmazaraX ;
+  estur:touristType estur-touristtype:OliveOilTourism ;
+  estur:travelUnit estur-travelunit:Group ;
+  estur:hasAdditionalTourismOrRelatedFacilityService
+    estur-additionaltourismorrelatedfacilityservice:ParkingFacility ,
+    estur-additionaltourismorrelatedfacilityservice:InformationPoint ,
+    estur-additionaltourismorrelatedfacilityservice:Wifi ;
+  estur:hasSocialMediaProfile ex:AlmazaraUbedaInstagram , ex:AlmazaraUbedaTripAdvisor ;
+  estur:hasAcknowledgement ex:AlmazaraUbedaMarcaQ .
+
+# Perfiles en redes sociales (datos ficticios)
+
+ex:AlmazaraUbedaInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/almazara_de_ubeda_ejemplo" .
+
+ex:AlmazaraUbedaTripAdvisor a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:TripAdvisor ;
+  estur:url "https://www.tripadvisor.es/almazara_de_ubeda_ejemplo" .
+
+# Reconocimiento: certificación de calidad turística
+
+ex:AlmazaraUbedaMarcaQ a estur:Certification ;
+  estur:name "Marca Q de Calidad Turística"@es ;
+  estur:certificationType estur-certificationtype:QTourismQualityMark ;
+  estur:recognizedBy "Instituto para la Calidad Turística Española (ICTE)"@es ;
+  estur:validFrom "2026-03-01"^^xsd:date ;
+  estur:validThrough "2029-02-28"^^xsd:date .
+</textarea></pre>
+    <script>
+      var editor5 = CodeMirror.fromTextArea(document.getElementById("codeoliveoilmill"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p>Las conceptualizaciones detalladas de <a href="#AccommodationEstablishment">Establecimiento alojativo</a> y de <a href="#FoodEstablishment">Establecimiento de restauración</a> pueden verse en las Figuras 5.2 y 5.3 respectivamente.</p>
  
 <p><center><img src="images/fig5-2-accommodation-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.2. La clase Instalación alojativa y sus propiedades y relaciones</figcaption></center></p> 
 
 <p>El <a href="#AccommodationEstablishment">Establecimiento alojativo</a> se describe con varias propiedades o atributos: <a href="#autonomousCheckIn">check-in autónomo</a>, <a href="#checkInTime">hora de llegada</a>, <a href="#checkOutTime">hora de salida</a>, <a href="#numberOfAccommodationUnits">número de unidades de alojamiento</a> y <a href="#numberOfBeds">número de camas</a>. Asimismo, tiene varias propiedades que toman como valor un valor de una lista normalizada de valores, para representar distintos aspectos del establecimiento: <a href="#hasPriceClass">gama de precios</a>, <a href="#accommodationRateType">tipo de tarifa de alojamiento</a>, <a href="#accommodationRating">clasificación del alojamiento</a>, <a href="#accommodationUnitCategory">tipo de unidad de alojamiento</a> y <a href="#hasAdditionalAccommodationService">tiene servicio adicional de alojamiento</a>. 
 
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#Hotel">Hotel</a> en Peñafiel. El hotel no tiene <a href="#autonomousCheckIn">check-in autónomo</a>, su <a href="#checkInTime">hora de llegada</a> es a las 15:00 y su <a href="#checkOutTime">hora de salida</a> a las 12:00, y tiene 20 habitaciones (<a href="#numberOfAccommodationUnits">número de unidades de alojamiento</a>) y 30 camas (<a href="#numberOfBeds">número de camas</a>). Su <a href="#accommodationRating">clasificación del alojamiento</a> es de 3 estrellas y su <a href="#hasPriceClass">gama de precios</a> es media. Además, se indican los <a href="#accommodationRateType">tipos de tarifa de alojamiento</a> y los <a href="#accommodationUnitCategory">tipos de unidad de alojamiento</a> disponibles, varios servicios adicionales (<a href="#hasAdditionalAccommodationService">tiene servicio adicional del alojamiento</a>), los <a href="#paymentMethod">métodos de pago</a> aceptados, el <a href="#touristType">tipo de turista</a> al que se dirige (turismo del vino, al estar en la Ribera del Duero) y su <a href="#Location">Localización</a>. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeaccommodationestablishment" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-accommodationratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRatingSystem/&gt; .
+@prefix estur-accommodationratetype: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationRateType/&gt; .
+@prefix estur-accommodationunitcategory: &lt;https://ontologia.segittur.es/turismo/kos/AccommodationUnitCategory/&gt; .
+@prefix estur-additionalaccommodationservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix estur-paymentmethod: &lt;https://ontologia.segittur.es/turismo/kos/PaymentMethod/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:HotelVinasPenafiel a estur:Hotel ;
+  estur:name "Hotel Las Viñas de Peñafiel"@es ;
+  estur:hasLocation ex:HotelVinasPenafielLocalizacion ;
+  estur:parador false ;
+  estur:autonomousCheckIn false ;
+  estur:checkInTime "15:00" ;
+  estur:checkOutTime "12:00" ;
+  estur:numberOfAccommodationUnits "20"^^xsd:int ;
+  estur:numberOfBeds "30"^^xsd:int ;
+  estur:accommodationRating estur-accommodationratingsystem:ThreeStars ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:accommodationRateType
+    estur-accommodationratetype:AccommodationOnly ,
+    estur-accommodationratetype:AccommodationWithBreakfast ;
+  estur:accommodationUnitCategory
+    estur-accommodationunitcategory:SingleRoom ,
+    estur-accommodationunitcategory:DoubleRoom ,
+    estur-accommodationunitcategory:TwinRoom ;
+  estur:hasAdditionalAccommodationService
+    estur-additionalaccommodationservice:Reception ,
+    estur-additionalaccommodationservice:Restaurant ,
+    estur-additionalaccommodationservice:Bar ,
+    estur-additionalaccommodationservice:ParkingFacility ,
+    estur-additionalaccommodationservice:AirConditioning ,
+    estur-additionalaccommodationservice:Heating ;
+  estur:paymentMethod estur-paymentmethod:BankCard , estur-paymentmethod:Cash ;
+  estur:touristType estur-touristtype:WineTourism .
+
+# Localización del hotel (dirección ficticia)
+
+ex:HotelVinasPenafielLocalizacion a estur:Location ;
+  estur:streetAddress "Calle de la Ribera, 5"@es ;
+  estur:postalCode "47300" ;
+  estur:municipality "Peñafiel"@es ;
+  estur:province "Valladolid"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .
+</textarea></pre>
+    <script>
+      var editor6 = CodeMirror.fromTextArea(document.getElementById("codeaccommodationestablishment"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 <p><center><img src="images/fig5-3-food-establishment.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 5.3. La clase Establecimiento de restauración y sus propiedades y relaciones</figcaption></center></p> 
  
 <p>Con respecto al <a href="#FoodEstablishment">Establecimiento de restauración</a>, también tiene una serie de propiedades o atributos (<a href="#averagePricePerPerson">precio medio por persona</a>), y relaciones cuyos valores son otras instancias (<a href="#hasPriceSpecification">especificación de precio</a> y <a href="#offersGastronomicResource">ofrece recurso gastronómico</a>) o listas normalizadas de valores: <a href="#hasPriceClass">gama de precios</a>, <a href="#servesCuisine">sirve tipo de cocina</a>, <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a>, <a href="#menuOptions">opciones de menú</a> y <a href="#hasAdditionalFoodEstablishmentService">tiene servicio adicional del establecimiento de restauración</a>.</p>
 
-<h4>3.3.4. Recurso turístico</h4>
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#Restaurant">Restaurante</a> en Segovia, con un <a href="#averagePricePerPerson">precio medio por persona</a> de 40 euros y una <a href="#hasPriceClass">gama de precios</a> media. El restaurante <a href="#offersGastronomicResource">ofrece</a> como <a href="#GastronomicResource">Recurso gastronómico</a> el cochinillo asado, <a href="#servesCuisine">sirve</a> cocina española y de asador, y su <a href="#foodEstablishmentRating">clasificación del establecimiento de restauración</a> es de dos tenedores. Además, se indican algunas <a href="#menuOptions">opciones de la carta</a>, varios servicios adicionales (<a href="#hasAdditionalFoodEstablishmentService">tiene servicio adicional del establecimiento de restauración</a>) y su <a href="#Location">Localización</a>. Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codefoodestablishment" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-cuisinetype: &lt;https://ontologia.segittur.es/turismo/kos/CuisineType/&gt; .
+@prefix estur-foodestablishmentratingsystem: &lt;https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem/&gt; .
+@prefix estur-menuoptions: &lt;https://ontologia.segittur.es/turismo/kos/MenuOptions/&gt; .
+@prefix estur-additionalfoodestablishmentservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalFoodEstablishmentService/&gt; .
+@prefix estur-priceclass: &lt;https://ontologia.segittur.es/turismo/kos/PriceClass/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:RestauranteHornoSegovia a estur:Restaurant ;
+  estur:name "Restaurante El Horno de Segovia"@es ;
+  estur:hasLocation ex:RestauranteHornoSegoviaLocalizacion ;
+  estur:averagePricePerPerson "40.0"^^xsd:float ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:offersGastronomicResource ex:CochinilloAsado ;
+  estur:servesCuisine estur-cuisinetype:SpanishCuisine , estur-cuisinetype:Steakhouse ;
+  estur:foodEstablishmentRating estur-foodestablishmentratingsystem:TwoForks ;
+  estur:menuOptions estur-menuoptions:WineMenu , estur-menuoptions:KidsMenu ;
+  estur:hasAdditionalFoodEstablishmentService
+    estur-additionalfoodestablishmentservice:Terrace ,
+    estur-additionalfoodestablishmentservice:HighChairs .
+
+# Recurso gastronómico que ofrece el restaurante
+
+ex:CochinilloAsado a estur:GastronomicResource ;
+  estur:name "Cochinillo asado"@es .
+
+# Localización del restaurante (dirección ficticia)
+
+ex:RestauranteHornoSegoviaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Acueducto, 10"@es ;
+  estur:postalCode "40001" ;
+  estur:municipality "Segovia"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .
+</textarea></pre>
+    <script>
+      var editor7 = CodeMirror.fromTextArea(document.getElementById("codefoodestablishment"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
+<h4>3.2.4. Recurso turístico</h4>
 <p>Un <a href="#TourismResource">Recurso turístico</a> representa un recurso con un valor significativo y atractivo para los turistas y que es capaz de motivar su desplazamiento. Suelen ser destacados por su belleza escénica, importancia histórica, singularidad cultural o valor recreativo. Ejemplos de recursos turísticos son las <a href="#Route">Rutas</a>, los <a href="#GastronomicResource">Recursos gastronómicos</a>, los <a href="#HistoricalOrCulturalResource">Recursos históricos o culturales</a> o los <a href="#NaturalResource">Recursos naturales</a>. La jerarquía de clases principal, así como los atributos principales, se presentan en la figura 6.1.</p>
 
 <p><center><img src="images/fig6-1-tourism-resource.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 6.1. La clase Recurso turístico y su jerarquía de subclases, propiedades y relaciones principales.</figcaption></center></p> 
@@ -205,14 +469,156 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Finalmente, aunque no se presenta en la figura, es importante destacar que las clases <a href="#HistoricalOrCulturalResource">Recurso histórico o cultural</a> y <a href="#NaturalResource">Recurso natural</a> tienen a su vez un gran número de subclases, representando tipos de recursos específicos en ambas categorías. Esta relación de subclases podrá ir expandiéndose con el tiempo según se vayan añadiendo nuevos casos de uso al espacio de datos.</p>
 
-<h4>3.3.5. Destino turístico</h4>
+<p>A continuación se incluye un ejemplo en RDF (formato Turtle) de un <a href="#NaturalResource">Recurso natural</a>: el Parque Natural de las Hoces del Río Duratón, en la provincia de Segovia, representado como una instancia de la subclase <a href="#NaturalPark">Parque natural</a>. El parque tiene <a href="#publicAccess">acceso público</a> y está dirigido a varios <a href="#touristType">tipos de turista</a> (turismo de naturaleza, ecoturismo y turismo ornitológico) y a todas las <a href="#travelUnit">unidades de viaje</a>. Su <a href="#Location">Localización</a> recoge los tres municipios por los que se extiende (Sepúlveda, Sebúlcor y Carrascal del Río) y su posición geográfica, y su <a href="#ContactPoint">Punto de contacto</a> es la Casa del Parque, en Sepúlveda. Como un recurso natural no tiene <a href="#PriceSpecification">Especificación del precio</a>, el hecho de que la visita sea gratuita se indica mediante un <a href="#accessTip">consejo para acceder</a> en su <a href="#AdditionalInformation">Información adicional</a>, junto con la necesidad de solicitar un pase para la zona de reserva durante la época de cría de los buitres. Además, el ejemplo incluye una <a href="#Certification">Certificación</a> como figura de protección del patrimonio natural y un <a href="#NaturalViewPoint">Mirador natural</a> contenido en el parque (<a href="#naturalResourceContains">recurso natural contiene</a>). Como en los ejemplos anteriores, se omiten la <a href="#Description">Descripción</a> y el elemento <a href="#Multimedia">Multimedia</a> que debería tener toda <a href="#TourismEntity">Entidad turística</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codenaturalresource" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
+@prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:HocesRioDuraton a estur:NaturalPark ;
+  estur:name "Parque Natural de las Hoces del Río Duratón"@es ;
+  estur:publicAccess true ;
+  estur:touristType
+    estur-touristtype:NatureTourism ,
+    estur-touristtype:Ecotourism ,
+    estur-touristtype:BirdwatchingTourism ;
+  estur:travelUnit
+    estur-travelunit:Alone ,
+    estur-travelunit:Couple ,
+    estur-travelunit:FamilyAndKids ,
+    estur-travelunit:Group ;
+  estur:hasLocation ex:HocesRioDuratonLocalizacion ;
+  estur:hasContactPoint ex:CasaParqueHocesRioDuratonContacto ;
+  estur:hasAdditionalInformation ex:HocesRioDuratonInformacionAdicional ;
+  estur:hasAcknowledgement ex:HocesRioDuratonParqueNatural ;
+  estur:naturalResourceContains ex:MiradorSanFrutos .
+
+# Localización: el parque se extiende por tres municipios de la provincia de Segovia
+
+ex:HocesRioDuratonLocalizacion a estur:Location ;
+  estur:municipality "Sepúlveda"@es , "Sebúlcor"@es , "Carrascal del Río"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:HocesRioDuratonGeometria .
+
+ex:HocesRioDuratonGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "41.3167"^^xsd:double ;
+  geo:long "-3.86667"^^xsd:double ;
+  geosparql:asWKT "POINT (-3.86667 41.3167)"^^geosparql:wktLiteral .
+
+# Punto de contacto: Casa del Parque, en Sepúlveda
+
+ex:CasaParqueHocesRioDuratonContacto a estur:ContactPoint ;
+  estur:telephone "+34 921 540 322" ;
+  estur:email "cp.duraton@patrimonionatural.org" .
+
+# El acceso es libre y gratuito, con un pase para la zona de reserva en época de cría
+
+ex:HocesRioDuratonInformacionAdicional a estur:AdditionalInformation ;
+  estur:accessTip "Acceso libre y gratuito. Para acceder a la zona de reserva durante la época de cría de los buitres (de enero a julio) es necesario solicitar un pase en la Casa del Parque, en Sepúlveda."@es .
+
+# Reconocimiento: figura de protección del patrimonio natural
+
+ex:HocesRioDuratonParqueNatural a estur:Certification ;
+  estur:name "Parque Natural"@es ;
+  estur:certificationType estur-certificationtype:NaturalHeritageProtection ;
+  estur:recognizedBy "Junta de Castilla y León"@es .
+
+# Recurso natural contenido en el parque
+
+ex:MiradorSanFrutos a estur:NaturalViewPoint ;
+  estur:name "Mirador de la ermita de San Frutos"@es ;
+  estur:publicAccess true .
+</textarea></pre>
+    <script>
+      var editor8 = CodeMirror.fromTextArea(document.getElementById("codenaturalresource"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
+<h4>3.2.5. Destino turístico</h4>
 <p>Un <a href="#TourismDestination">Destino turístico</a> es un espacio físico, con o sin una delimitación de carácter administrativo o analítico, en el que un visitante puede pernoctar y disfrutar de los servicios y recursos turísticos, y de sus instalaciones.</p>
     
 <p>En las figuras iniciales de esta documentación ya se han documentado varias relaciones entre varias de las clases de la ontología y los destinos turísticos. La Figura 7.1 resume todas aquellas en las que la clase <a href="#TourismDestination">Destino turístico</a> actúa como origen de las relaciones con otros conceptos o listas controladas de términos: <a href="#hasAcknowledgement">tiene reconocimiento</a>, <a href="#hasSocialMediaProfile">tiene perfil en redes sociales</a>, <a href="#hasAlert">tiene alerta</a> (donde la alerta puede tener un <a href="#adversityType">tipo de adversidad</a>, afectando a uno o varios puntos de interés y con una descripción), <a href="#destinationType">tipo de destino</a> (por ejemplo, “destino de costa”), <a href="#touristType">tipo de turista</a>, <a href="#relatedTourismDestination">destino turístico relacionado</a>, <a href="#offeredBy">ofrecido por</a> y <a href="#offers">ofrece</a>. También puede aplicarse la relación <a href="#nearTo">cerca de</a>, que no se recoge en la figura por no hacerla más compleja, y que puede estar enlazado con múltiples clases. No se identifican propiedades específicas para esta clase, más allá de las heredadas de <a href="#TourismEntity">Entidad turística</a>.</p>
 
-<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p> 
+<p><center><img src="images/fig7-1-tourism-destination.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 7.1. La clase Destino turístico y sus relaciones.</figcaption></center></p>
 
-<h4>3.3.6. Evento</h4>
+<p>A continuación se muestra un ejemplo de <a href="#TourismDestination">destino turístico</a>: la Ribera del Duero, caracterizada como destino enoturístico y de interior mediante la propiedad <a href="#destinationType">tipo de destino</a>, y orientada, a través de <a href="#touristType">tipo de turista</a>, al enoturismo, al turismo gastronómico y al turismo cultural y patrimonial. El destino tiene dos <a href="#hasAcknowledgement">reconocimientos</a>, ambos de tipo <a href="#Certification">certificación</a>: la Denominación de Origen Ribera del Duero y la certificación de la Ruta del Vino Ribera del Duero como Ruta del Vino de España, otorgada por ACEVIN. También tiene dos <a href="#hasSocialMediaProfile">perfiles en redes sociales</a> (Instagram y Facebook, con direcciones ficticias) y una <a href="#hasAlert">alerta</a> inventada por calor extremo en julio de 2027, con su <a href="#adversityType">tipo de adversidad</a> (ola de calor), su periodo de validez, una <a href="#Description">descripción</a> breve y otra extendida, y una referencia, mediante <a href="#refPointOfInterest">punto de interés de referencia</a>, al castillo de Peñafiel. Al ser una <a href="#TourismEntity">entidad turística</a>, el destino debería tener también al menos una descripción y un elemento multimedia, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codetourismdestination" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-destinationtype: &lt;https://ontologia.segittur.es/turismo/kos/DestinationType/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-socialmediaplatform: &lt;https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/&gt; .
+@prefix estur-certificationtype: &lt;https://ontologia.segittur.es/turismo/kos/CertificationType/&gt; .
+@prefix estur-adversitytype: &lt;https://ontologia.segittur.es/turismo/kos/AdversityType/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:RiberaDelDuero a estur:TourismDestination ;
+  estur:name "Ribera del Duero"@es ;
+  estur:destinationType estur-destinationtype:EnotourismDestination , estur-destinationtype:InlandDestination ;
+  estur:touristType estur-touristtype:WineTourism , estur-touristtype:GastronomyTourism , estur-touristtype:CulturalAndHeritageTourism ;
+  estur:hasAcknowledgement ex:RiberaDelDueroDO , ex:RiberaDelDueroRutaDelVino ;
+  estur:hasSocialMediaProfile ex:RiberaDelDueroInstagram , ex:RiberaDelDueroFacebook ;
+  estur:hasAlert ex:AlertaCalorJulio2027 .
+
+# Reconocimientos
+
+ex:RiberaDelDueroDO a estur:Certification ;
+  estur:name "Denominación de Origen Ribera del Duero"@es ;
+  estur:certificationType estur-certificationtype:ProtectedDesignationOfOrigin ;
+  estur:recognizedBy "Ministerio de Agricultura, Pesca y Alimentación"@es ;
+  estur:validFrom "1982-07-21"^^xsd:date .
+
+ex:RiberaDelDueroRutaDelVino a estur:Certification ;
+  estur:name "Ruta del Vino Ribera del Duero, certificada como Ruta del Vino de España"@es ;
+  estur:certificationType estur-certificationtype:TourismCertification ;
+  estur:recognizedBy "Asociación Española de Ciudades del Vino (ACEVIN)"@es .
+
+# Perfiles en redes sociales (direcciones ficticias)
+
+ex:RiberaDelDueroInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/ribera_del_duero_ejemplo" .
+
+ex:RiberaDelDueroFacebook a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Facebook ;
+  estur:url "https://www.facebook.com/riberadelduero.ejemplo" .
+
+# Alerta inventada por calor extremo en julio de 2027
+
+ex:AlertaCalorJulio2027 a estur:Alert ;
+  estur:name "Aviso por calor extremo en la Ribera del Duero"@es ;
+  estur:adversityType estur-adversitytype:HeatWave ;
+  estur:validFrom "2027-07-12"^^xsd:date ;
+  estur:validThrough "2027-07-16"^^xsd:date ;
+  estur:refPointOfInterest ex:CastilloPenafiel ;
+  estur:hasDescription ex:AlertaCalorJulio2027Descripcion .
+
+ex:AlertaCalorJulio2027Descripcion a estur:Description ;
+  estur:shortDescription "Ola de calor con temperaturas máximas de hasta 41 ºC."@es ;
+  estur:longDescription "Se prevén temperaturas máximas de hasta 41 ºC entre el 12 y el 16 de julio de 2027. Se recomienda evitar las visitas a viñedos y los paseos al aire libre en las horas centrales del día, beber agua con frecuencia y consultar los horarios de las bodegas, que pueden adelantar sus visitas guiadas a primera hora de la mañana. El Museo Provincial del Vino, en el castillo de Peñafiel, adapta sus horarios durante estos días."@es .
+
+ex:CastilloPenafiel a estur:Castle ;
+  estur:name "Castillo de Peñafiel"@es .
+</textarea></pre>
+    <script>
+      var editor9 = CodeMirror.fromTextArea(document.getElementById("codetourismdestination"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+ 
+
+<h4>3.2.6. Evento</h4>
 <p>Un <a href="#Event">Evento</a> se define como un acontecimiento planificado o programado que tiene un propósito específico y reúne a un grupo de personas para participar en actividades, celebraciones o experiencias compartidas. Puede ser ofrecido por un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>, y un <a href="#Event">Evento</a> puede estar <a href="#relatedTo">relacionado con</a> una o varias <a href="#TourismEntity">Entidades turísticas</a>.</p>
   
 <p><center><img src="images/fig8-1-event.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 8.1. La clase Evento, sus propiedades y relaciones.</figcaption></center></p> 
@@ -225,16 +631,202 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
     
 <p>Finalmente, un Evento puede ser parte de otro o contener otros eventos. Esto se modela con las relaciones <a href="#hasSuperEvent">tiene superevento</a> y <a href="#hasSubEvent">tiene subevento</a>. Y tiene una <a href="#Schedule">Programación</a> asociada, donde se dan diversas indicaciones sobre el momento en el que ocurre.</p>
 
-<h4>3.3.7. Servicio Público</h4>
+<p>A continuación se muestra un ejemplo de <a href="#Event">Evento</a>: la XXXIX Feria Nacional del Queso de Trujillo, celebrada del 30 de abril al 3 de mayo de 2026. El evento tiene como <a href="#eventType">tipo de evento</a> “Feria” y “Evento gastronómico”, se dirige al <a href="#touristType">tipo de turista</a> de turismo gastronómico y de turismo de eventos y festivales, y a parejas, familias con niños y grupos como <a href="#travelUnit">unidad de viaje</a>. Es un <a href="#outdoorEvent">evento al aire libre</a>, sin <a href="#numberedSeats">entradas numeradas</a>, y tiene como <a href="#hasAdditionalEventService">servicio adicional de evento</a> la venta de productos. Su <a href="#venue">lugar de celebración</a> es la Plaza Mayor de Trujillo, representada como una <a href="#Square">Plaza</a> con su <a href="#Location">Localización</a>. Las fechas del evento se indican mediante su <a href="#eventSchedule">programación del evento</a> (<a href="#Schedule">Programación</a>), y el precio de las degustaciones (5 euros por un bono de 6 tickets) mediante una <a href="#PriceSpecification">Especificación del precio</a>. El evento tiene como <a href="#hasContactPoint">punto de contacto</a> la oficina de turismo de Trujillo y es <a href="#offeredBy">ofrecido por</a> el <a href="#TourismDestination">Destino turístico</a> Trujillo. Al ser una <a href="#TourismEntity">Entidad turística</a>, el evento debería tener también al menos una <a href="#Description">Descripción</a> y un elemento <a href="#Multimedia">Multimedia</a>, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codeevent" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-eventtype: &lt;https://ontologia.segittur.es/turismo/kos/EventType/&gt; .
+@prefix estur-additionaleventservice: &lt;https://ontologia.segittur.es/turismo/kos/AdditionalEventService/&gt; .
+@prefix estur-touristtype: &lt;https://ontologia.segittur.es/turismo/kos/TouristType/&gt; .
+@prefix estur-travelunit: &lt;https://ontologia.segittur.es/turismo/kos/TravelUnit/&gt; .
+@prefix geosparql: &lt;http://www.opengis.net/ont/geosparql#&gt; .
+@prefix geo: &lt;http://www.w3.org/2003/01/geo/wgs84_pos#&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+# XXXIX Feria Nacional del Queso de Trujillo (30 de abril a 3 de mayo de 2026)
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es ;
+  estur:eventType estur-eventtype:Fair , estur-eventtype:FoodEvent ;
+  estur:touristType estur-touristtype:GastronomyTourism , estur-touristtype:EventsAndFestivalsTourism ;
+  estur:travelUnit estur-travelunit:Couple , estur-travelunit:FamilyAndKids , estur-travelunit:Group ;
+  estur:hasAdditionalEventService estur-additionaleventservice:SaleOfProducts ;
+  estur:outdoorEvent true ;
+  estur:numberedSeats false ;
+  estur:venue ex:PlazaMayorTrujillo ;
+  estur:eventSchedule ex:FeriaQuesoTrujillo2026Programacion ;
+  estur:hasPriceSpecification ex:FeriaQuesoTrujillo2026Degustacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:offeredBy ex:Trujillo .
+
+ex:FeriaQuesoTrujillo2026Programacion a estur:Schedule ;
+  estur:startDateTime "2026-04-30T00:00:00"^^xsd:dateTime ;
+  estur:endDateTime "2026-05-03T23:59:59"^^xsd:dateTime ;
+  estur:duration "4 días"@es .
+
+# Precio de las degustaciones: 5 euros por un bono de 6 tickets
+
+ex:FeriaQuesoTrujillo2026Degustacion a estur:PriceSpecification ;
+  estur:price "5.0"^^xsd:float ;
+  estur:priceCurrency "EUR" ;
+  estur:eligibleQuantity "Bono de 6 tickets de degustación"@es ;
+  estur:taxesAndFeesIncluded true .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" .
+
+# Lugar de celebración
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es ;
+  estur:hasLocation ex:PlazaMayorTrujilloLocalizacion .
+
+ex:PlazaMayorTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:PlazaMayorTrujilloGeometria .
+
+ex:PlazaMayorTrujilloGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "39.4597"^^xsd:double ;
+  geo:long "-5.8822"^^xsd:double ;
+  geosparql:asWKT "POINT (-5.8822 39.4597)"^^geosparql:wktLiteral .
+
+# Destino turístico que ofrece el evento
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .
+</textarea></pre>
+    <script>
+      var editor10 = CodeMirror.fromTextArea(document.getElementById("codeevent"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
+
+<h4>3.2.7. Servicio Público</h4>
 <p>Un <a href="#PublicService">Servicio público</a> es una actividad o función proporcionada por la administración pública con el propósito de satisfacer las necesidades básicas de la sociedad y promover el bienestar común (por ejemplo, <a href="#PoliceStation">Comisarías de policía</a>, <a href="#PublicHospital">Hospitales públicos</a>, etc.). Puede tener un <a href="#relatedTourismDestination">destino turístico asociado</a>.</p>
     
 <p>Esta clase no tiene muchas propieades o relaciones específicas (únicamente <a href="#additionalClassification">clasificación adicional</a> y <a href="#hasAcknowledgement">tiene reconocimiento</a>). Ambas han sido ya utilizadas en otras clases que han sido descritas en esta documentación. Además de estas propiedades y relaciones, hereda las propiedas y relaciones aplicables a <a href="#TourismEntity">Entidad turística</a> y <a href="#Place">Lugar</a>.</p>
     
 <p>La Figura 9.1 muestra esta clase con sus subclases, indicando algunas propiedades y relaciones específicas en algunas de ellas (concretamente en las que tienen que ver con puestos de información turística, donde se especifica el <a href="#availableLanguage">idioma disponible</a> y en las instalaciones deportivas, donde se pueden especificar los <a href="#hasAdditionalSportFacilityService">servicios adicionales de instalaciones deportivas</a>).</p>
 
-<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p> 
+<p><center><img src="images/fig9-1-public-service.png" style="max-width: 100%; height: auto;"/><figcaption>Figura 9.1. La clase Servicio público, sus propiedades y relaciones, y sus subclases.</figcaption></center></p>
 
-<h4>3.3.8. Propuesta especial</h4>
+<p>A continuación se muestra un ejemplo de <a href="#TouristInformationOffice">Oficina de turismo</a>, una de las subclases de <a href="#PublicService">Servicio público</a>: la oficina de turismo de Trujillo, situada en la Plaza Mayor. Además de su <a href="#Location">Localización</a> y su <a href="#ContactPoint">Punto de contacto</a>, se indican una <a href="#additionalClassification">clasificación adicional</a> en texto libre y los idiomas en los que atiende (<a href="#availableLanguage">idioma disponible</a>: español, inglés y francés). Su <a href="#OpeningHours">Horario de apertura</a> es de 10:00 a 14:00 y de 16:00 a 19:00 todos los días, por lo que cada <a href="#DailyOpeningHours">Horario de apertura diario</a> tiene dos <a href="#TimeSlot">Franjas horarias</a>, que se reutilizan para todos los días. La oficina está <a href="#nearTo">cerca de</a> la Plaza Mayor, está <a href="#relatedTo">relacionada con</a> la Feria Nacional del Queso descrita en el ejemplo de la sección anterior y tiene como <a href="#relatedTourismDestination">destino turístico asociado</a> Trujillo. Al ser una <a href="#TourismEntity">Entidad turística</a>, la oficina debería tener también al menos una <a href="#Description">Descripción</a> y un elemento <a href="#Multimedia">Multimedia</a>, que se han omitido para simplificar el ejemplo.</p>
+
+<pre><textarea style="resize:none" readonly id="codetouristinformationoffice" name="code" rows="35" cols="100">
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-language: &lt;https://ontologia.segittur.es/turismo/kos/Language/&gt; .
+@prefix estur-dayoftheweek: &lt;https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+# Oficina de turismo de Trujillo (Plaza Mayor)
+
+ex:OficinaTurismoTrujillo a estur:TouristInformationOffice ;
+  estur:name "Oficina de Turismo de Trujillo"@es ;
+  estur:additionalClassification "Oficina de turismo municipal"@es ;
+  estur:availableLanguage estur-language:spa , estur-language:eng , estur-language:fra ;
+  estur:hasLocation ex:OficinaTurismoTrujilloLocalizacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:hasOpeningHours ex:OficinaTurismoTrujilloHorario ;
+  estur:nearTo ex:PlazaMayorTrujillo ;
+  estur:relatedTo ex:FeriaQuesoTrujillo2026 ;
+  estur:relatedTourismDestination ex:Trujillo .
+
+ex:OficinaTurismoTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor, s/n"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" ;
+  estur:web "https://trujilloturismo.org/"@es .
+
+# Horario: todos los días, de 10:00 a 14:00 y de 16:00 a 19:00
+
+ex:OficinaTurismoTrujilloHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la oficina de turismo de Trujillo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:OficinaTurismoTrujilloHorarioLunes ,
+    ex:OficinaTurismoTrujilloHorarioMartes ,
+    ex:OficinaTurismoTrujilloHorarioMiercoles ,
+    ex:OficinaTurismoTrujilloHorarioJueves ,
+    ex:OficinaTurismoTrujilloHorarioViernes ,
+    ex:OficinaTurismoTrujilloHorarioSabado ,
+    ex:OficinaTurismoTrujilloHorarioDomingo .
+
+ex:OficinaTurismoTrujilloHorarioLunes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Monday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:Franja1000a1400 a estur:TimeSlot ;
+  rdfs:label "De 10:00 a 14:00"@es ;
+  estur:opensAt "10:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
+
+ex:Franja1600a1900 a estur:TimeSlot ;
+  rdfs:label "De 16:00 a 19:00"@es ;
+  estur:opensAt "16:00:00"^^xsd:time ;
+  estur:closesAt "19:00:00"^^xsd:time .
+
+# Recursos ya descritos en el ejemplo del evento (sección 3.2.6)
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es .
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es .
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .
+</textarea></pre>
+    <script>
+      var editor11 = CodeMirror.fromTextArea(document.getElementById("codetouristinformationoffice"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+ 
+
+<h4>3.2.8. Propuesta especial</h4>
 <p>La <a href="#SpecialOffer">Propuesta especial</a> puede ser una promoción temporal, un descuento o un paquete de servicios (alojamiento, actividades, comidas) <a href="#offeredBy">ofrecida por</a> un <a href="#TourismDestination">Destino turístico</a> o por una <a href="#TourismOrganisation">Organización turística</a>. Debe tener al menos una <a href="#relatedTourismOrRelatedFacility">instalación turística o vinculada relacionada</a>.</p>
     
 <p>En la Figura 1.4 ya se mostraron algunas de estas relaciones. En la figura 10.1 añadimos también algunas otras relaciones para que la representación completa sea exhaustiva.</p>
@@ -243,7 +835,7 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 
 <p>Como se puede ver en la figura, una Propuesta especial puede también tener asociada una o varias <a href="#hasPriceSpecification">especificaciones de precio</a>, <a href="#travelUnit">unidades de viaje</a> y <a href="#touristType">tipos de turista</a>, y puede tener una <a href="#offerSchedule">programación</a> de la propuesta.</p>
     
-<h4>3.3.9. Descripción de otras clases</h4>
+<h4>3.2.9. Descripción de otras clases</h4>
 <p>En este apartado se describen brevemente otras clases de la ontología que complementan a las anteriores y que no se han representado en los diagramas.</p>
 
 <p><b>Reconocimientos: Certificación y Distintivo.</b> Un <a href="#Acknowledgement">Reconocimiento</a> tiene al menos un <a href="#name">nombre</a> y puede indicar la entidad por la que está <a href="#recognizedBy">reconocido</a>. Se especializa en dos clases. La <a href="#Certification">Certificación</a> representa los certificados que indican el cumplimiento de normas, requisitos, características o exigencias; tiene exactamente un <a href="#certificationType">tipo de certificación</a>, tomado de una lista normalizada de valores, y puede tener una <a href="#url">url</a>, fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>) y una <a href="#Description">Descripción</a>. El <a href="#Label">Distintivo</a> representa aquellos reconocimientos que el propio establecimiento se otorga, o que son obtenidos a través de una membresía; tiene exactamente un <a href="#labelType">tipo de distintivo</a> y puede tener también una <a href="#Description">Descripción</a>. Las entidades turísticas se relacionan con sus reconocimientos mediante la propiedad <a href="#hasAcknowledgement">tiene reconocimiento</a>.</p>
@@ -336,12 +928,12 @@ ex:Franja0700a1400 a estur:TimeSlot ;
 
 <p><b>Palabra clave.</b> Muchas de las clases principales (eventos, recursos turísticos, rutas, propuestas especiales, destinos, intermediarios, instalaciones y servicios turísticos) pueden tener asociadas una o varias <a href="#Keyword">Palabras clave</a> (<a href="#hasKeyword">tiene palabra clave</a>), utilizadas para describirlas y facilitar su búsqueda. Cada palabra clave tiene exactamente un <a href="#name">nombre</a>.</p>
 
-<h3>3.4. Visibilidad de recursos</h3>
+<h3>3.3. Visibilidad de recursos</h3>
 <p>En esta sección se describe la parte del modelo que se utiliza para la representación de datos relacionados con la visibilidad de los recursos según distintos criterios de ordenación (para evitar problemas de estacionalización, centralización, etc.).</p> 
     
 <p>La clase <a href="#Visibility">Visibilidad</a> es la que define criterios de visibilidad para cualquier entidad, que se pueden especificar mediante la relación <a href="#isVisible">es visible</a>. Esta clase tiene dos propiedades y una relación, que están fuertemente relacionadas: <a href="#visibilityCriteria">criterio de visibilidad</a> es una propiedad que apunta a una lista normalizada de valores, que pueden tomar los valores desaturación, desestacionalización, decentralización u otro. Si toma el valor otro, entonces la propiedad <a href="#additionalVisibilityCriteria">criterio adicional de visibilidad</a> especificará el criterio a utilizar, que no es ninguno de los tres primeros. En cualquier caso, el valor de la propiedad <a href="#visibilityLevel">nivel de visibilidad</a>, que es un valor entero entre 0 y 10, determinará el nivel de visibilidad de acuerdo con ese criterio, de la lista de valores predeterminada o del criterio especial descrito en el caso de otro.</p>
     
-<h3>3.5. Propiedades de anotación (para desarrolladores)</h3>    
+<h3>3.4. Propiedades de anotación (para desarrolladores)</h3>    
     
 <p>En esta sección se describen algunas propiedades de anotación que han sido añadidas en la ontología para representar aspectos específicos necesarios para su uso, tales como la organización de la presentación de propiedades y relaciones en formularios, la generación de tooltips, etc. Estas propiedades no son relevantes para los usuarios que deseen generar datos relacionados con esta ontología, sino sólo para desarrolladores.</p> 
     

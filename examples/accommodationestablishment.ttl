@@ -1,0 +1,49 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-accommodationratingsystem: <https://ontologia.segittur.es/turismo/kos/AccommodationRatingSystem/> .
+@prefix estur-accommodationratetype: <https://ontologia.segittur.es/turismo/kos/AccommodationRateType/> .
+@prefix estur-accommodationunitcategory: <https://ontologia.segittur.es/turismo/kos/AccommodationUnitCategory/> .
+@prefix estur-additionalaccommodationservice: <https://ontologia.segittur.es/turismo/kos/AdditionalAccommodationService/> .
+@prefix estur-priceclass: <https://ontologia.segittur.es/turismo/kos/PriceClass/> .
+@prefix estur-paymentmethod: <https://ontologia.segittur.es/turismo/kos/PaymentMethod/> .
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:HotelVinasPenafiel a estur:Hotel ;
+  estur:name "Hotel Las Viñas de Peñafiel"@es ;
+  estur:hasLocation ex:HotelVinasPenafielLocalizacion ;
+  estur:parador false ;
+  estur:autonomousCheckIn false ;
+  estur:checkInTime "15:00" ;
+  estur:checkOutTime "12:00" ;
+  estur:numberOfAccommodationUnits "20"^^xsd:int ;
+  estur:numberOfBeds "30"^^xsd:int ;
+  estur:accommodationRating estur-accommodationratingsystem:ThreeStars ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:accommodationRateType
+    estur-accommodationratetype:AccommodationOnly ,
+    estur-accommodationratetype:AccommodationWithBreakfast ;
+  estur:accommodationUnitCategory
+    estur-accommodationunitcategory:SingleRoom ,
+    estur-accommodationunitcategory:DoubleRoom ,
+    estur-accommodationunitcategory:TwinRoom ;
+  estur:hasAdditionalAccommodationService
+    estur-additionalaccommodationservice:Reception ,
+    estur-additionalaccommodationservice:Restaurant ,
+    estur-additionalaccommodationservice:Bar ,
+    estur-additionalaccommodationservice:ParkingFacility ,
+    estur-additionalaccommodationservice:AirConditioning ,
+    estur-additionalaccommodationservice:Heating ;
+  estur:paymentMethod estur-paymentmethod:BankCard , estur-paymentmethod:Cash ;
+  estur:touristType estur-touristtype:WineTourism .
+
+# Localización del hotel (dirección ficticia)
+
+ex:HotelVinasPenafielLocalizacion a estur:Location ;
+  estur:streetAddress "Calle de la Ribera, 5"@es ;
+  estur:postalCode "47300" ;
+  estur:municipality "Peñafiel"@es ;
+  estur:province "Valladolid"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .

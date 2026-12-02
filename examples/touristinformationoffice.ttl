@@ -1,0 +1,96 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-language: <https://ontologia.segittur.es/turismo/kos/Language/> .
+@prefix estur-dayoftheweek: <https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/> .
+@prefix ex: <https://example.org/resource/> .
+
+# Oficina de turismo de Trujillo (Plaza Mayor)
+
+ex:OficinaTurismoTrujillo a estur:TouristInformationOffice ;
+  estur:name "Oficina de Turismo de Trujillo"@es ;
+  estur:additionalClassification "Oficina de turismo municipal"@es ;
+  estur:availableLanguage estur-language:spa , estur-language:eng , estur-language:fra ;
+  estur:hasLocation ex:OficinaTurismoTrujilloLocalizacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:hasOpeningHours ex:OficinaTurismoTrujilloHorario ;
+  estur:nearTo ex:PlazaMayorTrujillo ;
+  estur:relatedTo ex:FeriaQuesoTrujillo2026 ;
+  estur:relatedTourismDestination ex:Trujillo .
+
+ex:OficinaTurismoTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor, s/n"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" ;
+  estur:web "https://trujilloturismo.org/"@es .
+
+# Horario: todos los días, de 10:00 a 14:00 y de 16:00 a 19:00
+
+ex:OficinaTurismoTrujilloHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la oficina de turismo de Trujillo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:OficinaTurismoTrujilloHorarioLunes ,
+    ex:OficinaTurismoTrujilloHorarioMartes ,
+    ex:OficinaTurismoTrujilloHorarioMiercoles ,
+    ex:OficinaTurismoTrujilloHorarioJueves ,
+    ex:OficinaTurismoTrujilloHorarioViernes ,
+    ex:OficinaTurismoTrujilloHorarioSabado ,
+    ex:OficinaTurismoTrujilloHorarioDomingo .
+
+ex:OficinaTurismoTrujilloHorarioLunes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Monday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:OficinaTurismoTrujilloHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja1000a1400 , ex:Franja1600a1900 .
+
+ex:Franja1000a1400 a estur:TimeSlot ;
+  rdfs:label "De 10:00 a 14:00"@es ;
+  estur:opensAt "10:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
+
+ex:Franja1600a1900 a estur:TimeSlot ;
+  rdfs:label "De 16:00 a 19:00"@es ;
+  estur:opensAt "16:00:00"^^xsd:time ;
+  estur:closesAt "19:00:00"^^xsd:time .
+
+# Recursos ya descritos en el ejemplo del evento (sección 3.2.6)
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es .
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es .
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .

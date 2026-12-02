@@ -1,0 +1,65 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+@prefix estur-travelunit: <https://ontologia.segittur.es/turismo/kos/TravelUnit/> .
+@prefix estur-certificationtype: <https://ontologia.segittur.es/turismo/kos/CertificationType/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:HocesRioDuraton a estur:NaturalPark ;
+  estur:name "Parque Natural de las Hoces del Río Duratón"@es ;
+  estur:publicAccess true ;
+  estur:touristType
+    estur-touristtype:NatureTourism ,
+    estur-touristtype:Ecotourism ,
+    estur-touristtype:BirdwatchingTourism ;
+  estur:travelUnit
+    estur-travelunit:Alone ,
+    estur-travelunit:Couple ,
+    estur-travelunit:FamilyAndKids ,
+    estur-travelunit:Group ;
+  estur:hasLocation ex:HocesRioDuratonLocalizacion ;
+  estur:hasContactPoint ex:CasaParqueHocesRioDuratonContacto ;
+  estur:hasAdditionalInformation ex:HocesRioDuratonInformacionAdicional ;
+  estur:hasAcknowledgement ex:HocesRioDuratonParqueNatural ;
+  estur:naturalResourceContains ex:MiradorSanFrutos .
+
+# Localización: el parque se extiende por tres municipios de la provincia de Segovia
+
+ex:HocesRioDuratonLocalizacion a estur:Location ;
+  estur:municipality "Sepúlveda"@es , "Sebúlcor"@es , "Carrascal del Río"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:HocesRioDuratonGeometria .
+
+ex:HocesRioDuratonGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "41.3167"^^xsd:double ;
+  geo:long "-3.86667"^^xsd:double ;
+  geosparql:asWKT "POINT (-3.86667 41.3167)"^^geosparql:wktLiteral .
+
+# Punto de contacto: Casa del Parque, en Sepúlveda
+
+ex:CasaParqueHocesRioDuratonContacto a estur:ContactPoint ;
+  estur:telephone "+34 921 540 322" ;
+  estur:email "cp.duraton@patrimonionatural.org" .
+
+# El acceso es libre y gratuito, con un pase para la zona de reserva en época de cría
+
+ex:HocesRioDuratonInformacionAdicional a estur:AdditionalInformation ;
+  estur:accessTip "Acceso libre y gratuito. Para acceder a la zona de reserva durante la época de cría de los buitres (de enero a julio) es necesario solicitar un pase en la Casa del Parque, en Sepúlveda."@es .
+
+# Reconocimiento: figura de protección del patrimonio natural
+
+ex:HocesRioDuratonParqueNatural a estur:Certification ;
+  estur:name "Parque Natural"@es ;
+  estur:certificationType estur-certificationtype:NaturalHeritageProtection ;
+  estur:recognizedBy "Junta de Castilla y León"@es .
+
+# Recurso natural contenido en el parque
+
+ex:MiradorSanFrutos a estur:NaturalViewPoint ;
+  estur:name "Mirador de la ermita de San Frutos"@es ;
+  estur:publicAccess true .

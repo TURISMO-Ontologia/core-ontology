@@ -1,0 +1,57 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-destinationtype: <https://ontologia.segittur.es/turismo/kos/DestinationType/> .
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+@prefix estur-socialmediaplatform: <https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/> .
+@prefix estur-certificationtype: <https://ontologia.segittur.es/turismo/kos/CertificationType/> .
+@prefix estur-adversitytype: <https://ontologia.segittur.es/turismo/kos/AdversityType/> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:RiberaDelDuero a estur:TourismDestination ;
+  estur:name "Ribera del Duero"@es ;
+  estur:destinationType estur-destinationtype:EnotourismDestination , estur-destinationtype:InlandDestination ;
+  estur:touristType estur-touristtype:WineTourism , estur-touristtype:GastronomyTourism , estur-touristtype:CulturalAndHeritageTourism ;
+  estur:hasAcknowledgement ex:RiberaDelDueroDO , ex:RiberaDelDueroRutaDelVino ;
+  estur:hasSocialMediaProfile ex:RiberaDelDueroInstagram , ex:RiberaDelDueroFacebook ;
+  estur:hasAlert ex:AlertaCalorJulio2027 .
+
+# Reconocimientos
+
+ex:RiberaDelDueroDO a estur:Certification ;
+  estur:name "Denominación de Origen Ribera del Duero"@es ;
+  estur:certificationType estur-certificationtype:ProtectedDesignationOfOrigin ;
+  estur:recognizedBy "Ministerio de Agricultura, Pesca y Alimentación"@es ;
+  estur:validFrom "1982-07-21"^^xsd:date .
+
+ex:RiberaDelDueroRutaDelVino a estur:Certification ;
+  estur:name "Ruta del Vino Ribera del Duero, certificada como Ruta del Vino de España"@es ;
+  estur:certificationType estur-certificationtype:TourismCertification ;
+  estur:recognizedBy "Asociación Española de Ciudades del Vino (ACEVIN)"@es .
+
+# Perfiles en redes sociales (direcciones ficticias)
+
+ex:RiberaDelDueroInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/ribera_del_duero_ejemplo" .
+
+ex:RiberaDelDueroFacebook a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Facebook ;
+  estur:url "https://www.facebook.com/riberadelduero.ejemplo" .
+
+# Alerta inventada por calor extremo en julio de 2027
+
+ex:AlertaCalorJulio2027 a estur:Alert ;
+  estur:name "Aviso por calor extremo en la Ribera del Duero"@es ;
+  estur:adversityType estur-adversitytype:HeatWave ;
+  estur:validFrom "2027-07-12"^^xsd:date ;
+  estur:validThrough "2027-07-16"^^xsd:date ;
+  estur:refPointOfInterest ex:CastilloPenafiel ;
+  estur:hasDescription ex:AlertaCalorJulio2027Descripcion .
+
+ex:AlertaCalorJulio2027Descripcion a estur:Description ;
+  estur:shortDescription "Ola de calor con temperaturas máximas de hasta 41 ºC."@es ;
+  estur:longDescription "Se prevén temperaturas máximas de hasta 41 ºC entre el 12 y el 16 de julio de 2027. Se recomienda evitar las visitas a viñedos y los paseos al aire libre en las horas centrales del día, beber agua con frecuencia y consultar los horarios de las bodegas, que pueden adelantar sus visitas guiadas a primera hora de la mañana. El Museo Provincial del Vino, en el castillo de Peñafiel, adapta sus horarios durante estos días."@es .
+
+ex:CastilloPenafiel a estur:Castle ;
+  estur:name "Castillo de Peñafiel"@es .

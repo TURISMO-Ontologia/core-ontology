@@ -1,0 +1,62 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-socialmediaplatform: <https://ontologia.segittur.es/turismo/kos/SocialMediaPlatform/> .
+@prefix estur-certificationtype: <https://ontologia.segittur.es/turismo/kos/CertificationType/> .
+@prefix estur-labeltype: <https://ontologia.segittur.es/turismo/kos/LabelType/> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es ;
+  estur:hasContactPoint ex:AlmazaraXContacto ;
+  estur:hasTourismOrRelatedFacility ex:AlmazaraUbeda , ex:OlivarLomaUbeda ;
+  estur:offers ex:ExperienciaAceiteUbeda ;
+  estur:hasSocialMediaProfile ex:AlmazaraXInstagram , ex:AlmazaraXPerfilX ;
+  estur:hasAcknowledgement ex:AlmazaraXCertificacionEcologica , ex:AlmazaraXProductoProximidad .
+
+# Punto de contacto de la empresa (datos ficticios)
+
+ex:AlmazaraXContacto a estur:ContactPoint ;
+  estur:telephone "+34 953 000 000" ;
+  estur:email "info@almazara-x.example" ;
+  estur:web "https://almazara-x.example"@es .
+
+# Instalaciones turísticas o vinculadas de la empresa
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es ;
+  estur:hasLocation ex:AlmazaraUbedaLocalizacion .
+
+ex:AlmazaraUbedaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Olivo, 12"@es ;
+  estur:postalCode "23400" ;
+  estur:municipality "Úbeda"@es ;
+  estur:province "Jaén"@es ;
+  estur:autonomousCommunity "Andalucía"@es ;
+  estur:country "España"@es .
+
+ex:OlivarLomaUbeda a estur:OliveGrove ;
+  estur:name "Olivar de la Loma de Úbeda"@es .
+
+# Perfiles en redes sociales
+
+ex:AlmazaraXInstagram a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:Instagram ;
+  estur:url "https://www.instagram.com/almazara_x_ejemplo" .
+
+ex:AlmazaraXPerfilX a estur:SocialMediaProfile ;
+  estur:socialMediaPlatform estur-socialmediaplatform:X ;
+  estur:url "https://x.com/almazara_x_ejemplo" .
+
+# Reconocimientos: una certificación de producto agroalimentario y un distintivo
+
+ex:AlmazaraXCertificacionEcologica a estur:Certification ;
+  estur:name "Certificación de producción ecológica de aceite de oliva virgen extra"@es ;
+  estur:certificationType estur-certificationtype:AgriculturalProductCertification ;
+  estur:recognizedBy "Entidad certificadora de producción ecológica"@es ;
+  estur:validFrom "2026-01-01"^^xsd:date ;
+  estur:validThrough "2028-12-31"^^xsd:date .
+
+ex:AlmazaraXProductoProximidad a estur:Label ;
+  estur:name "Producto de proximidad"@es ;
+  estur:labelType estur-labeltype:LocallySourcedProduct .

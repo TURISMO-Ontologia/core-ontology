@@ -1,0 +1,37 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-cuisinetype: <https://ontologia.segittur.es/turismo/kos/CuisineType/> .
+@prefix estur-foodestablishmentratingsystem: <https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem/> .
+@prefix estur-menuoptions: <https://ontologia.segittur.es/turismo/kos/MenuOptions/> .
+@prefix estur-additionalfoodestablishmentservice: <https://ontologia.segittur.es/turismo/kos/AdditionalFoodEstablishmentService/> .
+@prefix estur-priceclass: <https://ontologia.segittur.es/turismo/kos/PriceClass/> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:RestauranteHornoSegovia a estur:Restaurant ;
+  estur:name "Restaurante El Horno de Segovia"@es ;
+  estur:hasLocation ex:RestauranteHornoSegoviaLocalizacion ;
+  estur:averagePricePerPerson "40.0"^^xsd:float ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:offersGastronomicResource ex:CochinilloAsado ;
+  estur:servesCuisine estur-cuisinetype:SpanishCuisine , estur-cuisinetype:Steakhouse ;
+  estur:foodEstablishmentRating estur-foodestablishmentratingsystem:TwoForks ;
+  estur:menuOptions estur-menuoptions:WineMenu , estur-menuoptions:KidsMenu ;
+  estur:hasAdditionalFoodEstablishmentService
+    estur-additionalfoodestablishmentservice:Terrace ,
+    estur-additionalfoodestablishmentservice:HighChairs .
+
+# Recurso gastronómico que ofrece el restaurante
+
+ex:CochinilloAsado a estur:GastronomicResource ;
+  estur:name "Cochinillo asado"@es .
+
+# Localización del restaurante (dirección ficticia)
+
+ex:RestauranteHornoSegoviaLocalizacion a estur:Location ;
+  estur:streetAddress "Calle del Acueducto, 10"@es ;
+  estur:postalCode "40001" ;
+  estur:municipality "Segovia"@es ;
+  estur:province "Segovia"@es ;
+  estur:autonomousCommunity "Castilla y León"@es ;
+  estur:country "España"@es .

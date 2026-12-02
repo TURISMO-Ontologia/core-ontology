@@ -1,0 +1,68 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-eventtype: <https://ontologia.segittur.es/turismo/kos/EventType/> .
+@prefix estur-additionaleventservice: <https://ontologia.segittur.es/turismo/kos/AdditionalEventService/> .
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+@prefix estur-travelunit: <https://ontologia.segittur.es/turismo/kos/TravelUnit/> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix ex: <https://example.org/resource/> .
+
+# XXXIX Feria Nacional del Queso de Trujillo (30 de abril a 3 de mayo de 2026)
+
+ex:FeriaQuesoTrujillo2026 a estur:Event ;
+  estur:name "XXXIX Feria Nacional del Queso de Trujillo"@es ;
+  estur:eventType estur-eventtype:Fair , estur-eventtype:FoodEvent ;
+  estur:touristType estur-touristtype:GastronomyTourism , estur-touristtype:EventsAndFestivalsTourism ;
+  estur:travelUnit estur-travelunit:Couple , estur-travelunit:FamilyAndKids , estur-travelunit:Group ;
+  estur:hasAdditionalEventService estur-additionaleventservice:SaleOfProducts ;
+  estur:outdoorEvent true ;
+  estur:numberedSeats false ;
+  estur:venue ex:PlazaMayorTrujillo ;
+  estur:eventSchedule ex:FeriaQuesoTrujillo2026Programacion ;
+  estur:hasPriceSpecification ex:FeriaQuesoTrujillo2026Degustacion ;
+  estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
+  estur:offeredBy ex:Trujillo .
+
+ex:FeriaQuesoTrujillo2026Programacion a estur:Schedule ;
+  estur:startDateTime "2026-04-30T00:00:00"^^xsd:dateTime ;
+  estur:endDateTime "2026-05-03T23:59:59"^^xsd:dateTime ;
+  estur:duration "4 días"@es .
+
+# Precio de las degustaciones: 5 euros por un bono de 6 tickets
+
+ex:FeriaQuesoTrujillo2026Degustacion a estur:PriceSpecification ;
+  estur:price "5.0"^^xsd:float ;
+  estur:priceCurrency "EUR" ;
+  estur:eligibleQuantity "Bono de 6 tickets de degustación"@es ;
+  estur:taxesAndFeesIncluded true .
+
+ex:OficinaTurismoTrujilloContacto a estur:ContactPoint ;
+  estur:telephone "+34 927 322 677" ;
+  estur:email "turismo@trujillo.es" .
+
+# Lugar de celebración
+
+ex:PlazaMayorTrujillo a estur:Square ;
+  estur:name "Plaza Mayor de Trujillo"@es ;
+  estur:hasLocation ex:PlazaMayorTrujilloLocalizacion .
+
+ex:PlazaMayorTrujilloLocalizacion a estur:Location ;
+  estur:streetAddress "Plaza Mayor"@es ;
+  estur:postalCode "10200" ;
+  estur:municipality "Trujillo"@es ;
+  estur:province "Cáceres"@es ;
+  estur:autonomousCommunity "Extremadura"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:PlazaMayorTrujilloGeometria .
+
+ex:PlazaMayorTrujilloGeometria a geosparql:Geometry, geo:Point ;
+  geo:lat "39.4597"^^xsd:double ;
+  geo:long "-5.8822"^^xsd:double ;
+  geosparql:asWKT "POINT (-5.8822 39.4597)"^^geosparql:wktLiteral .
+
+# Destino turístico que ofrece el evento
+
+ex:Trujillo a estur:TourismDestination ;
+  estur:name "Trujillo"@es .

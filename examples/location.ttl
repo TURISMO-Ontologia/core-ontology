@@ -1,0 +1,36 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:ChurreriaSanLorenzo a estur:ChurroShop ;
+  estur:name "Churrería San Lorenzo"@es ;
+  estur:hasLocation ex:ChurreriaSanLorenzoLocation .
+
+ex:ChurreriaSanLorenzoLocation a estur:Location ;
+  rdfs:label "Localización de la churrería San Lorenzo" ;
+  estur:streetAddress "C/ del Cerro del Aire, 11"@es ;
+  estur:municipality "Galapagar"@es ;
+  estur:province "Madrid"@es ;
+  estur:autonomousCommunity "Madrid"@es ;
+  estur:country "España"@es ;
+  geosparql:hasGeometry ex:ChurreriaSanLorenzoGeometry .
+  
+ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
+  rdfs:label "Posición geográfica de la churrería San Lorenzo" ;
+  geo:lat "40.57562"^^xsd:double ;
+  geo:long "-4.011616"^^xsd:double ;
+  geosparql:asWKT "POINT (-4.011616 40.57562)"^^geosparql:wktLiteral ;
+  geosparql:asGeoJSON """{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", 
+     "properties": {},
+     "geometry": {"type": "Point",
+        "coordinates": [-4.011616,40.57562] }
+    }
+   ]
+  }"""^^geosparql:geoJSONLiteral ;
+  geosparql:hasSerialization "https://example.org/resource/ChurreriaSanLorenzoGeometry/data"^^xsd:anyURI .

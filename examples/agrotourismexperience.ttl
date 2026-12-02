@@ -1,0 +1,29 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-agrotourismexperiencetype: <https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceType/> .
+@prefix estur-agrotourismexperiencerelatedproduct: <https://ontologia.segittur.es/turismo/kos/AgrotourismExperienceRelatedProduct/> .
+@prefix estur-priceclass: <https://ontologia.segittur.es/turismo/kos/PriceClass/> .
+@prefix estur-language: <https://ontologia.segittur.es/turismo/kos/Language/> .
+@prefix estur-touristtype: <https://ontologia.segittur.es/turismo/kos/TouristType/> .
+@prefix ex: <https://example.org/resource/> .
+
+ex:ExperienciaAceiteUbeda a estur:AgrotourismExperience ;
+  estur:name "Cata de aceites y visita a un olivar en Úbeda"@es ;
+  estur:includes "Cata de aceites de oliva virgen extra y visita guiada a un olivar"@es ;
+  estur:agrotourismExperienceType
+    estur-agrotourismexperiencetype:Sampling ,
+    estur-agrotourismexperiencetype:Visit ;
+  estur:agrotourismExperienceRelatedProduct estur-agrotourismexperiencerelatedproduct:Oil ;
+  estur:hasPriceClass estur-priceclass:MidRange ;
+  estur:availableLanguage estur-language:spa , estur-language:eng ;
+  estur:maximumAttendeeCapacity "10"^^xsd:int ;
+  estur:touristType estur-touristtype:OliveOilTourism ;
+  estur:offeredBy ex:AlmazaraX ;
+  estur:relatedTourismOrRelatedFacility ex:AlmazaraUbeda .
+
+ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
+  estur:name "Almazara-X"@es .
+
+ex:AlmazaraUbeda a estur:OliveOilMill ;
+  estur:name "Almazara de Úbeda"@es .
