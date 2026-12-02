@@ -6524,12 +6524,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="gl">Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Natura-ingurunearen gogortasuna</rdfs:label>
-        <rdfs:label xml:lang="es">Severidad del medio natural</rdfs:label>
-        <rdfs:label xml:lang="gl">Severidade do medio natural</rdfs:label>
-        <rdfs:label xml:lang="ca">Severitat del medi natural</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Severitat del medi natural</rdfs:label>
-        <rdfs:label xml:lang="en">Severity of the environment</rdfs:label>
+        <rdfs:label xml:lang="eu">natura-ingurunearen gogortasuna</rdfs:label>
+        <rdfs:label xml:lang="es">severidad del medio natural</rdfs:label>
+        <rdfs:label xml:lang="gl">severidade do medio natural</rdfs:label>
+        <rdfs:label xml:lang="ca">severitat del medi natural</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">severitat del medi natural</rdfs:label>
+        <rdfs:label xml:lang="en">severity of the environment</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
         <estur-annot:tooltip xml:lang="es">Asigna un valor entero del 1 al 5 para valorar la severidad del medio natural de la ruta, siendo 1 muy bajo y 5 muy alto.</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Assigns an integer value from 1 to 5 to assess the severity of the natural environment of the route, where 1 is very low and 5 is very high</estur-annot:tooltip>
@@ -6698,7 +6698,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">condicions del terreny</rdfs:label>
         <rdfs:label xml:lang="gl">condicións do terreo</rdfs:label>
         <rdfs:label xml:lang="eu">lurzoruaren baldintzak</rdfs:label>
-        <rdfs:label xml:lang="en">terrainConditions</rdfs:label>
+        <rdfs:label xml:lang="en">terrain conditions</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
         <estur-annot:tooltip xml:lang="es">Asigna un valor entero del 1 al 5 para valorar la dificultad relativa a las condiciones del terreno de la ruta, siendo 1 muy bajo y 5 muy alto</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Assigns an integer value from 1 to 5 to assess the difficulty related to the terrain conditions of the route, where 1 is very low and 5 is very high</estur-annot:tooltip>
