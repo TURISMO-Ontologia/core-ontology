@@ -56,3 +56,42 @@ shapes:RefPointOfInterestAsTextMaxCount a sh:PropertyShape ;
   sh:severity sh:Violation ;
   sh:message "estur:refPointOfInterestAsText can be used at most once per resource."@en,
     "estur:refPointOfInterestAsText solo puede utilizarse una vez por recurso."@es .
+
+shapes:RouteDifficultyShape a sh:NodeShape ;
+  rdfs:label "Route difficulty indicators"@en, "Indicadores de dificultad de la ruta"@es ;
+  sh:description "The difficulty indicators of a route (physical effort, route navigation orientation, severity of the environment and terrain conditions) must take integer values between 1 and 5."@en,
+    "Los indicadores de dificultad de una ruta (esfuerzo físico, orientación en el itinerario, severidad del medio natural y condiciones del terreno) deben tomar valores enteros entre 1 y 5."@es ;
+  sh:targetClass estur:Route ;
+  sh:property shapes:RoutePhysicalEffortRange, shapes:RouteRouteNavigationOrientationRange, shapes:RouteSeverityOfTheEnvironmentRange, shapes:RouteTerrainConditionsRange .
+
+shapes:RoutePhysicalEffortRange a sh:PropertyShape ;
+  sh:path estur:physicalEffort ;
+  sh:minInclusive 1 ;
+  sh:maxInclusive 5 ;
+  sh:severity sh:Violation ;
+  sh:message "physicalEffort: the value of physical effort must be between 1 and 5."@en,
+    "physicalEffort: el valor de esfuerzo físico debe estar entre 1 y 5."@es .
+
+shapes:RouteRouteNavigationOrientationRange a sh:PropertyShape ;
+  sh:path estur:routeNavigationOrientation ;
+  sh:minInclusive 1 ;
+  sh:maxInclusive 5 ;
+  sh:severity sh:Violation ;
+  sh:message "routeNavigationOrientation: the value of route navigation orientation must be between 1 and 5."@en,
+    "routeNavigationOrientation: el valor de orientación en el itinerario debe estar entre 1 y 5."@es .
+
+shapes:RouteSeverityOfTheEnvironmentRange a sh:PropertyShape ;
+  sh:path estur:severityOfTheEnvironment ;
+  sh:minInclusive 1 ;
+  sh:maxInclusive 5 ;
+  sh:severity sh:Violation ;
+  sh:message "severityOfTheEnvironment: the value of severity of the environment must be between 1 and 5."@en,
+    "severityOfTheEnvironment: el valor de severidad del medio natural debe estar entre 1 y 5."@es .
+
+shapes:RouteTerrainConditionsRange a sh:PropertyShape ;
+  sh:path estur:terrainConditions ;
+  sh:minInclusive 1 ;
+  sh:maxInclusive 5 ;
+  sh:severity sh:Violation ;
+  sh:message "terrainConditions: the value of terrain conditions must be between 1 and 5."@en,
+    "terrainConditions: el valor de condiciones del terreno debe estar entre 1 y 5."@es .
