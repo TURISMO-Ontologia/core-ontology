@@ -95,3 +95,24 @@ shapes:RouteTerrainConditionsRange a sh:PropertyShape ;
   sh:severity sh:Violation ;
   sh:message "terrainConditions: the value of terrain conditions must be between 1 and 5."@en,
     "terrainConditions: el valor de condiciones del terreno debe estar entre 1 y 5."@es .
+
+shapes:NoPetPriceSpecificationShape a sh:NodeShape ;
+  rdfs:label "No pet fees or deposits in parking and bicycle sharing prices"@en, "Sin suplementos ni depósitos por mascota en precios de aparcamientos y bicicletas compartidas"@es ;
+  sh:description "The price specifications of an estur:ParkingFacility or an estur:BicycleSharingSystem (linked through estur:hasPriceSpecification) cannot use the properties estur:petFee and estur:petDeposit."@en,
+    "Las especificaciones de precio de un estur:ParkingFacility o de un estur:BicycleSharingSystem (enlazadas mediante estur:hasPriceSpecification) no pueden utilizar las propiedades estur:petFee ni estur:petDeposit."@es ;
+  sh:targetClass estur:ParkingFacility, estur:BicycleSharingSystem ;
+  sh:property shapes:NoPetFeeInPriceSpecification, shapes:NoPetDepositInPriceSpecification .
+
+shapes:NoPetFeeInPriceSpecification a sh:PropertyShape ;
+  sh:path ( estur:hasPriceSpecification estur:petFee ) ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "petFee: the price specification of a parking facility or a bicycle sharing system cannot have estur:petFee."@en,
+    "petFee: la especificación de precio de un aparcamiento o de un sistema de bicicletas compartidas no puede tener estur:petFee."@es .
+
+shapes:NoPetDepositInPriceSpecification a sh:PropertyShape ;
+  sh:path ( estur:hasPriceSpecification estur:petDeposit ) ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "petDeposit: the price specification of a parking facility or a bicycle sharing system cannot have estur:petDeposit."@en,
+    "petDeposit: la especificación de precio de un aparcamiento o de un sistema de bicicletas compartidas no puede tener estur:petDeposit."@es .
