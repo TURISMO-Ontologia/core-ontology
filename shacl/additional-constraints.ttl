@@ -1,0 +1,29 @@
+# Additional SHACL constraints for the SEGITTUR core ontology.
+# These complement the shapes automatically generated from core.owl (core.ttl)
+# and the KOS value shapes (SKOSshapes.ttl).
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix shapes: <https://ontologia.segittur.es/turismo/shapes/> .
+
+shapes:FeatureGeometryShape a sh:NodeShape ;
+  rdfs:label "Geometry of a feature"@en, "Geometría de una entidad geográfica"@es ;
+  sh:description "It is recommended that every geosparql:Feature (e.g. estur:Location) has at least one geometry represented in WKT (geosparql:asWKT) or GeoJSON (geosparql:asGeoJSON)."@en,
+    "Se recomienda que toda geosparql:Feature (por ejemplo, estur:Location) tenga al menos una geometría representada en WKT (geosparql:asWKT) o en GeoJSON (geosparql:asGeoJSON)."@es ;
+  sh:targetClass geosparql:Feature, estur:Location ;
+  sh:property shapes:FeatureGeometryWKTOrGeoJSON .
+
+shapes:FeatureGeometryWKTOrGeoJSON a sh:PropertyShape ;
+  sh:path (
+    [ sh:alternativePath ( geosparql:hasGeometry geosparql:hasDefaultGeometry ) ]
+    [ sh:alternativePath ( geosparql:asWKT geosparql:asGeoJSON ) ]
+  ) ;
+  sh:minCount 1 ;
+  sh:severity sh:Warning ;
+  sh:message "The resource does not have a defined geometry (no geosparql:asWKT or geosparql:asGeoJSON serialization)."@en,
+    "El recurso no tiene una geometría definida (no tiene ninguna serialización geosparql:asWKT ni geosparql:asGeoJSON)."@es .
