@@ -6328,7 +6328,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">punt d&apos;interès de referència (text)</rdfs:label>
         <rdfs:label xml:lang="gl">punto de interese de referencia (texto)</rdfs:label>
         <rdfs:label xml:lang="es">punto de interés de referencia (texto)</rdfs:label>
-        <rdfs:label xml:lang="en">reference point of interest (texto)</rdfs:label>
+        <rdfs:label xml:lang="en">reference point of interest (text)</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
         <estur-annot:tooltip xml:lang="es">Indica puntos de interés dentro del itinerario a través de texto</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Indicates points of interest within the itinerary through text</estur-annot:tooltip>
