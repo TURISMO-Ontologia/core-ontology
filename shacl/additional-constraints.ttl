@@ -27,3 +27,32 @@ shapes:FeatureGeometryWKTOrGeoJSON a sh:PropertyShape ;
   sh:severity sh:Warning ;
   sh:message "The resource does not have a defined geometry (no geosparql:asWKT or geosparql:asGeoJSON serialization)."@en,
     "El recurso no tiene una geometría definida (no tiene ninguna serialización geosparql:asWKT ni geosparql:asGeoJSON)."@es .
+
+shapes:RefPointOfInterestExclusiveShape a sh:NodeShape ;
+  rdfs:label "Reference point of interest (instance or text)"@en, "Punto de interés de referencia (instancia o texto)"@es ;
+  sh:description "A resource must use exactly one of estur:refPointOfInterest (a reference to an estur:Place or estur:Event instance) or estur:refPointOfInterestAsText (a language-tagged literal), and each at most once."@en,
+    "Un recurso debe utilizar exactamente una de las propiedades estur:refPointOfInterest (referencia a una instancia de estur:Place o estur:Event) o estur:refPointOfInterestAsText (literal con etiqueta de idioma), y cada una como máximo una vez."@es ;
+  sh:targetClass estur:ItineraryElement, estur:Alert ;
+  sh:targetSubjectsOf estur:refPointOfInterest, estur:refPointOfInterestAsText ;
+  sh:xone (
+    [ sh:path estur:refPointOfInterest ; sh:minCount 1 ]
+    [ sh:path estur:refPointOfInterestAsText ; sh:minCount 1 ]
+  ) ;
+  sh:property shapes:RefPointOfInterestMaxCount, shapes:RefPointOfInterestAsTextMaxCount ;
+  sh:severity sh:Violation ;
+  sh:message "The resource must have either estur:refPointOfInterest or estur:refPointOfInterestAsText, but not both."@en,
+    "El recurso debe tener estur:refPointOfInterest o estur:refPointOfInterestAsText, pero no ambas."@es .
+
+shapes:RefPointOfInterestMaxCount a sh:PropertyShape ;
+  sh:path estur:refPointOfInterest ;
+  sh:maxCount 1 ;
+  sh:severity sh:Violation ;
+  sh:message "estur:refPointOfInterest can be used at most once per resource."@en,
+    "estur:refPointOfInterest solo puede utilizarse una vez por recurso."@es .
+
+shapes:RefPointOfInterestAsTextMaxCount a sh:PropertyShape ;
+  sh:path estur:refPointOfInterestAsText ;
+  sh:maxCount 1 ;
+  sh:severity sh:Violation ;
+  sh:message "estur:refPointOfInterestAsText can be used at most once per resource."@en,
+    "estur:refPointOfInterestAsText solo puede utilizarse una vez por recurso."@es .
