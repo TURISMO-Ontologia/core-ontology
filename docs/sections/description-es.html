@@ -251,6 +251,76 @@ ex:ChurreriaSanLorenzoGeometry a geosparql:Geometry, geo:Point ;
 <p><b>Promoción.</b> La <a href="#Promotion">Promoción</a> es una subclase de <a href="#PriceSpecification">Especificación del precio</a> que representa una campaña publicitaria que se hace de un determinado producto o servicio durante un tiempo limitado mediante una oferta atractiva. Tiene exactamente un <a href="#finalPrice">precio final</a> y puede indicar el <a href="#discount">descuento</a> aplicado, además de un <a href="#name">nombre</a> y una <a href="#Description">Descripción</a>.</p>
 
 <p><b>Horarios de apertura.</b> Los lugares pueden tener un <a href="#OpeningHours">Horario de apertura</a> (mediante <a href="#hasOpeningHours">tiene horario de apertura</a>), que representa el período de tiempo durante el cual un negocio, establecimiento o servicio está disponible para atender a clientes o realizar actividades comerciales. El horario puede tener fechas de validez (<a href="#validFrom">válido desde</a> y <a href="#validThrough">válido hasta</a>), indicar si está <a href="#open24Hours">abierto las 24 horas</a> o si hay un <a href="#temporaryClosure">cierre temporal</a>, y tener una <a href="#Description">Descripción</a>. Se detalla mediante un máximo de siete <a href="#DailyOpeningHours">Horarios de apertura diarios</a> (<a href="#hasDailyOpeningHours">tiene horario de apertura diario</a>), cada uno de ellos correspondiente a exactamente un <a href="#dayOfTheWeek">día de la semana</a>. Cada horario diario se compone de una o varias <a href="#TimeSlot">Franjas horarias</a> (<a href="#hasTimeSlot">tiene franja horaria</a>), que son intervalos continuos delimitados por exactamente una <a href="#opensAt">hora de apertura</a> y una <a href="#closesAt">hora de cierre</a>.</p>
+    
+<pre><textarea style="resize:none" readonly id="codeopeninghour" name="code" rows="35" cols="100">
+@prefix estur: &lt;https://ontologia.segittur.es/turismo/def/core#&gt; .
+@prefix estur-dayoftheweek: &lt;https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/&gt; .
+@prefix ex: &lt;https://example.org/resource/&gt; .
+
+ex:ChurreriaSanLorenzo estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
+
+# Horario de la churrería San Lorenzo:
+#   - de martes a viernes, de 7:00 a 12:00
+#   - sábados y domingos, de 7:00 a 14:00
+#   - lunes cerrado (no se declara horario diario para ese día)
+
+ex:ChurreriaSanLorenzoHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la churrería San Lorenzo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:ChurreriaSanLorenzoHorarioMartes ,
+    ex:ChurreriaSanLorenzoHorarioMiercoles ,
+    ex:ChurreriaSanLorenzoHorarioJueves ,
+    ex:ChurreriaSanLorenzoHorarioViernes ,
+    ex:ChurreriaSanLorenzoHorarioSabado ,
+    ex:ChurreriaSanLorenzoHorarioDomingo .
+
+# Horarios diarios (uno por día de apertura)
+
+ex:ChurreriaSanLorenzoHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+ex:ChurreriaSanLorenzoHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+# Franjas horarias (reutilizadas por varios días)
+
+ex:Franja0700a1200 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 12:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "12:00:00"^^xsd:time .
+
+ex:Franja0700a1400 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 14:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
+</textarea></pre>
+    <script>
+      var editor2 = CodeMirror.fromTextArea(document.getElementById("codeopeninghour"), {
+        mode: "text/turtle",
+        matchBrackets: true
+      });
+ </script>
+
 
 <p><b>Itinerarios.</b> Un <a href="#Itinerary">Itinerario</a> es una colección de puntos de interés de referencia asociados a la realización de una ruta o servicio turístico, y se asocia a rutas y a varios tipos de servicio turístico (como las visitas guiadas, los paquetes turísticos o las actividades de aventura) mediante la propiedad <a href="#itinerary">itinerario</a>. Está formado por uno o varios <a href="#ItineraryElement">Elementos de un itinerario</a> (<a href="#hasItineraryElement">tiene elemento del itinerario</a>). Cada elemento tiene exactamente un <a href="#refPointOfInterest">punto de interés de referencia</a>, que puede ser un <a href="#Place">Lugar</a> o un <a href="#Event">Evento</a>, su descripción textual (<a href="#refPointOfInterestAsText">punto de interés de referencia (texto)</a>) y, opcionalmente, la <a href="#position">posición</a> u orden numérico que ocupa en la secuencia del itinerario.</p>
 

@@ -1,0 +1,64 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
+@prefix estur-dayoftheweek: <https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/> .
+@prefix ex: <https://example.org/resource/> .
+
+# Horario de la churrería San Lorenzo:
+#   - de martes a viernes, de 7:00 a 12:00
+#   - sábados y domingos, de 7:00 a 14:00
+#   - lunes cerrado (no se declara horario diario para ese día)
+
+ex:ChurreriaSanLorenzo a estur:ChurroShop ;
+  estur:name "Churrería San Lorenzo"@es ;
+  estur:hasOpeningHours ex:ChurreriaSanLorenzoHorario .
+
+ex:ChurreriaSanLorenzoHorario a estur:OpeningHours ;
+  rdfs:label "Horario de apertura de la churrería San Lorenzo"@es ;
+  estur:open24Hours false ;
+  estur:temporaryClosure false ;
+  estur:hasDailyOpeningHours
+    ex:ChurreriaSanLorenzoHorarioMartes ,
+    ex:ChurreriaSanLorenzoHorarioMiercoles ,
+    ex:ChurreriaSanLorenzoHorarioJueves ,
+    ex:ChurreriaSanLorenzoHorarioViernes ,
+    ex:ChurreriaSanLorenzoHorarioSabado ,
+    ex:ChurreriaSanLorenzoHorarioDomingo .
+
+# Horarios diarios (uno por día de apertura)
+
+ex:ChurreriaSanLorenzoHorarioMartes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Tuesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioMiercoles a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Wednesday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioJueves a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Thursday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioViernes a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Friday ;
+  estur:hasTimeSlot ex:Franja0700a1200 .
+
+ex:ChurreriaSanLorenzoHorarioSabado a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Saturday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+ex:ChurreriaSanLorenzoHorarioDomingo a estur:DailyOpeningHours ;
+  estur:dayOfTheWeek estur-dayoftheweek:Sunday ;
+  estur:hasTimeSlot ex:Franja0700a1400 .
+
+# Franjas horarias (reutilizadas por varios días)
+
+ex:Franja0700a1200 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 12:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "12:00:00"^^xsd:time .
+
+ex:Franja0700a1400 a estur:TimeSlot ;
+  rdfs:label "De 7:00 a 14:00"@es ;
+  estur:opensAt "07:00:00"^^xsd:time ;
+  estur:closesAt "14:00:00"^^xsd:time .
