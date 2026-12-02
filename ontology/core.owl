@@ -940,7 +940,7 @@ It is possible that this annotation property is taken out in the future from the
     <!-- https://ontologia.segittur.es/turismo/def/core#dayOfTheWeek -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#dayOfTheWeek">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#OpeningHours"/>
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#DailyOpeningHours"/>
         <rdfs:range>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -2575,7 +2575,7 @@ It is possible that this annotation property is taken out in the future from the
     <!-- https://ontologia.segittur.es/turismo/def/core#hasTimeSlot -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasTimeSlot">
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#OpeningHours"/>
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#DailyOpeningHours"/>
         <rdfs:range rdf:resource="https://ontologia.segittur.es/turismo/def/core#TimeSlot"/>
         <rdfs:comment xml:lang="ca">Interval temporal que defineix un període continu d&apos;obertura, delimitat per una hora d&apos;inici i una hora de finalització, i utilitzat per descriure trams horaris dins d&apos;un dia concret.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Interval temporal que definix un període continu d&apos;obertura, delimitat per una hora d&apos;inici i una hora de finalització, i utilitzat per descriure trams horaris dins d&apos;un dia concret.</rdfs:comment>
