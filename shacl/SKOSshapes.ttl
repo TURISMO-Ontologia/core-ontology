@@ -33,30 +33,30 @@
   sh:severity sh:Violation;
   sh:message "accommodationRating: The instance of AccommodationEstablishment has a accommodationRating value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AccommodationRatingSystem."@en .
 
-<https://ontologia.segittur.es/turismo/shapes/RulesAndTipsShape> a sh:NodeShape;
-  rdfs:label "Reglas y consejos"@es, "Rules and tips"@en;
-  sh:description "A set of principles, standards and recommendations established by a tourism destination with the aim of ensuring a safe, respectful and satisfying experience for tourists, the local community and the environment."@en,
-    "Conjunto de principios, normas y recomendaciones que establece un destino turístico con el objetivo de garantizar una experiencia segura, respetuosa y satisfactoria tanto para los turistas como para la comunidad local y el entorno."@es;
-  sh:name "Reglas y consejos"@es, "Rules and tips"@en;
+<https://ontologia.segittur.es/turismo/shapes/AlertShape> a sh:NodeShape;
+  rdfs:label "Alerta"@es, "Alert"@en;
+  sh:description "A notice concerning an emergency situation or an event of force majeure that affects or may affect the safety of tourists or the normal course of tourist activity at a destination, and which requires the communication of exceptional measures, restrictions or recommendations."@en,
+    "Aviso relativo a una situación de emergencia o a un suceso de fuerza mayor que afecte o pueda afectar a la seguridad de los turistas o al normal desarrollo de la actividad turística en un destino, y que requiera la comunicación de medidas, restricciones o recomendaciones de carácter excepcional."@es;
+  sh:name "Alerta"@es, "Alert"@en;
   sh:nodeKind sh:IRI;
-  sh:targetClass estur:RulesAndTips;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/RulesAndTipsAdversityTypeSKOS> .
+  sh:targetClass estur:Alert;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/AlertAdversityTypeSKOS> .
 
-<https://ontologia.segittur.es/turismo/shapes/RulesAndTipsAdversityTypeSKOS> a sh:PropertyShape;
+<https://ontologia.segittur.es/turismo/shapes/AlertAdversityTypeSKOS> a sh:PropertyShape;
   rdfs:comment "A situation or event characterized by significant misfortune, lasting over a period of time and involving a varying degree of severity."@en,
     "Situación o suceso con un fuerte componente de infortunio, una cierta duración en el tiempo y con un mayor o menor grado de gravedad."@es;
   sh:path estur:adversityType;
   sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/RulesAndTipsAdversityTypeSKOSInScheme>;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/AlertAdversityTypeSKOSInScheme>;
   sh:severity sh:Violation;
-  sh:message "adversityType: The instance of RulesAndTips has a adversityType value that is not a SKOS concept."@en .
+  sh:message "adversityType: The instance of Alert has a adversityType value that is not a SKOS concept."@en .
 
-<https://ontologia.segittur.es/turismo/shapes/RulesAndTipsAdversityTypeSKOSInScheme>
+<https://ontologia.segittur.es/turismo/shapes/AlertAdversityTypeSKOSInScheme>
   a sh:PropertyShape;
   sh:path skos:inScheme;
   sh:hasValue <https://ontologia.segittur.es/turismo/kos/AdversityType>;
   sh:severity sh:Violation;
-  sh:message "adversityType: The instance of RulesAndTips has a adversityType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdversityType."@en .
+  sh:message "adversityType: The instance of Alert has a adversityType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdversityType."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/AgrotourismExperienceShape> a sh:NodeShape;
   rdfs:label "Agrotourism experience"@en, "Experiencia agroturística"@es;
@@ -217,30 +217,30 @@
   sh:severity sh:Violation;
   sh:message "compulsoryZoosanitaryProduct: The instance of PetAdmissionPolicy has a compulsoryZoosanitaryProduct value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/CompulsoryZoosanitaryProduct."@en .
 
-<https://ontologia.segittur.es/turismo/shapes/OpeningHoursShape> a sh:NodeShape;
-  rdfs:label "Horario de apertura"@es, "Opening hours"@en;
-  sh:description "Period of time during which a business, establishment or service is available to serve customers or carry out commercial activities."@en,
-    "Período de tiempo durante el cual un negocio, establecimiento o servicio está disponible para atender a clientes o realizar actividades comerciales."@es;
-  sh:name "Horario de apertura"@es, "Opening hours"@en;
+<https://ontologia.segittur.es/turismo/shapes/DailyOpeningHoursShape> a sh:NodeShape;
+  rdfs:label "Horario de apertura diario"@es, "Daily opening hours"@en;
+  sh:description "Opening hours corresponding to a specific day of the week, defined by one or more time intervals with opening and closing times."@en,
+    "Horario de apertura correspondiente a un día concreto de la semana, definido mediante uno o varios intervalos horarios con horas de apertura y cierre."@es;
+  sh:name "Horario de apertura diario"@es, "Daily opening hours"@en;
   sh:nodeKind sh:IRI;
-  sh:targetClass estur:OpeningHours;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/OpeningHoursDayOfTheWeekSKOS> .
+  sh:targetClass estur:DailyOpeningHours;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DailyOpeningHoursDayOfTheWeekSKOS> .
 
-<https://ontologia.segittur.es/turismo/shapes/OpeningHoursDayOfTheWeekSKOS> a sh:PropertyShape;
+<https://ontologia.segittur.es/turismo/shapes/DailyOpeningHoursDayOfTheWeekSKOS> a sh:PropertyShape;
   rdfs:comment "One of the seven named periods (Monday through Sunday) that constitute a standard weekly cycle, used to define recurring time slots."@en,
     "Uno de los siete periodos nombrados (de lunes a domingo) que constituyen un ciclo semanal estándar, utilizado para definir franjas horarias recurrentes."@es;
   sh:path estur:dayOfTheWeek;
   sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/OpeningHoursDayOfTheWeekSKOSInScheme>;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DailyOpeningHoursDayOfTheWeekSKOSInScheme>;
   sh:severity sh:Violation;
-  sh:message "dayOfTheWeek: The instance of OpeningHours has a dayOfTheWeek value that is not a SKOS concept."@en .
+  sh:message "dayOfTheWeek: The instance of DailyOpeningHours has a dayOfTheWeek value that is not a SKOS concept."@en .
 
-<https://ontologia.segittur.es/turismo/shapes/OpeningHoursDayOfTheWeekSKOSInScheme>
+<https://ontologia.segittur.es/turismo/shapes/DailyOpeningHoursDayOfTheWeekSKOSInScheme>
   a sh:PropertyShape;
   sh:path skos:inScheme;
   sh:hasValue <https://ontologia.segittur.es/turismo/kos/DayOfTheWeek>;
   sh:severity sh:Violation;
-  sh:message "dayOfTheWeek: The instance of OpeningHours has a dayOfTheWeek value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/DayOfTheWeek."@en .
+  sh:message "dayOfTheWeek: The instance of DailyOpeningHours has a dayOfTheWeek value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/DayOfTheWeek."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/TourismDestinationShape> a sh:NodeShape;
   rdfs:label "Destino turístico"@es, "Tourism destination"@en;
@@ -409,9 +409,9 @@
 <https://ontologia.segittur.es/turismo/shapes/EventHasAdditionalEventServiceSKOSInScheme>
   a sh:PropertyShape;
   sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/EventService>;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalEventService>;
   sh:severity sh:Violation;
-  sh:message "hasAdditionalEventService: The instance of Event has a hasAdditionalEventService value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/EventService."@en .
+  sh:message "hasAdditionalEventService: The instance of Event has a hasAdditionalEventService value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdditionalEventService."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentShape> a sh:NodeShape;
   rdfs:label "Establecimiento de restauración"@es, "Food establishment"@en;
@@ -1172,9 +1172,9 @@
 <https://ontologia.segittur.es/turismo/shapes/EventAvailableLanguageSKOSInScheme> a
     sh:PropertyShape;
   sh:path skos:inScheme;
-  sh:hasValue <https://id.loc.gov/vocabulary/iso639-2>;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/Language>;
   sh:severity sh:Violation;
-  sh:message "availableLanguage: The instance of Event has a availableLanguage value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://id.loc.gov/vocabulary/iso639-2."@en .
+  sh:message "availableLanguage: The instance of Event has a availableLanguage value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/Language."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/AccommodationEstablishmentShape> sh:property
     <https://ontologia.segittur.es/turismo/shapes/AccommodationEstablishmentHasAdditionalAccommodationServiceSKOS>,
@@ -1604,9 +1604,9 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://ontologia.segittur.es/turismo/shapes/TourismServiceAvailableLanguageSKOSInScheme>
   a sh:PropertyShape;
   sh:path skos:inScheme;
-  sh:hasValue <https://id.loc.gov/vocabulary/iso639-2>;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/Language>;
   sh:severity sh:Violation;
-  sh:message "availableLanguage: The instance of TourismService has a availableLanguage value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://id.loc.gov/vocabulary/iso639-2."@en .
+  sh:message "availableLanguage: The instance of TourismService has a availableLanguage value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/Language."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/LodgingServiceHasAdditionalAccommodationServiceSKOS>
   a sh:PropertyShape;
@@ -1799,6 +1799,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
   sh:message "locomotionMode: The instance of Trail has a locomotionMode value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/LocomotionMode."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentShape> sh:property <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentMenuOptionsSKOS>,
+    <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentFoodEstablishmentRatingSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentServesCuisineSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentHasPriceClassSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentHasAdditionalTourismOrRelatedFacilityServiceSKOS> .
@@ -2704,3 +2705,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
   sh:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalTourismOrRelatedFacilityService>;
   sh:severity sh:Violation;
   sh:message "hasAdditionalTourismOrRelatedFacilityService: The instance of VehicleRentalAgency has a hasAdditionalTourismOrRelatedFacilityService value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdditionalTourismOrRelatedFacilityService."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentFoodEstablishmentRatingSKOS> a sh:PropertyShape;
+  rdfs:comment "The classification of a food establishment according to a categorisation system applicable to its premises, facilities or services."@en,
+    "Clasificación de un establecimiento de restauración según un sistema de categorización aplicable a sus instalaciones, equipamientos o servicios."@es;
+  sh:path estur:foodEstablishmentRating;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentFoodEstablishmentRatingSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "foodEstablishmentRating: The instance of FoodEstablishment has a foodEstablishmentRating value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentFoodEstablishmentRatingSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem>;
+  sh:severity sh:Violation;
+  sh:message "foodEstablishmentRating: The instance of FoodEstablishment has a foodEstablishmentRating value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem."@en .
