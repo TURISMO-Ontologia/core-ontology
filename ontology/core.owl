@@ -1383,39 +1383,6 @@ It is possible that this annotation property is taken out in the future from the
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/def/core#hasAdditionalHistoricalOrCulturalResourceService -->
-
-    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalHistoricalOrCulturalResourceService">
-        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
-        <rdfs:range>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
-                        <owl:hasValue rdf:resource="https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:range>
-        <rdfs:comment xml:lang="eu">Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario.</rdfs:comment>
-        <rdfs:label xml:lang="eu">baliabide historiko edo kulturalaren zerbitzu gehigarria du</rdfs:label>
-        <rdfs:label xml:lang="en">has additional historical or cultural resource service</rdfs:label>
-        <rdfs:label xml:lang="gl">ten servizo adicional do recurso histórico ou cultural</rdfs:label>
-        <rdfs:label xml:lang="es">tiene servicio adicional del recurso histórico o cultural</rdfs:label>
-        <rdfs:label xml:lang="ca">té servei addicional del recurs històric o cultural</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">té servici addicional del recurs històric o cultural</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:ObjectProperty>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/def/core#hasAdditionalInformation -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalInformation">
@@ -1654,39 +1621,6 @@ It is possible that this annotation property is taken out in the future from the
         <rdfs:label xml:lang="es">tiene servicio adicional de transporte con mascotas</rdfs:label>
         <rdfs:label xml:lang="ca">té servei addicional de transport amb mascotes</rdfs:label>
         <rdfs:label xml:lang="ca-valencia">té servici addicional de transport amb mascotes</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService -->
-
-    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService">
-        <rdfs:subPropertyOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalService"/>
-        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Route"/>
-        <rdfs:range>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
-                        <owl:hasValue rdf:resource="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:range>
-        <rdfs:comment xml:lang="en">Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario.</rdfs:comment>
-        <rdfs:label xml:lang="en">has additional route service</rdfs:label>
-        <rdfs:label xml:lang="eu">ibilbidearen zerbitzu gehigarria du</rdfs:label>
-        <rdfs:label xml:lang="gl">ten servizo adicional da ruta</rdfs:label>
-        <rdfs:label xml:lang="es">tiene servicio adicional de la ruta</rdfs:label>
-        <rdfs:label xml:lang="ca">té servei addicional de la ruta</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">té servici addicional de la ruta</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:ObjectProperty>
     
@@ -10607,12 +10541,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismResource"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalHistoricalOrCulturalResourceService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#paymentMethod"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
@@ -13496,12 +13424,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Route">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#Place"/>
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismResource"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalRouteService"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#locomotionMode"/>
@@ -16491,27 +16413,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService -->
-
-    <owl:NamedIndividual rdf:about="https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService">
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
-        <rdfs:comment xml:lang="eu">Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario.</rdfs:comment>
-        <rdfs:label xml:lang="es">Additional historical or cultural resource service</rdfs:label>
-        <rdfs:label xml:lang="eu">Baliabide historiko edo kulturalaren zerbitzu gehigarria</rdfs:label>
-        <rdfs:label xml:lang="ca">Servei addicional del recurs històric o cultural</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Servici addicional del recurs històric o cultural</rdfs:label>
-        <rdfs:label xml:lang="en">Servicio adicional del recurso histórico o cultural</rdfs:label>
-        <rdfs:label xml:lang="gl">Servizo adicional do recurso histórico ou cultural</rdfs:label>
-        <rdfs:seeAlso rdf:resource="https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalHistoricalOrCulturalResourceService.ttl"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/kos/AdditionalLeisureAndCultureFacilityService -->
 
     <owl:NamedIndividual rdf:about="https://ontologia.segittur.es/turismo/kos/AdditionalLeisureAndCultureFacilityService">
@@ -16634,27 +16535,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">Servicio adicional de transporte con mascotas</rdfs:label>
         <rdfs:label xml:lang="gl">Servizo adicional de transporte con mascotas</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalPetTransportService.ttl"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/kos/AdditionalRouteService -->
-
-    <owl:NamedIndividual rdf:about="https://ontologia.segittur.es/turismo/kos/AdditionalRouteService">
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
-        <rdfs:comment xml:lang="en">Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l&apos;experiència de l&apos;usuari.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario.</rdfs:comment>
-        <rdfs:label xml:lang="en">Additional route service</rdfs:label>
-        <rdfs:label xml:lang="eu">Ibilbidearen zerbitzu gehigarria</rdfs:label>
-        <rdfs:label xml:lang="ca">Servei addicional de la ruta</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Servici addicional de la ruta</rdfs:label>
-        <rdfs:label xml:lang="es">Servicio adicional de la ruta</rdfs:label>
-        <rdfs:label xml:lang="gl">Servizo adicional da ruta</rdfs:label>
-        <rdfs:seeAlso rdf:resource="https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalRouteService.ttl"/>
     </owl:NamedIndividual>
     
 
