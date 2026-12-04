@@ -562,9 +562,6 @@
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];fillColor=#dae8fc;strokeColor=#6c8ebf;" value="skos:Concept&lt;div&gt;&amp;lt;&amp;lt;estur-kos:MenuOptions&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="170" x="770" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Price specification&lt;br&gt;(Especificación del precio)" vertex="1">
-          <mxGeometry height="30" width="196" x="-26" y="210" as="geometry" />
-        </mxCell>
         <mxCell id="1xnDM_p9ip8HnYp2jmWk-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Gastronomic resource&lt;br&gt;(Recurso gastronómico)" vertex="1">
           <mxGeometry height="50" width="196" x="270" y="440" as="geometry" />
         </mxCell>
@@ -587,22 +584,6 @@
         <mxCell id="A08qocKIxNP97rvV4-Bc-6" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;food establishment rating&lt;br&gt;(clasificación del establecimiento de restauración)&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0128" y="-1" as="geometry">
             <mxPoint x="163" y="-19" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-19" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="1xnDM_p9ip8HnYp2jmWk-15">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="394" y="230" />
-              <mxPoint x="315" y="230" />
-              <mxPoint x="315" y="225" />
-            </Array>
-            <mxPoint x="574" y="260" as="sourcePoint" />
-            <mxPoint x="360" y="260" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="1xnDM_p9ip8HnYp2jmWk-20" connectable="0" parent="1xnDM_p9ip8HnYp2jmWk-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="has price specification&lt;br&gt;(tiene especificación del precio)" vertex="1">
-          <mxGeometry relative="1" x="0.5425" y="1" as="geometry">
-            <mxPoint x="48" y="4" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="A08qocKIxNP97rvV4-Bc-1" edge="1" parent="1" source="1xnDM_p9ip8HnYp2jmWk-8" style="endArrow=classic;html=1;rounded=0;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="A08qocKIxNP97rvV4-Bc-2" value="">

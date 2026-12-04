@@ -96,17 +96,6 @@
         <mxCell id="31Zr_duVWGesvQ9jqyTx-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];align=center;" value="Place&lt;br&gt;(Lugar)" vertex="1">
           <mxGeometry height="30" width="140" x="900" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="31Zr_duVWGesvQ9jqyTx-14" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.1;entryY=0;entryDx=0;entryDy=0;" target="31Zr_duVWGesvQ9jqyTx-12">
-          <mxGeometry relative="1" x="0.2042" as="geometry">
-            <mxPoint x="980" y="340" as="sourcePoint" />
-            <mxPoint x="1247" y="534" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="31Zr_duVWGesvQ9jqyTx-15" connectable="0" parent="31Zr_duVWGesvQ9jqyTx-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="reference point of interest&lt;div&gt;(punto de interés de referencia)&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.273" y="3" as="geometry">
-            <mxPoint x="-37" y="22" as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="31Zr_duVWGesvQ9jqyTx-16" edge="1" parent="1" source="dQBhShL-RlTvm4UvvZqC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.7;exitDx=0;exitDy=0;innerLoopWaypoints=1;entryX=0.059;entryY=1.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="dQBhShL-RlTvm4UvvZqC-2">
           <mxGeometry relative="1" x="0.4754" as="geometry">
             <Array as="points">

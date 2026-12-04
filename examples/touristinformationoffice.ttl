@@ -1,7 +1,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
-@prefix estur-language: <https://ontologia.segittur.es/turismo/kos/Language/> .
 @prefix estur-dayoftheweek: <https://ontologia.segittur.es/turismo/kos/DayOfTheWeek/> .
 @prefix ex: <https://example.org/resource/> .
 
@@ -10,7 +9,6 @@
 ex:OficinaTurismoTrujillo a estur:TouristInformationOffice ;
   estur:name "Oficina de Turismo de Trujillo"@es ;
   estur:additionalClassification "Oficina de turismo municipal"@es ;
-  estur:availableLanguage estur-language:spa , estur-language:eng , estur-language:fra ;
   estur:hasLocation ex:OficinaTurismoTrujilloLocalizacion ;
   estur:hasContactPoint ex:OficinaTurismoTrujilloContacto ;
   estur:hasOpeningHours ex:OficinaTurismoTrujilloHorario ;
