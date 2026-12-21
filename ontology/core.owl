@@ -4087,9 +4087,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:unionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#NaturalResource"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#PassengerTransportCompany"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#PublicService"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismIntermediary"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"/>
                 </owl:unionOf>
@@ -12172,6 +12173,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TransportService"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="es">Empresa dedicada al desplazamiento de personas y sus equipajes en vehículos construidos y acondicionados para tal fin.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Empresa dedicada al desplaçament de persones i els seus equipatges en vehicles construïts i condicionats amb aquesta finalitat.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Empresa dedicada al desplaçament de persones i els seus equipatges en vehicles construïts i condicionats amb esta finalitat.</rdfs:comment>
@@ -14863,6 +14870,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="ca">Agent de distribució que participa en la venda i/o intermediació de productes i serveis relacionats amb els viatges i el turisme.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Agent de distribució que participa en la venda i/o intermediació de productes i servicis relacionats amb els viatges i el turisme.</rdfs:comment>
         <rdfs:comment xml:lang="es">Agente de distribución que participa en la venta y/o corretaje de productos y servicios relacionados con viajes y turismo.</rdfs:comment>
@@ -15042,12 +15055,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasContactPoint"/>
                 <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
                 <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#BookingChannel"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#additionalClassification"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="gl">Provedor que ofrece servizos e produtos turísticos.</rdfs:comment>
