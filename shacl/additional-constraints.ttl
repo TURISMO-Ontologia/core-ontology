@@ -255,3 +255,29 @@ shapes:TourismDestinationNotNearToTarget a sh:PropertyShape ;
   sh:severity sh:Violation ;
   sh:message "nearTo: a tourism destination cannot be the value of estur:nearTo of another resource."@en,
     "nearTo: un destino turístico no puede ser el valor de estur:nearTo de otro recurso."@es .
+
+shapes:VisibilityAdditionalCriteriaShape a sh:NodeShape ;
+  rdfs:label "Additional visibility criteria"@en, "Criterio de visibilidad adicional"@es ;
+  sh:description "An estur:Visibility instance can only have a value for estur:additionalVisibilityCriteria if its estur:visibilityCriteria is the concept Other of the VisibilityCriteria concept scheme."@en,
+    "Una instancia de estur:Visibility solo puede tener valor para estur:additionalVisibilityCriteria si su estur:visibilityCriteria es el concepto Other del esquema de conceptos VisibilityCriteria."@es ;
+  sh:targetClass estur:Visibility ;
+  sh:or (
+    [ sh:path estur:additionalVisibilityCriteria ; sh:maxCount 0 ]
+    [ sh:path estur:visibilityCriteria ; sh:hasValue <https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other> ]
+  ) ;
+  sh:severity sh:Violation ;
+  sh:message "additionalVisibilityCriteria: this property can only be used when estur:visibilityCriteria is https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other."@en,
+    "additionalVisibilityCriteria: esta propiedad solo puede utilizarse cuando estur:visibilityCriteria es https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other."@es .
+
+shapes:VisibilityOtherRequiresAdditionalCriteriaShape a sh:NodeShape ;
+  rdfs:label "Other visibility criteria requires description"@en, "El criterio de visibilidad Otro requiere descripción"@es ;
+  sh:description "If the estur:visibilityCriteria of an estur:Visibility instance is the concept Other of the VisibilityCriteria concept scheme, it must have a value for estur:additionalVisibilityCriteria."@en,
+    "Si el estur:visibilityCriteria de una instancia de estur:Visibility es el concepto Other del esquema de conceptos VisibilityCriteria, debe tener valor para estur:additionalVisibilityCriteria."@es ;
+  sh:targetClass estur:Visibility ;
+  sh:or (
+    [ sh:not [ sh:path estur:visibilityCriteria ; sh:hasValue <https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other> ] ]
+    [ sh:path estur:additionalVisibilityCriteria ; sh:minCount 1 ]
+  ) ;
+  sh:severity sh:Violation ;
+  sh:message "additionalVisibilityCriteria: estur:visibilityCriteria is https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, so estur:additionalVisibilityCriteria must have a value."@en,
+    "additionalVisibilityCriteria: estur:visibilityCriteria es https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, por lo que estur:additionalVisibilityCriteria debe tener valor."@es .
