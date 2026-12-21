@@ -1937,6 +1937,7 @@ It is possible that this annotation property is taken out in the future from the
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Terroir"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#UndergroundWineCellar"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Vineyard"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#WineShop"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Winery"/>
                 </owl:unionOf>
             </owl:Class>
@@ -16063,6 +16064,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#WineShop">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#AgrotourismFacility"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasAdditionalWineTourismFacilityService"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="eu">Ardo mota desberdinak erakutsi, gorde, saldu eta baita dastatu ere egiten diren lekua.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Lloc on s&apos;exposen, es guarden, es venen i fins i tot es tasten o es degusten diferents classes de vins.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Lloc on s&apos;exposen, es guarden, es venen i fins i tot es tasten o es degusten diferents classes de vins.</rdfs:comment>
