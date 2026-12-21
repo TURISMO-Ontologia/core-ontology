@@ -11878,12 +11878,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#OpeningHours">
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#dayOfTheWeek"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDailyOpeningHours"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#DailyOpeningHours"/>
             </owl:Restriction>

@@ -194,3 +194,29 @@ shapes:LocationStreetAddressRequiredShape a sh:NodeShape ;
   sh:severity sh:Violation ;
   sh:message "streetAddress: the location does not have estur:streetAddress, which is required unless it is the location of a tourism destination."@en,
     "streetAddress: la localización no tiene estur:streetAddress, que es obligatorio salvo que sea la localización de un destino turístico."@es .
+
+shapes:OpeningHoursOpen24HoursShape a sh:NodeShape ;
+  rdfs:label "Opening hours open 24 hours"@en, "Horario de apertura abierto 24 horas"@es ;
+  sh:description "If an estur:OpeningHours instance has estur:open24Hours set to true, it cannot have values for estur:hasDailyOpeningHours."@en,
+    "Si una instancia de estur:OpeningHours tiene estur:open24Hours con valor true, no puede tener valores para estur:hasDailyOpeningHours."@es ;
+  sh:targetClass estur:OpeningHours ;
+  sh:not [
+    sh:property [ sh:path estur:open24Hours ; sh:hasValue true ] ;
+    sh:property [ sh:path estur:hasDailyOpeningHours ; sh:minCount 1 ]
+  ] ;
+  sh:severity sh:Violation ;
+  sh:message "hasDailyOpeningHours: the opening hours are marked as open 24 hours (estur:open24Hours true), so they cannot have estur:hasDailyOpeningHours."@en,
+    "hasDailyOpeningHours: el horario está marcado como abierto 24 horas (estur:open24Hours true), por lo que no puede tener estur:hasDailyOpeningHours."@es .
+
+shapes:OpeningHoursTemporaryClosureShape a sh:NodeShape ;
+  rdfs:label "Opening hours with temporary closure"@en, "Horario de apertura con cierre temporal"@es ;
+  sh:description "If an estur:OpeningHours instance has estur:temporaryClosure set to true, it cannot have values for estur:hasDailyOpeningHours."@en,
+    "Si una instancia de estur:OpeningHours tiene estur:temporaryClosure con valor true, no puede tener valores para estur:hasDailyOpeningHours."@es ;
+  sh:targetClass estur:OpeningHours ;
+  sh:not [
+    sh:property [ sh:path estur:temporaryClosure ; sh:hasValue true ] ;
+    sh:property [ sh:path estur:hasDailyOpeningHours ; sh:minCount 1 ]
+  ] ;
+  sh:severity sh:Violation ;
+  sh:message "hasDailyOpeningHours: the opening hours are marked as temporarily closed (estur:temporaryClosure true), so they cannot have estur:hasDailyOpeningHours."@en,
+    "hasDailyOpeningHours: el horario está marcado como cerrado temporalmente (estur:temporaryClosure true), por lo que no puede tener estur:hasDailyOpeningHours."@es .
