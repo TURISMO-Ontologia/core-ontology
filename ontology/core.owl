@@ -15,7 +15,6 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:estur="https://ontologia.segittur.es/turismo/def/core#"
      xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/"
      xmlns:estur-kos="https://ontologia.segittur.es/turismo/kos/"
      xmlns:geosparql="http://www.opengis.net/ont/geosparql#"
      xmlns:estur-annot="https://ontologia.segittur.es/turismo/def/annot#">
@@ -34,7 +33,7 @@
         <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-25</dct:modified>
         <dct:publisher>
             <rdf:Description>
-                <schema1:affiliation>Secretaría de Estado de Turismo</schema1:affiliation>
+                <schema:affiliation>Secretaría de Estado de Turismo</schema:affiliation>
                 <foaf:homepage>https://segittur.es/</foaf:homepage>
                 <foaf:name>SEGITTUR</foaf:name>
             </rdf:Description>
@@ -43,9 +42,9 @@
         <dct:title xml:lang="es">Ontología de referencia de turismo de SEGITTUR</dct:title>
         <vann:preferredNamespacePrefix>estur</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:resource="https://ontologia.segittur.es/turismo/def/core#"/>
-        <schema1:codeRepository>https://github.com/TurISMO-Ontologia/core-ontology/</schema1:codeRepository>
-        <schema1:creativeWorkStatus>Ontology specification</schema1:creativeWorkStatus>
-        <schema1:funding>Espacio de datos de turismo</schema1:funding>
+        <schema:codeRepository>https://github.com/TurISMO-Ontologia/core-ontology/</schema:codeRepository>
+        <schema:creativeWorkStatus>Ontology specification</schema:creativeWorkStatus>
+        <schema:funding>Espacio de datos de turismo</schema:funding>
         <owl:priorVersion>https://github.com/TURISMO-Ontologia/core-ontology/releases/tag/v1.2.1</owl:priorVersion>
         <owl:versionInfo>1.2.2</owl:versionInfo>
     </owl:Ontology>
@@ -135,27 +134,27 @@
     
 
 
-    <!-- http://schema.org/affiliation -->
+    <!-- https://schema.org/affiliation -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/affiliation"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/affiliation"/>
     
 
 
-    <!-- http://schema.org/codeRepository -->
+    <!-- https://schema.org/codeRepository -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/codeRepository"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/codeRepository"/>
     
 
 
-    <!-- http://schema.org/creativeWorkStatus -->
+    <!-- https://schema.org/creativeWorkStatus -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/creativeWorkStatus"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/creativeWorkStatus"/>
     
 
 
-    <!-- http://schema.org/funding -->
+    <!-- https://schema.org/funding -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/funding"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/funding"/>
     
 
 
