@@ -137,3 +137,60 @@ shapes:ContactPointAtLeastOneChannel a sh:PropertyShape ;
   sh:severity sh:Violation ;
   sh:message "The contact point does not have any value for estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url or estur:web."@en,
     "El punto de contacto no tiene valor en ninguna de las propiedades estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url o estur:web."@es .
+
+shapes:TourismDestinationLocationShape a sh:NodeShape ;
+  rdfs:label "Location of a tourism destination"@en, "Localización de un destino turístico"@es ;
+  sh:description "The location of a tourism destination (linked through estur:hasLocation) cannot have values for estur:postalCode or estur:streetAddress."@en,
+    "La localización de un destino turístico (enlazada mediante estur:hasLocation) no puede tener valores para estur:postalCode ni estur:streetAddress."@es ;
+  sh:targetClass estur:TourismDestination ;
+  sh:property shapes:TourismDestinationLocationNoPostalCode, shapes:TourismDestinationLocationNoStreetAddress .
+
+shapes:TourismDestinationLocationNoPostalCode a sh:PropertyShape ;
+  sh:path ( estur:hasLocation estur:postalCode ) ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "postalCode: the location of a tourism destination cannot have estur:postalCode."@en,
+    "postalCode: la localización de un destino turístico no puede tener estur:postalCode."@es .
+
+shapes:TourismDestinationLocationNoStreetAddress a sh:PropertyShape ;
+  sh:path ( estur:hasLocation estur:streetAddress ) ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "streetAddress: the location of a tourism destination cannot have estur:streetAddress."@en,
+    "streetAddress: la localización de un destino turístico no puede tener estur:streetAddress."@es .
+
+shapes:IsTourismDestinationLocation a sh:NodeShape ;
+  rdfs:label "Location of a tourism destination (auxiliary shape)"@en, "Localización de un destino turístico (shape auxiliar)"@es ;
+  sh:description "Auxiliary shape without target: a node conforms if it is linked through estur:hasLocation from at least one estur:TourismDestination."@en,
+    "Shape auxiliar sin objetivo: un nodo la cumple si está enlazado mediante estur:hasLocation desde al menos un estur:TourismDestination."@es ;
+  sh:property [
+    sh:path [ sh:inversePath estur:hasLocation ] ;
+    sh:qualifiedValueShape [ sh:class estur:TourismDestination ] ;
+    sh:qualifiedMinCount 1
+  ] .
+
+shapes:LocationPostalCodeRequiredShape a sh:NodeShape ;
+  rdfs:label "Postal code of a location"@en, "Código postal de una localización"@es ;
+  sh:description "Every location that is not the location of a tourism destination must have a value for estur:postalCode."@en,
+    "Toda localización que no sea la localización de un destino turístico debe tener valor para estur:postalCode."@es ;
+  sh:targetClass estur:Location ;
+  sh:or (
+    shapes:IsTourismDestinationLocation
+    [ sh:path estur:postalCode ; sh:minCount 1 ]
+  ) ;
+  sh:severity sh:Violation ;
+  sh:message "postalCode: the location does not have estur:postalCode, which is required unless it is the location of a tourism destination."@en,
+    "postalCode: la localización no tiene estur:postalCode, que es obligatorio salvo que sea la localización de un destino turístico."@es .
+
+shapes:LocationStreetAddressRequiredShape a sh:NodeShape ;
+  rdfs:label "Street address of a location"@en, "Dirección de una localización"@es ;
+  sh:description "Every location that is not the location of a tourism destination must have a value for estur:streetAddress."@en,
+    "Toda localización que no sea la localización de un destino turístico debe tener valor para estur:streetAddress."@es ;
+  sh:targetClass estur:Location ;
+  sh:or (
+    shapes:IsTourismDestinationLocation
+    [ sh:path estur:streetAddress ; sh:minCount 1 ]
+  ) ;
+  sh:severity sh:Violation ;
+  sh:message "streetAddress: the location does not have estur:streetAddress, which is required unless it is the location of a tourism destination."@en,
+    "streetAddress: la localización no tiene estur:streetAddress, que es obligatorio salvo que sea la localización de un destino turístico."@es .
