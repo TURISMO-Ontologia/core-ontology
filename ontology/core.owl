@@ -11756,7 +11756,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#NaturalResource"/>
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#ViewPoint"/>
         <rdfs:comment xml:lang="ca">Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge.</rdfs:comment>
         <rdfs:comment xml:lang="es">Lugar o punto elevado desde el cual puede contemplarse con facilidad un paisaje.</rdfs:comment>
@@ -15579,7 +15579,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#ViewPoint"/>
         <rdfs:comment xml:lang="en">An urban viewpoint from which the city can be enjoyed from a unique perspective, whether from the top of a building or a hillside.</rdfs:comment>
         <rdfs:comment xml:lang="eu">Hiri bateko ikuspegiez ikusmolde berezi batetik gozatzeko lekua, eraikin edo muino baten gainetik.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Lloc per gaudir de les vistes d&apos;una ciutat des d&apos;una perspectiva única, des del cim d&apos;un edifici o d&apos;un turó.</rdfs:comment>
@@ -15846,6 +15846,28 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="es">Atención veterinaria</rdfs:label>
         <rdfs:label xml:lang="gl">Atención veterinaria</rdfs:label>
         <rdfs:label xml:lang="en">Veterinary care</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#ViewPoint -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#ViewPoint">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#NaturalResource"/>
+        <rdfs:comment xml:lang="eu">Espazio bat erraz ikusteko aukera ematen duen leku edo puntu garaia.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Lloc o punt elevat des del qual es pot contemplar fàcilment un espai.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Lugar o punto elevado desde el cual puede contemplarse con facilidad un espacio.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Lugar ou punto elevado desde o que se pode contemplar con facilidade un espazo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Place or elevated point from which an area can be easily seen</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Lloc o punt elevat des del qual es pot contemplar fàcilment un espai.</rdfs:comment>
+        <rdfs:label xml:lang="eu">Begiratoki</rdfs:label>
+        <rdfs:label xml:lang="gl">Miradoiro</rdfs:label>
+        <rdfs:label xml:lang="ca">Mirador</rdfs:label>
+        <rdfs:label xml:lang="es">Mirador</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Mirador</rdfs:label>
+        <rdfs:label xml:lang="en">Viewpoint</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
