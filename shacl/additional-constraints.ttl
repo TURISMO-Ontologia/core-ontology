@@ -234,3 +234,24 @@ shapes:TourismDestinationNoOpeningHours a sh:PropertyShape ;
   sh:severity sh:Violation ;
   sh:message "hasOpeningHours: a tourism destination cannot have estur:hasOpeningHours."@en,
     "hasOpeningHours: un destino turístico no puede tener estur:hasOpeningHours."@es .
+
+shapes:TourismDestinationNoNearToShape a sh:NodeShape ;
+  rdfs:label "Tourism destination not related through nearTo"@en, "Destino turístico no relacionado mediante nearTo"@es ;
+  sh:description "A tourism destination can neither have values for estur:nearTo nor be the value of estur:nearTo for another resource."@en,
+    "Un destino turístico no puede tener valores para estur:nearTo ni ser el valor de estur:nearTo de otro recurso."@es ;
+  sh:targetClass estur:TourismDestination ;
+  sh:property shapes:TourismDestinationNoNearTo, shapes:TourismDestinationNotNearToTarget .
+
+shapes:TourismDestinationNoNearTo a sh:PropertyShape ;
+  sh:path estur:nearTo ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "nearTo: a tourism destination cannot have estur:nearTo."@en,
+    "nearTo: un destino turístico no puede tener estur:nearTo."@es .
+
+shapes:TourismDestinationNotNearToTarget a sh:PropertyShape ;
+  sh:path [ sh:inversePath estur:nearTo ] ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "nearTo: a tourism destination cannot be the value of estur:nearTo of another resource."@en,
+    "nearTo: un destino turístico no puede ser el valor de estur:nearTo de otro recurso."@es .
