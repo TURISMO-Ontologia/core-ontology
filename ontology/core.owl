@@ -8061,27 +8061,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/def/core#BikeLane -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#BikeLane">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TransportInfrastructure"/>
-        <rdfs:comment xml:lang="en">Cycle route that runs adjacent to the road in one or two directions.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Galtzadari atxikita doan noranzko bakarreko edo bikoitzeko bizikleta-bidea.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Via ciclista que discorre adossada a la calçada en un sentit o en tots dos.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Via ciclista que discorre adossada a la calçada en un sentit o en tots dos.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Vía ciclista que discorre pegada á calzada nun ou en ambos os sentidos.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Vía ciclista que discurre adosada a la calzada en uno o en doble sentido.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Bidegorria</rdfs:label>
-        <rdfs:label xml:lang="en">Bike lane</rdfs:label>
-        <rdfs:label xml:lang="ca">Carril bici</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Carril bici</rdfs:label>
-        <rdfs:label xml:lang="es">Carril bici</rdfs:label>
-        <rdfs:label xml:lang="gl">Carril bici</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/def/core#Bingo -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Bingo">
