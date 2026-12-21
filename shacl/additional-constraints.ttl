@@ -220,3 +220,17 @@ shapes:OpeningHoursTemporaryClosureShape a sh:NodeShape ;
   sh:severity sh:Violation ;
   sh:message "hasDailyOpeningHours: the opening hours are marked as temporarily closed (estur:temporaryClosure true), so they cannot have estur:hasDailyOpeningHours."@en,
     "hasDailyOpeningHours: el horario está marcado como cerrado temporalmente (estur:temporaryClosure true), por lo que no puede tener estur:hasDailyOpeningHours."@es .
+
+shapes:TourismDestinationNoOpeningHoursShape a sh:NodeShape ;
+  rdfs:label "Tourism destination without opening hours"@en, "Destino turístico sin horario de apertura"@es ;
+  sh:description "A tourism destination cannot have values for estur:hasOpeningHours."@en,
+    "Un destino turístico no puede tener valores para estur:hasOpeningHours."@es ;
+  sh:targetClass estur:TourismDestination ;
+  sh:property shapes:TourismDestinationNoOpeningHours .
+
+shapes:TourismDestinationNoOpeningHours a sh:PropertyShape ;
+  sh:path estur:hasOpeningHours ;
+  sh:maxCount 0 ;
+  sh:severity sh:Violation ;
+  sh:message "hasOpeningHours: a tourism destination cannot have estur:hasOpeningHours."@en,
+    "hasOpeningHours: un destino turístico no puede tener estur:hasOpeningHours."@es .
