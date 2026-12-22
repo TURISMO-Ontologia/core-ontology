@@ -11761,27 +11761,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#NaturalViewPoint">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#ViewPoint"/>
-        <rdfs:comment xml:lang="ca">Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Lugar o punto elevado desde el cual puede contemplarse con facilidad un paisaje.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Lugar ou punto elevado desde o que se pode contemplar con facilidade unha paisaxe.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Paisaia bat erraz ikusteko aukera ematen duen leku edo puntu garaia.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Place or elevated point from which a landscape can be easily seen</rdfs:comment>
-        <rdfs:label xml:lang="eu">Begiratoki naturala</rdfs:label>
-        <rdfs:label xml:lang="gl">Miradoiro natural</rdfs:label>
-        <rdfs:label xml:lang="ca">Mirador natural</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Mirador natural</rdfs:label>
-        <rdfs:label xml:lang="es">Mirador natural</rdfs:label>
-        <rdfs:label xml:lang="en">Natural viewpoint</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/def/core#NightClub -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#NightClub">
@@ -15588,27 +15567,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">Celler subterrani</rdfs:label>
         <rdfs:label xml:lang="eu">Lurpeko upategia</rdfs:label>
         <rdfs:label xml:lang="en">Underground wine cellar</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#UrbanViewPoint">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#ViewPoint"/>
-        <rdfs:comment xml:lang="en">An urban viewpoint from which the city can be enjoyed from a unique perspective, whether from the top of a building or a hillside.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Hiri bateko ikuspegiez ikusmolde berezi batetik gozatzeko lekua, eraikin edo muino baten gainetik.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Lloc per gaudir de les vistes d&apos;una ciutat des d&apos;una perspectiva única, des del cim d&apos;un edifici o d&apos;un turó.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Lloc per gaudir de les vistes d&apos;una ciutat des d&apos;una perspectiva única, des del cim d&apos;un edifici o d&apos;un turó.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Lugar para disfrutar de las vistas de una ciudad desde una perspectiva única, desde la cima de un edificio o de una colina.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Lugar para gozar das vistas dunha cidade desde unha perspectiva única, desde o alto dun edificio ou dun outeiro.</rdfs:comment>
-        <rdfs:label xml:lang="eu">Hiriko begiratokia</rdfs:label>
-        <rdfs:label xml:lang="gl">Miradoiro urbano</rdfs:label>
-        <rdfs:label xml:lang="es">Mirador urbano</rdfs:label>
-        <rdfs:label xml:lang="ca">Mirador urbà</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">Mirador urbà</rdfs:label>
-        <rdfs:label xml:lang="en">Urban viewpoint</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
