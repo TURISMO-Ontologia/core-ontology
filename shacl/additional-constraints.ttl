@@ -1,6 +1,11 @@
 # Additional SHACL constraints for the SEGITTUR core ontology.
 # These complement the shapes automatically generated from core.owl (core.ttl)
 # and the KOS value shapes (SKOSshapes.ttl).
+#
+# Restricciones SHACL adicionales de la ontología core de SEGITTUR, que completan
+# las shapes generadas automáticamente con Astrea a partir de core.owl (core.ttl)
+# y las shapes de valores de los KOS (SKOSshapes.ttl). Cada bloque va precedido
+# de un comentario que explica la regla que implementa.
 
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -11,6 +16,13 @@
 @prefix estur: <https://ontologia.segittur.es/turismo/def/core#> .
 @prefix shapes: <https://ontologia.segittur.es/turismo/shapes/> .
 
+#------------------------------------------------------------------------------
+# Geometría de las entidades geográficas (aviso)
+# Se recomienda que toda geosparql:Feature (en la ontología, estur:Location) tenga
+# al menos una geometría (vía geosparql:hasGeometry o geosparql:hasDefaultGeometry)
+# serializada en WKT (geosparql:asWKT) o GeoJSON (geosparql:asGeoJSON). Si no tiene
+# ninguna, se lanza un warning indicando que el recurso no tiene geometría definida.
+#------------------------------------------------------------------------------
 shapes:FeatureGeometryShape a sh:NodeShape ;
   rdfs:label "Geometry of a feature"@en, "Geometría de una entidad geográfica"@es ;
   sh:description "It is recommended that every geosparql:Feature (e.g. estur:Location) has at least one geometry represented in WKT (geosparql:asWKT) or GeoJSON (geosparql:asGeoJSON)."@en,
@@ -28,6 +40,14 @@ shapes:FeatureGeometryWKTOrGeoJSON a sh:PropertyShape ;
   sh:message "The resource does not have a defined geometry (no geosparql:asWKT or geosparql:asGeoJSON serialization)."@en,
     "El recurso no tiene una geometría definida (no tiene ninguna serialización geosparql:asWKT ni geosparql:asGeoJSON)."@es .
 
+#------------------------------------------------------------------------------
+# Punto de interés de referencia: instancia o texto (exclusión mutua)
+# En ItineraryElement y Alert (y en cualquier recurso que use alguna de las dos
+# propiedades) debe usarse exactamente una de estur:refPointOfInterest (instancia
+# de Place o Event) o estur:refPointOfInterestAsText (literal con idioma), y cada
+# una como máximo una vez. Se usa sh:xone más un sh:maxCount 1 por propiedad,
+# porque sh:xone por sí solo dejaría pasar dos valores de la misma propiedad.
+#------------------------------------------------------------------------------
 shapes:RefPointOfInterestExclusiveShape a sh:NodeShape ;
   rdfs:label "Reference point of interest (instance or text)"@en, "Punto de interés de referencia (instancia o texto)"@es ;
   sh:description "A resource must use exactly one of estur:refPointOfInterest (a reference to an estur:Place or estur:Event instance) or estur:refPointOfInterestAsText (a language-tagged literal), and each at most once."@en,
@@ -57,11 +77,16 @@ shapes:RefPointOfInterestAsTextMaxCount a sh:PropertyShape ;
   sh:message "estur:refPointOfInterestAsText can be used at most once per resource."@en,
     "estur:refPointOfInterestAsText solo puede utilizarse una vez por recurso."@es .
 
+#------------------------------------------------------------------------------
+# Indicadores de dificultad de rutas y senderos (valores de 1 a 5)
+# En Route y Trail, las propiedades physicalEffort, routeNavigationOrientation,
+# severityOfTheEnvironment y terrainConditions deben tomar valores entre 1 y 5.
+#------------------------------------------------------------------------------
 shapes:RouteDifficultyShape a sh:NodeShape ;
-  rdfs:label "Route difficulty indicators"@en, "Indicadores de dificultad de la ruta"@es ;
-  sh:description "The difficulty indicators of a route (physical effort, route navigation orientation, severity of the environment and terrain conditions) must take integer values between 1 and 5."@en,
-    "Los indicadores de dificultad de una ruta (esfuerzo físico, orientación en el itinerario, severidad del medio natural y condiciones del terreno) deben tomar valores enteros entre 1 y 5."@es ;
-  sh:targetClass estur:Route ;
+  rdfs:label "Route and trail difficulty indicators"@en, "Indicadores de dificultad de rutas y senderos"@es ;
+  sh:description "The difficulty indicators of a route or trail (physical effort, route navigation orientation, severity of the environment and terrain conditions) must take integer values between 1 and 5."@en,
+    "Los indicadores de dificultad de una ruta o sendero (esfuerzo físico, orientación en el itinerario, severidad del medio natural y condiciones del terreno) deben tomar valores enteros entre 1 y 5."@es ;
+  sh:targetClass estur:Route, estur:Trail ;
   sh:property shapes:RoutePhysicalEffortRange, shapes:RouteRouteNavigationOrientationRange, shapes:RouteSeverityOfTheEnvironmentRange, shapes:RouteTerrainConditionsRange .
 
 shapes:RoutePhysicalEffortRange a sh:PropertyShape ;
@@ -96,6 +121,12 @@ shapes:RouteTerrainConditionsRange a sh:PropertyShape ;
   sh:message "terrainConditions: the value of terrain conditions must be between 1 and 5."@en,
     "terrainConditions: el valor de condiciones del terreno debe estar entre 1 y 5."@es .
 
+#------------------------------------------------------------------------------
+# Sin suplemento ni depósito por mascota en aparcamientos y bicicletas compartidas
+# Si un ParkingFacility o un BicycleSharingSystem tiene una PriceSpecification
+# (vía hasPriceSpecification), esta no puede tener petFee ni petDeposit. Las
+# PriceSpecification de otras entidades sí pueden usarlas.
+#------------------------------------------------------------------------------
 shapes:NoPetPriceSpecificationShape a sh:NodeShape ;
   rdfs:label "No pet fees or deposits in parking and bicycle sharing prices"@en, "Sin suplementos ni depósitos por mascota en precios de aparcamientos y bicicletas compartidas"@es ;
   sh:description "The price specifications of an estur:ParkingFacility or an estur:BicycleSharingSystem (linked through estur:hasPriceSpecification) cannot use the properties estur:petFee and estur:petDeposit."@en,
@@ -117,6 +148,11 @@ shapes:NoPetDepositInPriceSpecification a sh:PropertyShape ;
   sh:message "petDeposit: the price specification of a parking facility or a bicycle sharing system cannot have estur:petDeposit."@en,
     "petDeposit: la especificación de precio de un aparcamiento o de un sistema de bicicletas compartidas no puede tener estur:petDeposit."@es .
 
+#------------------------------------------------------------------------------
+# Punto de contacto con al menos un canal
+# Todo ContactPoint (incluida su subclase BookingChannel) debe tener valor en al
+# menos una de las propiedades app, email, instantMessagingService, telephone o web.
+#------------------------------------------------------------------------------
 shapes:ContactPointChannelShape a sh:NodeShape ;
   rdfs:label "Contact point with at least one channel"@en, "Punto de contacto con al menos un canal"@es ;
   sh:description "A contact point must have a value for at least one of the following properties: estur:app, estur:email, estur:instantMessagingService, estur:telephone or estur:web."@en,
@@ -137,6 +173,11 @@ shapes:ContactPointAtLeastOneChannel a sh:PropertyShape ;
   sh:message "The contact point does not have any value for estur:app, estur:email, estur:instantMessagingService, estur:telephoneor estur:web."@en,
     "El punto de contacto no tiene valor en ninguna de las propiedades estur:app, estur:email, estur:instantMessagingService, estur:telephone o estur:web."@es .
 
+#------------------------------------------------------------------------------
+# Localización de destinos turísticos sin código postal ni dirección
+# Si un TourismDestination tiene una Location (vía hasLocation), esa localización
+# no puede tener valores para postalCode ni streetAddress.
+#------------------------------------------------------------------------------
 shapes:TourismDestinationLocationShape a sh:NodeShape ;
   rdfs:label "Location of a tourism destination"@en, "Localización de un destino turístico"@es ;
   sh:description "The location of a tourism destination (linked through estur:hasLocation) cannot have values for estur:postalCode or estur:streetAddress."@en,
@@ -158,6 +199,12 @@ shapes:TourismDestinationLocationNoStreetAddress a sh:PropertyShape ;
   sh:message "streetAddress: the location of a tourism destination cannot have estur:streetAddress."@en,
     "streetAddress: la localización de un destino turístico no puede tener estur:streetAddress."@es .
 
+#------------------------------------------------------------------------------
+# Shapes auxiliares (sin objetivo) para identificar localizaciones de destinos y rutas
+# Una Location cumple IsTourismDestinationLocation si algún TourismDestination la
+# enlaza mediante hasLocation, e IsRouteLocation si lo hace alguna Route. Se
+# reutilizan en las reglas de postalCode, streetAddress y locality.
+#------------------------------------------------------------------------------
 shapes:IsTourismDestinationLocation a sh:NodeShape ;
   rdfs:label "Location of a tourism destination (auxiliary shape)"@en, "Localización de un destino turístico (shape auxiliar)"@es ;
   sh:description "Auxiliary shape without target: a node conforms if it is linked through estur:hasLocation from at least one estur:TourismDestination."@en,
@@ -178,6 +225,13 @@ shapes:IsRouteLocation a sh:NodeShape ;
     sh:qualifiedMinCount 1
   ] .
 
+#------------------------------------------------------------------------------
+# Código postal y dirección obligatorios en el resto de localizaciones
+# Toda Location que no sea la localización de un TourismDestination ni de una Route
+# debe tener postalCode y streetAddress (una shape por propiedad, para que el
+# mensaje indique cuál falta). En las de rutas son opcionales; en las de destinos,
+# están prohibidas (ver TourismDestinationLocationShape).
+#------------------------------------------------------------------------------
 shapes:LocationPostalCodeRequiredShape a sh:NodeShape ;
   rdfs:label "Postal code of a location"@en, "Código postal de una localización"@es ;
   sh:description "Every location that is not the location of a tourism destination or of a route must have a value for estur:postalCode."@en,
@@ -206,6 +260,12 @@ shapes:LocationStreetAddressRequiredShape a sh:NodeShape ;
   sh:message "streetAddress: the location does not have estur:streetAddress, which is required unless it is the location of a tourism destination or of a route."@en,
     "streetAddress: la localización no tiene estur:streetAddress, que es obligatorio salvo que sea la localización de un destino turístico o de una ruta."@es .
 
+#------------------------------------------------------------------------------
+# Horarios diarios incompatibles con abierto 24 horas o cierre temporal
+# Un OpeningHours solo puede tener hasDailyOpeningHours si open24Hours y
+# temporaryClosure son false (o no tienen valor). Si alguno de los dos es true,
+# no puede tener hasDailyOpeningHours. Una shape por indicador.
+#------------------------------------------------------------------------------
 shapes:OpeningHoursOpen24HoursShape a sh:NodeShape ;
   rdfs:label "Opening hours open 24 hours"@en, "Horario de apertura abierto 24 horas"@es ;
   sh:description "If an estur:OpeningHours instance has estur:open24Hours set to true, it cannot have values for estur:hasDailyOpeningHours."@en,
@@ -232,6 +292,10 @@ shapes:OpeningHoursTemporaryClosureShape a sh:NodeShape ;
   sh:message "hasDailyOpeningHours: the opening hours are marked as temporarily closed (estur:temporaryClosure true), so they cannot have estur:hasDailyOpeningHours."@en,
     "hasDailyOpeningHours: el horario está marcado como cerrado temporalmente (estur:temporaryClosure true), por lo que no puede tener estur:hasDailyOpeningHours."@es .
 
+#------------------------------------------------------------------------------
+# Destinos turísticos sin horario de apertura
+# Un TourismDestination no puede tener valores para hasOpeningHours.
+#------------------------------------------------------------------------------
 shapes:TourismDestinationNoOpeningHoursShape a sh:NodeShape ;
   rdfs:label "Tourism destination without opening hours"@en, "Destino turístico sin horario de apertura"@es ;
   sh:description "A tourism destination cannot have values for estur:hasOpeningHours."@en,
@@ -246,6 +310,11 @@ shapes:TourismDestinationNoOpeningHours a sh:PropertyShape ;
   sh:message "hasOpeningHours: a tourism destination cannot have estur:hasOpeningHours."@en,
     "hasOpeningHours: un destino turístico no puede tener estur:hasOpeningHours."@es .
 
+#------------------------------------------------------------------------------
+# Destinos turísticos fuera de la relación nearTo
+# Un TourismDestination no puede tener valores para nearTo ni ser el valor de
+# nearTo de otro recurso.
+#------------------------------------------------------------------------------
 shapes:TourismDestinationNoNearToShape a sh:NodeShape ;
   rdfs:label "Tourism destination not related through nearTo"@en, "Destino turístico no relacionado mediante nearTo"@es ;
   sh:description "A tourism destination can neither have values for estur:nearTo nor be the value of estur:nearTo for another resource."@en,
@@ -267,6 +336,13 @@ shapes:TourismDestinationNotNearToTarget a sh:PropertyShape ;
   sh:message "nearTo: a tourism destination cannot be the value of estur:nearTo of another resource."@en,
     "nearTo: un destino turístico no puede ser el valor de estur:nearTo de otro recurso."@es .
 
+#------------------------------------------------------------------------------
+# Criterio de visibilidad adicional solo con el criterio Other
+# En Visibility, additionalVisibilityCriteria solo puede tener valor si
+# visibilityCriteria es el concepto Other del esquema VisibilityCriteria y, a la
+# inversa, si visibilityCriteria es Other, additionalVisibilityCriteria es
+# obligatoria. Una shape por cada sentido de la regla.
+#------------------------------------------------------------------------------
 shapes:VisibilityAdditionalCriteriaShape a sh:NodeShape ;
   rdfs:label "Additional visibility criteria"@en, "Criterio de visibilidad adicional"@es ;
   sh:description "An estur:Visibility instance can only have a value for estur:additionalVisibilityCriteria if its estur:visibilityCriteria is the concept Other of the VisibilityCriteria concept scheme."@en,
@@ -293,6 +369,11 @@ shapes:VisibilityOtherRequiresAdditionalCriteriaShape a sh:NodeShape ;
   sh:message "additionalVisibilityCriteria: estur:visibilityCriteria is https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, so estur:additionalVisibilityCriteria must have a value."@en,
     "additionalVisibilityCriteria: estur:visibilityCriteria es https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, por lo que estur:additionalVisibilityCriteria debe tener valor."@es .
 
+#------------------------------------------------------------------------------
+# Cardinalidad de locality en las localizaciones
+# Toda Location debe tener al menos un locality. Las localizaciones de una Route o
+# de un TourismDestination pueden tener varios (1..*); el resto, exactamente uno.
+#------------------------------------------------------------------------------
 shapes:LocationLocalityRequiredShape a sh:NodeShape ;
   rdfs:label "Locality of a location"@en, "Localidad de una localización"@es ;
   sh:description "Every location must have at least one value for estur:locality. Locations of a route or of a tourism destination may have several; any other location must have exactly one."@en,
@@ -315,13 +396,18 @@ shapes:LocationAtLeastOneLocality a sh:PropertyShape ;
   sh:message "locality: the location must have at least one estur:locality."@en,
     "locality: la localización debe tener al menos un estur:locality."@es .
 
-# Target classes: all subclasses (direct and indirect, as declared in core.owl) of
-# AccommodationEstablishment, AgrotourismFacility, EducationalFacility,
-# EventAttendanceFacility, FoodEstablishment, HealthAndWellnessFacility,
-# LeisureAndCultureFacility, FinancialService, GroceriesService, MedicalBusiness,
-# MiscellaneousBusiness, RetailAndFashionBusiness, PartyAndEntertainmentFacility and
-# SportFacility (but not these classes themselves), plus VehicleRentalAgency.
-# This list must be updated when new subclasses are added to the ontology.
+#------------------------------------------------------------------------------
+# Sin clasificación adicional en las subclases específicas de instalaciones (aviso)
+# additionalClassification no debería usarse en las instancias de las subclases
+# (directas e indirectas) de AccommodationEstablishment, AgrotourismFacility,
+# EducationalFacility, EventAttendanceFacility, FoodEstablishment,
+# HealthAndWellnessFacility, LeisureAndCultureFacility, FinancialService,
+# GroceriesService, MedicalBusiness, MiscellaneousBusiness, RetailAndFashionBusiness,
+# PartyAndEntertainmentFacility y SportFacility (pero sí en estas clases), ni en
+# VehicleRentalAgency. Se lanza un warning.
+# IMPORTANTE: la lista de clases objetivo se ha generado a partir de la jerarquía
+# de core.owl y debe actualizarse cuando se añadan o eliminen subclases.
+#------------------------------------------------------------------------------
 shapes:NoAdditionalClassificationShape a sh:NodeShape ;
   rdfs:label "Facilities that cannot use additional classification"@en, "Instalaciones que no pueden usar clasificación adicional"@es ;
   sh:description "Instances of the specific subclasses of the tourism or related facility categories, and of estur:VehicleRentalAgency, cannot have values for estur:additionalClassification, because their class already classifies them."@en,
@@ -451,6 +537,7 @@ shapes:NoAdditionalClassificationShape a sh:NodeShape ;
     estur:Thalasso,
     estur:Theater,
     estur:TobaccoShop,
+    estur:TouristApartment,
     estur:ToyStore,
     estur:TraditionalMarket,
     estur:UndergroundWineCellar,
