@@ -1054,12 +1054,12 @@ It is possible that this annotation property is taken out in the future from the
         <rdfs:comment xml:lang="ca">Nivell de dificultat d&apos;una activitat de turisme actiu, tenint en compte la complexitat tècnica, l&apos;exigència física i el risc percebut.</rdfs:comment>
         <rdfs:comment xml:lang="ca-valencia">Nivell de dificultat d&apos;una activitat de turisme actiu, tenint en compte la complexitat tècnica, l&apos;exigència física i el risc percebut.</rdfs:comment>
         <rdfs:comment xml:lang="eu">Turismo aktiboko jarduera baten zailtasun-maila, konplexutasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta.</rdfs:comment>
-        <rdfs:label xml:lang="es">dificultad técnica</rdfs:label>
-        <rdfs:label xml:lang="gl">dificultade técnica</rdfs:label>
-        <rdfs:label xml:lang="ca">dificultat tècnica</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">dificultat tècnica</rdfs:label>
-        <rdfs:label xml:lang="en">technical difficulty</rdfs:label>
-        <rdfs:label xml:lang="eu">zailtasun teknikoa</rdfs:label>
+        <rdfs:label xml:lang="en">difficulty level</rdfs:label>
+        <rdfs:label xml:lang="es">nivel de dificultad</rdfs:label>
+        <rdfs:label xml:lang="gl">nivel de dificultade</rdfs:label>
+        <rdfs:label xml:lang="ca">nivell de dificultat</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">nivell de dificultat</rdfs:label>
+        <rdfs:label xml:lang="eu">zailtasun-maila</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:ObjectProperty>
     
@@ -1705,6 +1705,19 @@ It is possible that this annotation property is taken out in the future from the
                 </owl:intersectionOf>
             </owl:Class>
         </rdfs:range>
+        <rdfs:comment xml:lang="en">Additional services associated with a route.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Ibilbide bati lotutako zerbitzu gehigarriak.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Serveis addicionals associats a una ruta.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Servicios adicionales asociados a una ruta.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Servicis addicionals associats a una ruta.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Servizos adicionais asociados a unha ruta.</rdfs:comment>
+        <rdfs:label xml:lang="en">has additional route service</rdfs:label>
+        <rdfs:label xml:lang="eu">ibilbidearen zerbitzu gehigarria du</rdfs:label>
+        <rdfs:label xml:lang="gl">ten servizo adicional de ruta</rdfs:label>
+        <rdfs:label xml:lang="es">tiene servicio adicional de ruta</rdfs:label>
+        <rdfs:label xml:lang="ca">té servei addicional de ruta</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">té servici addicional de ruta</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:ObjectProperty>
     
 
@@ -13891,7 +13904,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#technicalDifficulty"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
