@@ -15722,6 +15722,27 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#TouristApartment -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TouristApartment">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#AccommodationEstablishment"/>
+        <rdfs:comment xml:lang="en">A property which is regularly rented out for short-term stays.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Aldi baterako ostatu hartzeko ohiko moduan alokatzen den higiezina.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Immoble l&apos;ús del qual se cedeix en lloguer de manera habitual per a allotjament ocasional.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Immoble l&apos;ús del qual se cedix en lloguer de manera habitual per a allotjament ocasional.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Inmoble cuxo uso se cede en alugueiro de xeito habitual para hospedaxe ocasional.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Inmueble cuyo uso se cede en alquiler de modo habitual para hospedaje ocasional.</rdfs:comment>
+        <rdfs:label xml:lang="ca">Apartament turístic</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Apartament turístic</rdfs:label>
+        <rdfs:label xml:lang="es">Apartamento turístico</rdfs:label>
+        <rdfs:label xml:lang="gl">Apartamento turístico</rdfs:label>
+        <rdfs:label xml:lang="eu">Apartamentu turistikoa</rdfs:label>
+        <rdfs:label xml:lang="en">Tourist apartment</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#TouristInformationOffice -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TouristInformationOffice">
