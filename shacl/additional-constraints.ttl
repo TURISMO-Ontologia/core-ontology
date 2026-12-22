@@ -119,8 +119,8 @@ shapes:NoPetDepositInPriceSpecification a sh:PropertyShape ;
 
 shapes:ContactPointChannelShape a sh:NodeShape ;
   rdfs:label "Contact point with at least one channel"@en, "Punto de contacto con al menos un canal"@es ;
-  sh:description "A contact point must have a value for at least one of the following properties: estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url or estur:web."@en,
-    "Un punto de contacto debe tener valor en al menos una de las siguientes propiedades: estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url o estur:web."@es ;
+  sh:description "A contact point must have a value for at least one of the following properties: estur:app, estur:email, estur:instantMessagingService, estur:telephone or estur:web."@en,
+    "Un punto de contacto debe tener valor en al menos una de las siguientes propiedades: estur:app, estur:email, estur:instantMessagingService, estur:telephone o estur:web."@es ;
   sh:targetClass estur:ContactPoint, estur:BookingChannel ;
   sh:property shapes:ContactPointAtLeastOneChannel .
 
@@ -130,13 +130,12 @@ shapes:ContactPointAtLeastOneChannel a sh:PropertyShape ;
     estur:email
     estur:instantMessagingService
     estur:telephone
-    estur:url
     estur:web
   ) ] ;
   sh:minCount 1 ;
   sh:severity sh:Violation ;
-  sh:message "The contact point does not have any value for estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url or estur:web."@en,
-    "El punto de contacto no tiene valor en ninguna de las propiedades estur:app, estur:email, estur:instantMessagingService, estur:telephone, estur:url o estur:web."@es .
+  sh:message "The contact point does not have any value for estur:app, estur:email, estur:instantMessagingService, estur:telephoneor estur:web."@en,
+    "El punto de contacto no tiene valor en ninguna de las propiedades estur:app, estur:email, estur:instantMessagingService, estur:telephone o estur:web."@es .
 
 shapes:TourismDestinationLocationShape a sh:NodeShape ;
   rdfs:label "Location of a tourism destination"@en, "Localización de un destino turístico"@es ;

@@ -8963,13 +8963,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#url"/>
-                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A designated means of communication (e.g., phone number, email, website) through which a person or organisation can be reached for inquiries or support.</rdfs:comment>
         <rdfs:comment xml:lang="es">Medio de comunicación designado (por ejemplo, número de teléfono, correo electrónico, URL) a través del cual se puede contactar con una persona u organización para realizar consultas o solicitar asistencia.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Medio de comunicación designado (por exemplo, número de teléfono, correo electrónico, URL) a través do cal se pode contactar cunha persoa ou organización para realizar consultas ou solicitar asistencia.</rdfs:comment>
