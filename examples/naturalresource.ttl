@@ -60,6 +60,6 @@ ex:HocesRioDuratonParqueNatural a estur:Certification ;
 
 # Recurso natural contenido en el parque
 
-ex:MiradorSanFrutos a estur:NaturalViewPoint ;
+ex:MiradorSanFrutos a estur:ViewPoint ;
   estur:name "Mirador de la ermita de San Frutos"@es ;
   estur:publicAccess true .
