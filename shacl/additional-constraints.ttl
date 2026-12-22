@@ -168,31 +168,43 @@ shapes:IsTourismDestinationLocation a sh:NodeShape ;
     sh:qualifiedMinCount 1
   ] .
 
+shapes:IsRouteLocation a sh:NodeShape ;
+  rdfs:label "Location of a route (auxiliary shape)"@en, "Localización de una ruta (shape auxiliar)"@es ;
+  sh:description "Auxiliary shape without target: a node conforms if it is linked through estur:hasLocation from at least one estur:Route."@en,
+    "Shape auxiliar sin objetivo: un nodo la cumple si está enlazado mediante estur:hasLocation desde al menos una estur:Route."@es ;
+  sh:property [
+    sh:path [ sh:inversePath estur:hasLocation ] ;
+    sh:qualifiedValueShape [ sh:class estur:Route ] ;
+    sh:qualifiedMinCount 1
+  ] .
+
 shapes:LocationPostalCodeRequiredShape a sh:NodeShape ;
   rdfs:label "Postal code of a location"@en, "Código postal de una localización"@es ;
-  sh:description "Every location that is not the location of a tourism destination must have a value for estur:postalCode."@en,
-    "Toda localización que no sea la localización de un destino turístico debe tener valor para estur:postalCode."@es ;
+  sh:description "Every location that is not the location of a tourism destination or of a route must have a value for estur:postalCode."@en,
+    "Toda localización que no sea la localización de un destino turístico o de una ruta debe tener valor para estur:postalCode."@es ;
   sh:targetClass estur:Location ;
   sh:or (
     shapes:IsTourismDestinationLocation
+    shapes:IsRouteLocation
     [ sh:path estur:postalCode ; sh:minCount 1 ]
   ) ;
   sh:severity sh:Violation ;
-  sh:message "postalCode: the location does not have estur:postalCode, which is required unless it is the location of a tourism destination."@en,
-    "postalCode: la localización no tiene estur:postalCode, que es obligatorio salvo que sea la localización de un destino turístico."@es .
+  sh:message "postalCode: the location does not have estur:postalCode, which is required unless it is the location of a tourism destination or of a route."@en,
+    "postalCode: la localización no tiene estur:postalCode, que es obligatorio salvo que sea la localización de un destino turístico o de una ruta."@es .
 
 shapes:LocationStreetAddressRequiredShape a sh:NodeShape ;
   rdfs:label "Street address of a location"@en, "Dirección de una localización"@es ;
-  sh:description "Every location that is not the location of a tourism destination must have a value for estur:streetAddress."@en,
-    "Toda localización que no sea la localización de un destino turístico debe tener valor para estur:streetAddress."@es ;
+  sh:description "Every location that is not the location of a tourism destination or of a route must have a value for estur:streetAddress."@en,
+    "Toda localización que no sea la localización de un destino turístico o de una ruta debe tener valor para estur:streetAddress."@es ;
   sh:targetClass estur:Location ;
   sh:or (
     shapes:IsTourismDestinationLocation
+    shapes:IsRouteLocation
     [ sh:path estur:streetAddress ; sh:minCount 1 ]
   ) ;
   sh:severity sh:Violation ;
-  sh:message "streetAddress: the location does not have estur:streetAddress, which is required unless it is the location of a tourism destination."@en,
-    "streetAddress: la localización no tiene estur:streetAddress, que es obligatorio salvo que sea la localización de un destino turístico."@es .
+  sh:message "streetAddress: the location does not have estur:streetAddress, which is required unless it is the location of a tourism destination or of a route."@en,
+    "streetAddress: la localización no tiene estur:streetAddress, que es obligatorio salvo que sea la localización de un destino turístico o de una ruta."@es .
 
 shapes:OpeningHoursOpen24HoursShape a sh:NodeShape ;
   rdfs:label "Opening hours open 24 hours"@en, "Horario de apertura abierto 24 horas"@es ;
@@ -280,3 +292,25 @@ shapes:VisibilityOtherRequiresAdditionalCriteriaShape a sh:NodeShape ;
   sh:severity sh:Violation ;
   sh:message "additionalVisibilityCriteria: estur:visibilityCriteria is https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, so estur:additionalVisibilityCriteria must have a value."@en,
     "additionalVisibilityCriteria: estur:visibilityCriteria es https://ontologia.segittur.es/turismo/kos/VisibilityCriteria/Other, por lo que estur:additionalVisibilityCriteria debe tener valor."@es .
+
+shapes:LocationLocalityRequiredShape a sh:NodeShape ;
+  rdfs:label "Locality of a location"@en, "Localidad de una localización"@es ;
+  sh:description "Every location must have at least one value for estur:locality. Locations of a route or of a tourism destination may have several; any other location must have exactly one."@en,
+    "Toda localización debe tener al menos un valor para estur:locality. Las localizaciones de una ruta o de un destino turístico pueden tener varios; cualquier otra localización debe tener exactamente uno."@es ;
+  sh:targetClass estur:Location ;
+  sh:property shapes:LocationAtLeastOneLocality ;
+  sh:or (
+    shapes:IsRouteLocation
+    shapes:IsTourismDestinationLocation
+    [ sh:path estur:locality ; sh:maxCount 1 ]
+  ) ;
+  sh:severity sh:Violation ;
+  sh:message "locality: the location has more than one estur:locality, which is only allowed for locations of a route or of a tourism destination."@en,
+    "locality: la localización tiene más de un estur:locality, lo que solo se permite en localizaciones de una ruta o de un destino turístico."@es .
+
+shapes:LocationAtLeastOneLocality a sh:PropertyShape ;
+  sh:path estur:locality ;
+  sh:minCount 1 ;
+  sh:severity sh:Violation ;
+  sh:message "locality: the location must have at least one estur:locality."@en,
+    "locality: la localización debe tener al menos un estur:locality."@es .
