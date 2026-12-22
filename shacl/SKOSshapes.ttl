@@ -447,25 +447,7 @@
     "Places, sites and structures that have significant value to tourists from a historical, archaeological, architectural or cultural point of view"@en;
   sh:name "Historical or cultural resource"@en, "Recurso histórico o cultural"@es;
   sh:nodeKind sh:IRI;
-  sh:targetClass estur:HistoricalOrCulturalResource;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/HistoricalOrCulturalResourceHasAdditionalHistoricalOrCulturalResourceServiceSKOS> .
-
-<https://ontologia.segittur.es/turismo/shapes/HistoricalOrCulturalResourceHasAdditionalHistoricalOrCulturalResourceServiceSKOS>
-  a sh:PropertyShape;
-  rdfs:comment "Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
-    "Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es;
-  sh:path estur:hasAdditionalHistoricalOrCulturalResourceService;
-  sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/HistoricalOrCulturalResourceHasAdditionalHistoricalOrCulturalResourceServiceSKOSInScheme>;
-  sh:severity sh:Violation;
-  sh:message "hasAdditionalHistoricalOrCulturalResourceService: The instance of HistoricalOrCulturalResource has a hasAdditionalHistoricalOrCulturalResourceService value that is not a SKOS concept."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/HistoricalOrCulturalResourceHasAdditionalHistoricalOrCulturalResourceServiceSKOSInScheme>
-  a sh:PropertyShape;
-  sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService>;
-  sh:severity sh:Violation;
-  sh:message "hasAdditionalHistoricalOrCulturalResourceService: The instance of HistoricalOrCulturalResource has a hasAdditionalHistoricalOrCulturalResourceService value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdditionalHistoricalOrCulturalResourceService."@en .
+  sh:targetClass estur:HistoricalOrCulturalResource .
 
 <https://ontologia.segittur.es/turismo/shapes/LeisureAndCultureFacilityShape> a sh:NodeShape;
   rdfs:label "Instalación de cultura y ocio"@es, "Leisure and culture facility"@en;
@@ -571,8 +553,7 @@
   sh:name "Route"@en, "Ruta"@es;
   sh:nodeKind sh:IRI;
   sh:targetClass estur:Route;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/RouteHasAdditionalRouteServiceSKOS>,
-    <https://ontologia.segittur.es/turismo/shapes/RouteTrailTypeSKOS> .
+  sh:property <https://ontologia.segittur.es/turismo/shapes/RouteHasAdditionalRouteServiceSKOS> .
 
 <https://ontologia.segittur.es/turismo/shapes/RouteHasAdditionalRouteServiceSKOS> a
     sh:PropertyShape;
@@ -974,40 +955,7 @@
     "Tourism service based on the performance of a recreational or sporting activity, generally associated with a certain degree of physical, technical, or perceived risk."@en;
   sh:name "Actividad de aventura"@es, "Adventure activity"@en;
   sh:nodeKind sh:IRI;
-  sh:targetClass estur:AdventureActivity;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/AdventureActivityTechnicalDifficultySKOS> .
-
-<https://ontologia.segittur.es/turismo/shapes/AdventureActivityTechnicalDifficultySKOS>
-  a sh:PropertyShape;
-  rdfs:comment "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
-    "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es;
-  sh:path estur:technicalDifficulty;
-  sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/AdventureActivityTechnicalDifficultySKOSInScheme>;
-  sh:severity sh:Violation;
-  sh:message "technicalDifficulty: The instance of AdventureActivity has a technicalDifficulty value that is not a SKOS concept."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/AdventureActivityTechnicalDifficultySKOSInScheme>
-  a sh:PropertyShape;
-  sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty>;
-  sh:severity sh:Violation;
-  sh:message "technicalDifficulty: The instance of AdventureActivity has a technicalDifficulty value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/TechnicalDifficulty."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/RouteTrailTypeSKOS> a sh:PropertyShape;
-  rdfs:comment "Clasificación de las vías de una ruta, organizada o no, en función del tipo de itinerario y el entorno en el que se emplaza."@es,
-    "Classification of the paths used along a route, whether organized or not, based on the type of itinerary and the environment in which they are located."@en;
-  sh:path estur:trailType;
-  sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/RouteTrailTypeSKOSInScheme>;
-  sh:severity sh:Violation;
-  sh:message "trailType: The instance of Route has a trailType value that is not a SKOS concept."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/RouteTrailTypeSKOSInScheme> a sh:PropertyShape;
-  sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/TrailType>;
-  sh:severity sh:Violation;
-  sh:message "trailType: The instance of Route has a trailType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/TrailType."@en .
+  sh:targetClass estur:AdventureActivity .
 
 <https://ontologia.segittur.es/turismo/shapes/PetTransportPolicyShape> a sh:NodeShape;
   rdfs:label "Pet transport policy"@en, "Política de transporte con mascotas"@es;
@@ -1333,26 +1281,11 @@
   sh:severity sh:Violation;
   sh:message "hasTag: The instance of Event has a hasTag value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/Tag."@en .
 
-<https://ontologia.segittur.es/turismo/shapes/RouteShape> sh:property <https://ontologia.segittur.es/turismo/shapes/RouteLocomotionModeSKOS>,
+<https://ontologia.segittur.es/turismo/shapes/RouteShape> sh:property
     <https://ontologia.segittur.es/turismo/shapes/RouteHasAdditionalPetTourismResourceServiceSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/RouteHasAdditionalTourismResourceServiceSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/RoutePaymentMethodSKOS>, <https://ontologia.segittur.es/turismo/shapes/RouteHasTagSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/RouteTouristTypeSKOS>, <https://ontologia.segittur.es/turismo/shapes/RouteTravelUnitSKOS> .
-
-<https://ontologia.segittur.es/turismo/shapes/RouteLocomotionModeSKOS> a sh:PropertyShape;
-  rdfs:comment "Forma específica en que se realiza el desplazamiento durante una ruta o actividad organizada, definida por el medio o método de transporte utilizado."@es,
-    "Specific way in which movement is carried out during a route or organized activity, defined by the means or method of transportation used."@en;
-  sh:path estur:locomotionMode;
-  sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/RouteLocomotionModeSKOSInScheme>;
-  sh:severity sh:Violation;
-  sh:message "locomotionMode: The instance of Route has a locomotionMode value that is not a SKOS concept."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/RouteLocomotionModeSKOSInScheme> a sh:PropertyShape;
-  sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/LocomotionMode>;
-  sh:severity sh:Violation;
-  sh:message "locomotionMode: The instance of Route has a locomotionMode value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/LocomotionMode."@en .
 
 <https://ontologia.segittur.es/turismo/shapes/FoodAndBeverageServiceShape> a sh:NodeShape;
   rdfs:label "Food and beverage service"@en, "Servicio de comidas y bebidas"@es;
@@ -1780,23 +1713,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     "Vía, senda o camino que se caracteriza por ser muy pequeña y angosta y que por lo general se encuentran en las zonas rurales."@es;
   sh:name "Sendero"@es, "Trail"@en;
   sh:nodeKind sh:IRI;
-  sh:targetClass estur:Trail;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/TrailLocomotionModeSKOS> .
-
-<https://ontologia.segittur.es/turismo/shapes/TrailLocomotionModeSKOS> a sh:PropertyShape;
-  rdfs:comment "Forma específica en que se realiza el desplazamiento durante una ruta o actividad organizada, definida por el medio o método de transporte utilizado."@es,
-    "Specific way in which movement is carried out during a route or organized activity, defined by the means or method of transportation used."@en;
-  sh:path estur:locomotionMode;
-  sh:class skos:Concept;
-  sh:property <https://ontologia.segittur.es/turismo/shapes/TrailLocomotionModeSKOSInScheme>;
-  sh:severity sh:Violation;
-  sh:message "locomotionMode: The instance of Trail has a locomotionMode value that is not a SKOS concept."@en .
-
-<https://ontologia.segittur.es/turismo/shapes/TrailLocomotionModeSKOSInScheme> a sh:PropertyShape;
-  sh:path skos:inScheme;
-  sh:hasValue <https://ontologia.segittur.es/turismo/kos/LocomotionMode>;
-  sh:severity sh:Violation;
-  sh:message "locomotionMode: The instance of Trail has a locomotionMode value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/LocomotionMode."@en .
+  sh:targetClass estur:Trail .
 
 <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentShape> sh:property <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentMenuOptionsSKOS>,
     <https://ontologia.segittur.es/turismo/shapes/FoodEstablishmentFoodEstablishmentRatingSKOS>,
@@ -2721,3 +2638,189 @@ tourism organisations, tourism or related facilities, tourism resources and serv
   sh:hasValue <https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem>;
   sh:severity sh:Violation;
   sh:message "foodEstablishmentRating: The instance of FoodEstablishment has a foodEstablishmentRating value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/FoodEstablishmentRatingSystem."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/AdventureActivityShape> sh:property <https://ontologia.segittur.es/turismo/shapes/AdventureActivityDifficultyLevelSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/AdventureActivityDifficultyLevelSKOS> a sh:PropertyShape;
+  rdfs:comment "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
+    "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es;
+  sh:path estur:difficultyLevel;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/AdventureActivityDifficultyLevelSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "difficultyLevel: The instance of AdventureActivity has a difficultyLevel value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/AdventureActivityDifficultyLevelSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/DifficultyLevel>;
+  sh:severity sh:Violation;
+  sh:message "difficultyLevel: The instance of AdventureActivity has a difficultyLevel value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/DifficultyLevel."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TripShape> a sh:NodeShape;
+  rdfs:label "Viaje"@es, "Trip"@en;
+  sh:description "Planned journey undertaken by a person, typically involving one or more stops including different services and activities over a defined time period."@en,
+    "Viaje planificado que realiza una persona y que suele incluir una o varias paradas, así como diferentes servicios y actividades, a lo largo de un periodo de tiempo determinado."@es;
+  sh:name "Viaje"@es, "Trip"@en;
+  sh:nodeKind sh:IRI;
+  sh:targetClass estur:Trip .
+
+<https://ontologia.segittur.es/turismo/shapes/TripShape> sh:property <https://ontologia.segittur.es/turismo/shapes/TripDifficultyLevelSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/TripDifficultyLevelSKOS> a sh:PropertyShape;
+  rdfs:comment "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
+    "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es;
+  sh:path estur:difficultyLevel;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/TripDifficultyLevelSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "difficultyLevel: The instance of Trip has a difficultyLevel value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TripDifficultyLevelSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/DifficultyLevel>;
+  sh:severity sh:Violation;
+  sh:message "difficultyLevel: The instance of Trip has a difficultyLevel value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/DifficultyLevel."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceShape> sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceHasTagSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceHasTagSKOS> a sh:PropertyShape;
+  rdfs:comment "Set of tags used to classify and describe, in a transversal manner, characteristics, themes, attributes or experiential approaches associated with an item."@en,
+    "Conjunto de etiquetas utilizadas para clasificar y describir de forma sintética características, temáticas, atributos o enfoques experienciales asociados a un elemento."@es;
+  sh:path estur:hasTag;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceHasTagSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "hasTag: The instance of DestinationExperience has a hasTag value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceHasTagSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/Tag>;
+  sh:severity sh:Violation;
+  sh:message "hasTag: The instance of DestinationExperience has a hasTag value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/Tag."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceShape> sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperiencePaceSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperiencePaceSKOS> a sh:PropertyShape;
+  rdfs:comment "A specific group of people targeted by a price or special offer, based on their age."@en,
+    "Grupo específico de personas al que va dirigido un precio o una propuesta especial, según la edad."@es;
+  sh:path estur:pace;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperiencePaceSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "pace: The instance of DestinationExperience has a pace value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperiencePaceSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/PaceType>;
+  sh:severity sh:Violation;
+  sh:message "pace: The instance of DestinationExperience has a pace value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/PaceType."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceShape> sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTouristTypeSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTouristTypeSKOS> a sh:PropertyShape;
+  rdfs:comment "Classification for events, special offers, destinations and tourism organisations, tourism or related facilities, tourism resources and services based on their target tourists in relation to their main travel motivations."@en,
+    "Clasificación para eventos, propuestas especiales, destinos y organizaciones turísticas, instalaciones turísticas o vinculadas, recursos y servicios turísticos en función de sus turistas objetivo con relación a sus motivaciones principales de viaje."@es;
+  sh:path estur:touristType;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTouristTypeSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "touristType: The instance of DestinationExperience has a touristType value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTouristTypeSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/TouristType>;
+  sh:severity sh:Violation;
+  sh:message "touristType: The instance of DestinationExperience has a touristType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/TouristType."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceShape> sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTravelUnitSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTravelUnitSKOS> a sh:PropertyShape;
+  rdfs:comment "Classification for events, special offers, tourism destinations and organisations, tourism or related facilities, tourism resources and services based on their target tourists in relation to the composition of the party with whom they travel and share the associated expenses."@en,
+    "Clasificación de eventos, propuestas especiales, destinos y organizaciones turísticas, instalaciones turísticas o relacionadas, recursos y servicios turísticos en función de sus turistas objetivo con relación a la composición del grupo con el que viajan y comparten los gastos asociados."@es;
+  sh:path estur:travelUnit;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTravelUnitSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "travelUnit: The instance of DestinationExperience has a travelUnit value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/DestinationExperienceTravelUnitSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/TravelUnit>;
+  sh:severity sh:Violation;
+  sh:message "travelUnit: The instance of DestinationExperience has a travelUnit value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/TravelUnit."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyShape> a sh:NodeShape;
+  rdfs:label "Dificultad técnica"@es, "Technical difficulty"@en;
+  sh:description "Technical difficulty associated with a route, considering a difficulty level and a mode of locomotion."@en,
+    "Dificultad técnica asociada a una ruta, considerando un nivel de dificultad y un modo de locomoción."@es;
+  sh:name "Dificultad técnica"@es, "Technical difficulty"@en;
+  sh:nodeKind sh:IRI;
+  sh:targetClass estur:TechnicalDifficulty .
+
+<https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyShape> sh:property <https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyLocomotionModeSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyLocomotionModeSKOS> a sh:PropertyShape;
+  rdfs:comment "Specific way in which movement is carried out during a route or organized activity, defined by the means or method of transportation used."@en,
+    "Forma específica en que se realiza el desplazamiento durante una ruta o actividad organizada, definida por el medio o método de transporte utilizado."@es;
+  sh:path estur:locomotionMode;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyLocomotionModeSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "locomotionMode: The instance of TechnicalDifficulty has a locomotionMode value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TechnicalDifficultyLocomotionModeSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/LocomotionMode>;
+  sh:severity sh:Violation;
+  sh:message "locomotionMode: The instance of TechnicalDifficulty has a locomotionMode value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/LocomotionMode."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TrailShape> sh:property <https://ontologia.segittur.es/turismo/shapes/TrailTrailTypeSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/TrailTrailTypeSKOS> a sh:PropertyShape;
+  rdfs:comment "Classification of the paths used along a route, whether organized or not, based on the type of itinerary and the environment in which they are located."@en,
+    "Clasificación de las vías de una ruta, organizada o no, en función del tipo de itinerario y el entorno en el que se emplaza."@es;
+  sh:path estur:trailType;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/TrailTrailTypeSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "trailType: The instance of Trail has a trailType value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/TrailTrailTypeSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/TrailType>;
+  sh:severity sh:Violation;
+  sh:message "trailType: The instance of Trail has a trailType value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/TrailType."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/WineShopShape> a sh:NodeShape;
+  rdfs:label "Vinoteca"@es, "Wine shop"@en;
+  sh:description "Place where different types of wines are exhibited, stored, sold and even tasted or tasted."@en,
+    "Lugar donde se exponen, guardan, venden e incluso se catan o degustan distintas clases de vinos."@es;
+  sh:name "Vinoteca"@es, "Wine shop"@en;
+  sh:nodeKind sh:IRI;
+  sh:targetClass estur:WineShop .
+
+<https://ontologia.segittur.es/turismo/shapes/WineShopShape> sh:property <https://ontologia.segittur.es/turismo/shapes/WineShopHasAdditionalWineTourismFacilityServiceSKOS> .
+
+<https://ontologia.segittur.es/turismo/shapes/WineShopHasAdditionalWineTourismFacilityServiceSKOS> a sh:PropertyShape;
+  rdfs:comment "Complementary or additional services that a wine tourism facility may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
+    "Servicios complementarios o adicionales que puede ofrecer una instalación de enoturismo junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es;
+  sh:path estur:hasAdditionalWineTourismFacilityService;
+  sh:class skos:Concept;
+  sh:property <https://ontologia.segittur.es/turismo/shapes/WineShopHasAdditionalWineTourismFacilityServiceSKOSInScheme>;
+  sh:severity sh:Violation;
+  sh:message "hasAdditionalWineTourismFacilityService: The instance of WineShop has a hasAdditionalWineTourismFacilityService value that is not a SKOS concept."@en .
+
+<https://ontologia.segittur.es/turismo/shapes/WineShopHasAdditionalWineTourismFacilityServiceSKOSInScheme>
+  a sh:PropertyShape;
+  sh:path skos:inScheme;
+  sh:hasValue <https://ontologia.segittur.es/turismo/kos/AdditionalWineTourismFacilityService>;
+  sh:severity sh:Violation;
+  sh:message "hasAdditionalWineTourismFacilityService: The instance of WineShop has a hasAdditionalWineTourismFacilityService value that is not one of the predefined values and cannot be converted into a SKOS concept on this list: https://ontologia.segittur.es/turismo/kos/AdditionalWineTourismFacilityService."@en .
