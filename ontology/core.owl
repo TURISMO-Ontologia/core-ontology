@@ -570,6 +570,28 @@ It is possible that this annotation property is taken out in the future from the
     
 
 
+    <!-- https://ontologia.segittur.es/turismo/def/core#activitySchedule -->
+
+    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#activitySchedule">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#Activity"/>
+        <rdfs:range rdf:resource="https://ontologia.segittur.es/turismo/def/core#Schedule"/>
+        <rdfs:comment xml:lang="ca-valencia">Horari associat a una activitat que indica quan es du a terme.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Horari associat a una activitat que indica quan es duu a terme.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Horario asociado a una actividad que indica cuándo se realiza.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Horario asociado a unha actividade que indica cando se realiza.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Jarduera batekin lotutako ordutegia, jarduera hori noiz egiten den adierazten duena.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Schedule associated with an activity, indicating when it takes place.</rdfs:comment>
+        <rdfs:label xml:lang="en">activity schedule</rdfs:label>
+        <rdfs:label xml:lang="ca">horari de l&apos;activitat</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">horari de l&apos;activitat</rdfs:label>
+        <rdfs:label xml:lang="gl">horario da actividade</rdfs:label>
+        <rdfs:label xml:lang="eu">jardueraren ordutegia</rdfs:label>
+        <rdfs:label xml:lang="es">programación de la actividad</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://ontologia.segittur.es/turismo/def/core#adventureActivityType -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#adventureActivityType">
@@ -7495,6 +7517,32 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Activity">
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#activitySchedule"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Schedule"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#itinerary"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Itinerary"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Experience consisting of an activity carried out by a person at a destination, which may involve participation in recreational, cultural, sporting, educational or other activities.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Experiencia consistente en una actividad que realiza una persona en un destino y que puede implicar la participación en actividades recreativas, culturales, deportivas, educativas o de otra índole.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Experiencia consistente nunha actividade que realiza unha persoa nun destino e que pode implicar a participación en actividades recreativas, culturais, deportivas, educativas ou doutra índole.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Experiència consistent en una activitat que realitza una persona en una destinació i que pot implicar la participació en activitats recreatives, culturals, esportives, educatives o d&apos;altra mena.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Experiència consistent en una activitat que realitza una persona en una destinació i que pot implicar la participació en activitats recreatives, culturals, esportives, educatives o d&apos;una altra índole.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Helmuga batean pertsona batek egiten duen jarduera batean oinarritutako esperientzia, aisialdiko, kulturako, kiroleko, hezkuntzako edo bestelako jardueretan parte hartzea ekar dezakeena.</rdfs:comment>
+        <rdfs:label xml:lang="es">Actividad</rdfs:label>
+        <rdfs:label xml:lang="gl">Actividade</rdfs:label>
+        <rdfs:label xml:lang="ca">Activitat</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">Activitat</rdfs:label>
+        <rdfs:label xml:lang="en">Activity</rdfs:label>
+        <rdfs:label xml:lang="eu">Jarduera</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
 
@@ -11176,7 +11224,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#ItineraryElement -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#ItineraryElement">
-        <rdfs:subClassOf rdf:nodeID="genid812"/>
+        <rdfs:subClassOf rdf:nodeID="genid814"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
@@ -11233,7 +11281,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="en">Itinerary element</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid812">
+    <owl:Restriction rdf:nodeID="genid814">
         <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
         <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
         <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
@@ -11241,7 +11289,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid812"/>
+        <owl:annotatedTarget rdf:nodeID="genid814"/>
         <estur-annot:tooltip xml:lang="es">Describe la navegación paso a paso</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Describe the journey step by step</estur-annot:tooltip>
     </owl:Axiom>
@@ -14745,6 +14793,18 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#difficultyLevel"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#locomotionMode"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="es">Dificultad técnica asociada a una ruta, considerando un nivel de dificultad y un modo de locomoción.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Dificultade técnica asociada a unha ruta, tendo en conta un nivel de dificultade e un modo de locomoción.</rdfs:comment>
         <rdfs:comment xml:lang="ca">Dificultat tècnica associada a una ruta, tenint en compte un nivell de dificultat i un mode de locomoció.</rdfs:comment>
@@ -16010,12 +16070,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#technicalDifficulty"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TechnicalDifficulty"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#duration"/>
                 <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
                 <owl:onDataRange rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
@@ -17090,7 +17144,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-valencia">Servici addicional d&apos;una ruta</rdfs:label>
         <rdfs:label xml:lang="es">Servicio adicional de una ruta</rdfs:label>
         <rdfs:label xml:lang="gl">Servizo adicional dunha ruta</rdfs:label>
-        <rdfs:seeAlso rdf:resource="https://ontologia.segittur.es/turismo/def/core/kos/skos-RouteService.ttl"/>
+        <rdfs:seeAlso rdf:resource="https://ontologia.segittur.es/turismo/def/core/kos/skos-AdditionalRouteService.ttl"/>
     </owl:NamedIndividual>
     
 
