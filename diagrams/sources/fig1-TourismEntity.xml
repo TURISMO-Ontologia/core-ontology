@@ -13,15 +13,13 @@
         <mxCell id="EIYfKzSaZLtxbz_NE5ZB-11" parent="EIYfKzSaZLtxbz_NE5ZB-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Tourism&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;resource&amp;nbsp;&lt;/span&gt;&lt;div&gt;(Recurso turístico)&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="380" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="-mBvMfNiivMsrRlZ04aP-0" edge="1" parent="EIYfKzSaZLtxbz_NE5ZB-1" source="EIYfKzSaZLtxbz_NE5ZB-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="EIYfKzSaZLtxbz_NE5ZB-51">
+        <mxCell id="-mBvMfNiivMsrRlZ04aP-0" edge="1" parent="EIYfKzSaZLtxbz_NE5ZB-1" source="EIYfKzSaZLtxbz_NE5ZB-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="de11-te-1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="95" y="90" />
-              <mxPoint x="720" y="90" />
-              <mxPoint x="720" y="130" />
-            </Array>
-            <mxPoint x="610" y="120" as="targetPoint" />
-          </mxGeometry>
+              <mxPoint x="880" y="90" />
+              </Array>
+            </mxGeometry>
         </mxCell>
         <mxCell id="EIYfKzSaZLtxbz_NE5ZB-49" parent="EIYfKzSaZLtxbz_NE5ZB-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Event&lt;br&gt;(Evento)" vertex="1">
           <mxGeometry height="40" width="90" x="50" y="130" as="geometry" />
@@ -96,7 +94,7 @@
         <mxCell id="c0OfwbOtaJ146sX3Q1Ge-1" parent="EIYfKzSaZLtxbz_NE5ZB-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="name (nombre)" vertex="1">
           <mxGeometry height="30" width="113.5" x="300" y="30" as="geometry" />
         </mxCell>
-      </root>
+      <mxCell id="de11-te-1" parent="EIYfKzSaZLtxbz_NE5ZB-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="Destination experience&lt;br&gt;(Experiencia en destino)" vertex="1"><mxGeometry x="800" y="130" width="160" height="40" as="geometry" /></mxCell><mxCell id="de11-te-2" edge="1" parent="EIYfKzSaZLtxbz_NE5ZB-1" source="EIYfKzSaZLtxbz_NE5ZB-51" style="endArrow=none;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.6;exitY=0;exitDx=0;exitDy=0;"><mxGeometry relative="1" as="geometry"><mxPoint x="722" y="90" as="targetPoint" /></mxGeometry></mxCell></root>
     </mxGraphModel>
   </diagram>
   <diagram name="fig1-2-tourism-entity-classes" id="eAOqJ0BXf-P5dzee3z8q">
@@ -282,18 +280,6 @@
         <mxCell id="SXsNufCZJr-FS7pDAW2_-3" connectable="0" parent="SXsNufCZJr-FS7pDAW2_-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offers &lt;br&gt;(ofrece)" vertex="1">
           <mxGeometry relative="1" x="-0.098" y="5" as="geometry">
             <mxPoint x="-11" y="-1" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="SXsNufCZJr-FS7pDAW2_-5" edge="1" parent="1" source="SAHnn0L5NVUvGaShHniA-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;exitX=0.3;exitY=0;exitDx=0;exitDy=0;" target="SAHnn0L5NVUvGaShHniA-9" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-            <mxPoint x="1210" y="240" as="sourcePoint" />
-            <mxPoint x="1269.68" y="280" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="SXsNufCZJr-FS7pDAW2_-6" connectable="0" parent="SXsNufCZJr-FS7pDAW2_-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="near to&lt;br&gt;(cerca de)" vertex="1">
-          <mxGeometry relative="1" x="-0.1381" as="geometry">
-            <mxPoint x="-24" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="SXsNufCZJr-FS7pDAW2_-10" edge="1" parent="1" source="SAHnn0L5NVUvGaShHniA-9" style="endArrow=classic;html=1;rounded=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="SAHnn0L5NVUvGaShHniA-9" value="">
@@ -509,20 +495,6 @@
         <mxCell id="MTnwAurSu9pCzluyi6Bo-32" connectable="0" parent="MTnwAurSu9pCzluyi6Bo-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offered by&amp;nbsp;&lt;br&gt;(ofrecido por)&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.358" y="-1" as="geometry">
             <mxPoint x="56" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="MTnwAurSu9pCzluyi6Bo-33" edge="1" parent="MTnwAurSu9pCzluyi6Bo-1" source="RyAiEK88mD41gkLTYmpp-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.7;exitY=1;exitDx=0;exitDy=0;jumpStyle=arc;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="MTnwAurSu9pCzluyi6Bo-5">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="759" y="450" />
-              <mxPoint x="405" y="450" />
-            </Array>
-            <mxPoint x="734" y="370" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="MTnwAurSu9pCzluyi6Bo-34" connectable="0" parent="MTnwAurSu9pCzluyi6Bo-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="offered by&lt;br&gt;(ofrecido por)" vertex="1">
-          <mxGeometry relative="1" x="0.0606" as="geometry">
-            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="RyAiEK88mD41gkLTYmpp-1" parent="MTnwAurSu9pCzluyi6Bo-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Tourism or&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;related facility&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;(Instalación turística o vinculada)&lt;/div&gt;&lt;/div&gt;" vertex="1">
