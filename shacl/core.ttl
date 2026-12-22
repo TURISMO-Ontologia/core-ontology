@@ -216,6 +216,9 @@
         "Garraio-zerbitzua"@eu,
         "Servizo de transporte"@gl ;
     sh:nodeKind sh:IRI ;
+    sh:or ( [ sh:class :TourismDestination ;
+                sh:path :offeredBy ] [ sh:class :TourismOrganisation ;
+                sh:path :offeredBy ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#72c40b7ea9f6ae4ee1b2492407400f95>,
         <https://astrea.linkeddata.es/shapes#ad61bf66761b98466c56cd4aaed0db52>,
         <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2>,
@@ -273,28 +276,6 @@
         "Xacemento paleontolóxico"@gl ;
     sh:nodeKind sh:IRI ;
     sh:targetClass :PalaeontologicalSite .
-
-<https://astrea.linkeddata.es/shapes#04ddc8803a839348803a3d1477377a22> a sh:NodeShape ;
-    rdfs:label "Mirador urbà"@ca,
-        "Mirador urbà"@ca-valencia,
-        "Urban viewpoint"@en,
-        "Mirador urbano"@es,
-        "Hiriko begiratokia"@eu,
-        "Miradoiro urbano"@gl ;
-    sh:description "Lloc per gaudir de les vistes d'una ciutat des d'una perspectiva única, des del cim d'un edifici o d'un turó."@ca,
-        "Lloc per gaudir de les vistes d'una ciutat des d'una perspectiva única, des del cim d'un edifici o d'un turó."@ca-valencia,
-        "An urban viewpoint from which the city can be enjoyed from a unique perspective, whether from the top of a building or a hillside."@en,
-        "Lugar para disfrutar de las vistas de una ciudad desde una perspectiva única, desde la cima de un edificio o de una colina."@es,
-        "Hiri bateko ikuspegiez ikusmolde berezi batetik gozatzeko lekua, eraikin edo muino baten gainetik."@eu,
-        "Lugar para gozar das vistas dunha cidade desde unha perspectiva única, desde o alto dun edificio ou dun outeiro."@gl ;
-    sh:name "Mirador urbà"@ca,
-        "Mirador urbà"@ca-valencia,
-        "Urban viewpoint"@en,
-        "Mirador urbano"@es,
-        "Hiriko begiratokia"@eu,
-        "Miradoiro urbano"@gl ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass :UrbanViewPoint .
 
 <https://astrea.linkeddata.es/shapes#05652b5ecf714cac32b26e2bd7f7656e> rdfs:label "Llista de distintius turístics de referència per a esdeveniments, destinacions, recursos turístics, serveis públics i empreses turístiques, incloent-hi les seves instal·lacions i serveis."@ca,
         "tipus de distintiu"@ca,
@@ -438,6 +419,32 @@
         "Planetario"@gl ;
     sh:nodeKind sh:IRI ;
     sh:targetClass :Planetarium .
+
+<https://astrea.linkeddata.es/shapes#0768dc27cadaa4f55d8989ab7e40656f> rdfs:label "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
+        "dificultat tècnica"@ca,
+        "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
+        "dificultat tècnica"@ca-valencia,
+        "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
+        "technical difficulty"@en,
+        "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
+        "dificultad técnica"@es,
+        "Turismo aktiboko jarduera baten zailtasun-maila, konplexutasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
+        "zailtasun teknikoa"@eu,
+        "Nivel de dificultade dunha actividade de turismo activo, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl,
+        "dificultade técnica"@gl ;
+    sh:description "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
+        "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
+        "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
+        "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
+        "Turismo aktiboko jarduera baten zailtasun-maila, konplexutasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
+        "Nivel de dificultade dunha actividade de turismo activo, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl ;
+    sh:name "dificultat tècnica"@ca,
+        "dificultat tècnica"@ca-valencia,
+        "technical difficulty"@en,
+        "dificultad técnica"@es,
+        "zailtasun teknikoa"@eu,
+        "dificultade técnica"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#080781d2021425e124b43c51847e2e8e> a sh:NodeShape ;
     rdfs:label "Servei financer"@ca,
@@ -858,28 +865,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:targetClass :Chapel .
 
-<https://astrea.linkeddata.es/shapes#13677d6966b5c5264fb9d4f7a6437dae> a sh:NodeShape ;
-    rdfs:label "Mirador natural"@ca,
-        "Mirador natural"@ca-valencia,
-        "Natural viewpoint"@en,
-        "Mirador natural"@es,
-        "Begiratoki naturala"@eu,
-        "Miradoiro natural"@gl ;
-    sh:description "Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge."@ca,
-        "Lloc o punt elevat des del qual es pot contemplar fàcilment un paisatge."@ca-valencia,
-        "Place or elevated point from which a landscape can be easily seen"@en,
-        "Lugar o punto elevado desde el cual puede contemplarse con facilidad un paisaje."@es,
-        "Paisaia bat erraz ikusteko aukera ematen duen leku edo puntu garaia."@eu,
-        "Lugar ou punto elevado desde o que se pode contemplar con facilidade unha paisaxe."@gl ;
-    sh:name "Mirador natural"@ca,
-        "Mirador natural"@ca-valencia,
-        "Natural viewpoint"@en,
-        "Mirador natural"@es,
-        "Begiratoki naturala"@eu,
-        "Miradoiro natural"@gl ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass :NaturalViewPoint .
-
 <https://astrea.linkeddata.es/shapes#13c261aa97df6b6a8abbeae974f9c54e> a sh:NodeShape ;
     rdfs:label "Agència de viatges"@ca,
         "Agència de viatges"@ca-valencia,
@@ -1023,7 +1008,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Abentura-jarduera"@eu,
         "Actividade de aventura"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#64d65a15abfe3e4846d15df96814e26b>,
+    sh:property <https://astrea.linkeddata.es/shapes#0e050821ddabfc775686cbd41ff2051f>,
         <https://astrea.linkeddata.es/shapes#6f6e344f4cb0f1f390ca6068ea238bd5>,
         <https://astrea.linkeddata.es/shapes#a27fac1fee0e13fcb40496d29454ec0b>,
         <https://astrea.linkeddata.es/shapes#ad61bf66761b98466c56cd4aaed0db52>,
@@ -1078,6 +1063,28 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#719ce594f9e676747352b1827313c976> ;
     sh:targetClass :HealthAndWellnessFacility .
+
+<https://astrea.linkeddata.es/shapes#1a785450015c315b69d0663c866b8312> a sh:NodeShape ;
+    rdfs:label "Mirador"@ca,
+        "Mirador"@ca-valencia,
+        "Viewpoint"@en,
+        "Mirador"@es,
+        "Begiratoki"@eu,
+        "Miradoiro"@gl ;
+    sh:description "Lloc o punt elevat des del qual es pot contemplar fàcilment un espai."@ca,
+        "Lloc o punt elevat des del qual es pot contemplar fàcilment un espai."@ca-valencia,
+        "Place or elevated point from which an area can be easily seen"@en,
+        "Lugar o punto elevado desde el cual puede contemplarse con facilidad un espacio."@es,
+        "Espazio bat erraz ikusteko aukera ematen duen leku edo puntu garaia."@eu,
+        "Lugar ou punto elevado desde o que se pode contemplar con facilidade un espazo."@gl ;
+    sh:name "Mirador"@ca,
+        "Mirador"@ca-valencia,
+        "Viewpoint"@en,
+        "Mirador"@es,
+        "Begiratoki"@eu,
+        "Miradoiro"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:targetClass :ViewPoint .
 
 <https://astrea.linkeddata.es/shapes#1bb18be138501c02451803c08b40e234> a sh:NodeShape ;
     rdfs:label "Pub"@ca,
@@ -1273,28 +1280,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#e25e358a3ec4ce4868a1a3001798130e> ;
     sh:targetClass :TourismResource .
 
-<https://astrea.linkeddata.es/shapes#1e19de3c8a4eeecb93b056ae26327711> a sh:NodeShape ;
-    rdfs:label "Carril bici"@ca,
-        "Carril bici"@ca-valencia,
-        "Bike lane"@en,
-        "Carril bici"@es,
-        "Bidegorria"@eu,
-        "Carril bici"@gl ;
-    sh:description "Via ciclista que discorre adossada a la calçada en un sentit o en tots dos."@ca,
-        "Via ciclista que discorre adossada a la calçada en un sentit o en tots dos."@ca-valencia,
-        "Cycle route that runs adjacent to the road in one or two directions."@en,
-        "Vía ciclista que discurre adosada a la calzada en uno o en doble sentido."@es,
-        "Galtzadari atxikita doan noranzko bakarreko edo bikoitzeko bizikleta-bidea."@eu,
-        "Vía ciclista que discorre pegada á calzada nun ou en ambos os sentidos."@gl ;
-    sh:name "Carril bici"@ca,
-        "Carril bici"@ca-valencia,
-        "Bike lane"@en,
-        "Carril bici"@es,
-        "Bidegorria"@eu,
-        "Carril bici"@gl ;
-    sh:nodeKind sh:IRI ;
-    sh:targetClass :BikeLane .
-
 <https://astrea.linkeddata.es/shapes#1e5758597cc18141dc3ca45ac7a323ec> a sh:NodeShape ;
     rdfs:label "Alcàsser"@ca,
         "Alcàsser"@ca-valencia,
@@ -1466,15 +1451,13 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 sh:path :offers ] [ sh:class :SpecialOffer ;
                 sh:path :offers ] [ sh:class :TourismService ;
                 sh:path :offers ] ) ;
-    sh:property <https://astrea.linkeddata.es/shapes#0ad00fa0ae35e47a55547b1dea395b9f>,
-        <https://astrea.linkeddata.es/shapes#1adf3e737243ea82cefc84b346f7092e>,
+    sh:property <https://astrea.linkeddata.es/shapes#1adf3e737243ea82cefc84b346f7092e>,
         <https://astrea.linkeddata.es/shapes#23df89131df2237e81c603251217c477>,
         <https://astrea.linkeddata.es/shapes#511f63a941af40943c493eb23981a109>,
         <https://astrea.linkeddata.es/shapes#56cc7e3c59b67504fde31df08fd055bb>,
         <https://astrea.linkeddata.es/shapes#6cf988800dde5424a4a932dc5d1bd9e0>,
         <https://astrea.linkeddata.es/shapes#8155fcad3de52de4ab47168b67478e59>,
         <https://astrea.linkeddata.es/shapes#9e85e337b3c72c3db61d4bc99d95358e>,
-        <https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353>,
         <https://astrea.linkeddata.es/shapes#b759e80e131c442761feaeab3f295435>,
         <https://astrea.linkeddata.es/shapes#e25e358a3ec4ce4868a1a3001798130e>,
         <https://astrea.linkeddata.es/shapes#fc840e003bf4517431c834c2e8058d4e> ;
@@ -1764,7 +1747,9 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#46bdae80b3923a7c3baeb51c770d2bef>,
         <https://astrea.linkeddata.es/shapes#61fd7e8fe688b2cf8143f9d2ef28f00a>,
-        <https://astrea.linkeddata.es/shapes#95ba5c6d12f0e42568f93c692ac30213> ;
+        <https://astrea.linkeddata.es/shapes#95ba5c6d12f0e42568f93c692ac30213>,
+        <https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353>,
+        <https://astrea.linkeddata.es/shapes#f1de8c3034e4e49793b6e1e2abba3ebe> ;
     sh:targetClass :PassengerTransportCompany .
 
 <https://astrea.linkeddata.es/shapes#2a8e3ac2c94a02552fb8f379653f84ae> rdfs:label "Serveis complementaris o addicionals que pot oferir una agència de lloguer de vehicles juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
@@ -1917,7 +1902,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#196236ea7c14a422e96a78fc2297c19b>,
         <https://astrea.linkeddata.es/shapes#210cae3c773cd9bd0b50c14484113b81>,
         <https://astrea.linkeddata.es/shapes#4e2129eddd72c7adf09249882d2d3724>,
-        <https://astrea.linkeddata.es/shapes#521536ab86876ad463b611daea206df6>,
         <https://astrea.linkeddata.es/shapes#a54f2ee0ccf860b014ecc8ec6fe43ac9>,
         <https://astrea.linkeddata.es/shapes#cd995abdbb9e0c60ae5165e9e11b5cc8>,
         <https://astrea.linkeddata.es/shapes#d22a24910d893e13ef13e97012bb0e18>,
@@ -2055,6 +2039,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Ardotegia"@eu,
         "Viñoteca"@gl ;
     sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#943e477b57f553559b720b008b15c5d2> ;
     sh:targetClass :WineShop .
 
 <https://astrea.linkeddata.es/shapes#38ee77b2c993fa5072a39ec9c3d15eb5> a sh:NodeShape ;
@@ -2319,14 +2304,13 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Abisu"@eu,
         "Alerta"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:or ( [ sh:class :Event ;
-                sh:path :refPointOfInterest ] [ sh:class :Place ;
-                sh:path :refPointOfInterest ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#13f523cce8850078f0859f6e308217fe>,
         <https://astrea.linkeddata.es/shapes#1e809f7e0f0c55d1cc6752300026f3d7>,
+        <https://astrea.linkeddata.es/shapes#3378428baf4a020af350c71619d5cbef>,
         <https://astrea.linkeddata.es/shapes#4b6bed642fdfe4e9b5198247fd8a3808>,
         <https://astrea.linkeddata.es/shapes#88d69347cda7607953f47408646c8e86>,
         <https://astrea.linkeddata.es/shapes#a86115104cdc7b22a588a3508a286e62>,
+        <https://astrea.linkeddata.es/shapes#d8b30285a28ece5a79d8e8388a9ab9a0>,
         <https://astrea.linkeddata.es/shapes#e18f108721a4a114f6666529f3985395> ;
     sh:targetClass :Alert .
 
@@ -2403,6 +2387,31 @@ tourism organisations, tourism or related facilities, tourism resources and serv
                 sh:path :historicalOrCulturalResourceContains ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#83d644663428788dc01ebefa4623d1d2> ;
     sh:targetClass :Park .
+
+<https://astrea.linkeddata.es/shapes#4229ceaa2deef208015a58d3be9b470b> a sh:NodeShape ;
+    rdfs:label "Activitat"@ca,
+        "Activitat"@ca-valencia,
+        "Activity"@en,
+        "Actividad"@es,
+        "Jarduera"@eu,
+        "Actividade"@gl ;
+    sh:description "Experiència consistent en una activitat que realitza una persona en una destinació i que pot implicar la participació en activitats recreatives, culturals, esportives, educatives o d'altra mena."@ca,
+        "Experiència consistent en una activitat que realitza una persona en una destinació i que pot implicar la participació en activitats recreatives, culturals, esportives, educatives o d'una altra índole."@ca-valencia,
+        "Experience consisting of an activity carried out by a person at a destination, which may involve participation in recreational, cultural, sporting, educational or other activities."@en,
+        "Experiencia consistente en una actividad que realiza una persona en un destino y que puede implicar la participación en actividades recreativas, culturales, deportivas, educativas o de otra índole."@es,
+        "Helmuga batean pertsona batek egiten duen jarduera batean oinarritutako esperientzia, aisialdiko, kulturako, kiroleko, hezkuntzako edo bestelako jardueretan parte hartzea ekar dezakeena."@eu,
+        "Experiencia consistente nunha actividade que realiza unha persoa nun destino e que pode implicar a participación en actividades recreativas, culturais, deportivas, educativas ou doutra índole."@gl ;
+    sh:name "Activitat"@ca,
+        "Activitat"@ca-valencia,
+        "Activity"@en,
+        "Actividad"@es,
+        "Jarduera"@eu,
+        "Actividade"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#5e611b2a6beaf02779ce1d9196cd6858>,
+        <https://astrea.linkeddata.es/shapes#6cf6534e56cf941bc06d2b57bc3c0917>,
+        <https://astrea.linkeddata.es/shapes#78cea1e5e0955f17c0b142d0820da18d> ;
+    sh:targetClass :Activity .
 
 <https://astrea.linkeddata.es/shapes#430ad3a04fe976526ee6e651883481c5> a sh:NodeShape ;
     rdfs:label "Establiment d'allotjament"@ca,
@@ -2528,6 +2537,25 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Bidezidorra"@eu,
         "Sendeiro"@gl ;
     sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#05c57a598dc3b16bb217e11f4c23f4cc>,
+        <https://astrea.linkeddata.es/shapes#0c79bfbadc7f1a404fd6f8dea0ac328f>,
+        <https://astrea.linkeddata.es/shapes#1adae7da3a71f6903fd15592cd9e29c1>,
+        <https://astrea.linkeddata.es/shapes#3249fca99b11e5e2758a804832e32be7>,
+        <https://astrea.linkeddata.es/shapes#3b4703f98c78371a28348a0bf019e1cf>,
+        <https://astrea.linkeddata.es/shapes#3cedb12af8323db6b0dc91fa981533a7>,
+        <https://astrea.linkeddata.es/shapes#699b3892abee69998fc19fc29bdd3735>,
+        <https://astrea.linkeddata.es/shapes#7596c8a7ae74d0895d5de3a6f1aabdb5>,
+        <https://astrea.linkeddata.es/shapes#7f2b12630f7a3598fb9f2d64c56833e0>,
+        <https://astrea.linkeddata.es/shapes#8828e9540c606b70bde71eb1bcd4a6bf>,
+        <https://astrea.linkeddata.es/shapes#90cfb62ef0e85517ffb52bbd680a861d>,
+        <https://astrea.linkeddata.es/shapes#9b77bf2525fa6f29a723fd3a58655b29>,
+        <https://astrea.linkeddata.es/shapes#c1df9e579cff16ebd407891232b271d7>,
+        <https://astrea.linkeddata.es/shapes#cf67aeb818ac06842d5ac12bbb7f67d6>,
+        <https://astrea.linkeddata.es/shapes#d524b0117cb0fe6d2096841a6255a09b>,
+        <https://astrea.linkeddata.es/shapes#eeb7d86550ee94c3e2f159eaaf7afde0>,
+        <https://astrea.linkeddata.es/shapes#f29ce2844492d4ac4bcdfb0395c4482e>,
+        <https://astrea.linkeddata.es/shapes#f9eed7b969aad225ad0e62c964630b8e>,
+        <https://astrea.linkeddata.es/shapes#ff5dc65c0ec67f92cb3785c8126d22b9> ;
     sh:targetClass :Trail .
 
 <https://astrea.linkeddata.es/shapes#480fc8d2c59a763ebaefd3235999682b> a sh:NodeShape ;
@@ -2559,8 +2587,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#79405cf5c1cd4e31b258f4bc1438ce58>,
         <https://astrea.linkeddata.es/shapes#9ffdffacd98b83fb32fcea62ac11976d>,
         <https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353>,
-        <https://astrea.linkeddata.es/shapes#ccf85179c2cfa3f6a5077cb3d6fcca6f>,
-        <https://astrea.linkeddata.es/shapes#fd839bf043cf296e8c4bd9de8ef7b585> ;
+        <https://astrea.linkeddata.es/shapes#ccf85179c2cfa3f6a5077cb3d6fcca6f> ;
     sh:targetClass :HistoricalOrCulturalResource .
 
 <https://astrea.linkeddata.es/shapes#48c8e4ddde6aa37d140e9b10da06c907> rdfs:label "Classificació de les vies d'una ruta, organitzada o no, en funció del tipus d'itinerari i de l'entorn on s'emplaça."@ca,
@@ -2637,6 +2664,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "modalidade de locomoción"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI .
 
+<https://astrea.linkeddata.es/shapes#4b0895d2668459ff11db42e3dc0f4e19> a sh:NodeShape ;
+    rdfs:label "Viatge"@ca,
+        "Viatge"@ca-valencia,
+        "Trip"@en,
+        "Viaje"@es,
+        "Bidaia"@eu,
+        "Viaxe"@gl ;
+    sh:description "Viatge planificat que fa una persona i que sol incloure una o diverses parades, així com diferents serveis i activitats, al llarg d'un període de temps determinat."@ca,
+        "Viatge planificat que fa una persona i que sol incloure una o diverses parades, així com diferents servicis i activitats, al llarg d'un període de temps determinat."@ca-valencia,
+        "Planned journey undertaken by a person, typically involving one or more stops including different services and activities over a defined time period."@en,
+        "Viaje planificado que realiza una persona y que suele incluir una o varias paradas, así como diferentes servicios y actividades, a lo largo de un periodo de tiempo determinado."@es,
+        "Pertsona batek planifikatutako bidaia, normalean geldialdi bat edo gehiago eta hainbat zerbitzu eta jarduera barne hartzen dituena, denbora-tarte jakin batean zehar."@eu,
+        "Viaxe planificada que realiza unha persoa e que adoita incluír unha ou varias paradas, así como diferentes servizos e actividades, ao longo dun período de tempo determinado."@gl ;
+    sh:name "Viatge"@ca,
+        "Viatge"@ca-valencia,
+        "Trip"@en,
+        "Viaje"@es,
+        "Bidaia"@eu,
+        "Viaxe"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#3338dd822e510fcc56e063a07528cfa5>,
+        <https://astrea.linkeddata.es/shapes#a68d5ba8f4476bda21fc635660102670>,
+        <https://astrea.linkeddata.es/shapes#ad2b0193e5567c739a742c3515ad92c7>,
+        <https://astrea.linkeddata.es/shapes#b51c84e2b245a40de09e4a5df915ae9a>,
+        <https://astrea.linkeddata.es/shapes#b7dc91c685b7439b2b55dc8a904b1445>,
+        <https://astrea.linkeddata.es/shapes#bd4c6c6e0b2521e252ca9ad4cd016a3d>,
+        <https://astrea.linkeddata.es/shapes#be041322bb625de26387461f1dfd698f> ;
+    sh:targetClass :Trip .
+
 <https://astrea.linkeddata.es/shapes#4b2fc2f4daa09c685b815e2005bf0cc6> a sh:NodeShape ;
     rdfs:label "Empresa de lloguer de vehicles"@ca,
         "Empresa de lloguer de vehicles"@ca-valencia,
@@ -2657,8 +2713,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Ibilgailuak alokatzeko enpresa"@eu,
         "Empresa de alugueiro de vehículos"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#6c627107c2473e54fe2f445dcd5799be>,
-        <https://astrea.linkeddata.es/shapes#98129f106e5351372fb718f7d28460a0> ;
     sh:targetClass :VehicleRentalCompany .
 
 <https://astrea.linkeddata.es/shapes#4c18ed036765ca4db173ae1ec668501c> a sh:NodeShape ;
@@ -2727,10 +2781,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Ibilbide bateko elementua"@eu,
         "Elemento dun itinerario"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#2f4946a69ca5167bc8b7bc4e8b69ad7b>,
+    sh:property <https://astrea.linkeddata.es/shapes#19a16de31c91e730ec92ec798af223ad>,
+        <https://astrea.linkeddata.es/shapes#2f4946a69ca5167bc8b7bc4e8b69ad7b>,
+        <https://astrea.linkeddata.es/shapes#2fed4dee2c7d71747885c9c60916347c>,
         <https://astrea.linkeddata.es/shapes#3378428baf4a020af350c71619d5cbef>,
+        <https://astrea.linkeddata.es/shapes#406b71de1908cccbc48afbf3a546caf8>,
         <https://astrea.linkeddata.es/shapes#68853b09450b4f0af900d082ecaf0115>,
+        <https://astrea.linkeddata.es/shapes#7ddb6d6cce9108ee6bdf6a374acde71e>,
         <https://astrea.linkeddata.es/shapes#80220fcbf6416f9ae01fec1935418535>,
+        <https://astrea.linkeddata.es/shapes#9a198c2ee580f7c85751d09576f0d5d5>,
         <https://astrea.linkeddata.es/shapes#c1f01e1fc7180029349f306851e834ec> ;
     sh:targetClass :ItineraryElement .
 
@@ -2822,6 +2881,34 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:targetClass :PostOffice .
 
+<https://astrea.linkeddata.es/shapes#50d3ebdb3d86a43a41d84761cb9a06ef> a sh:NodeShape ;
+    rdfs:label "Pla de viatge"@ca,
+        "Pla de viatge"@ca-valencia,
+        "Trip plan"@en,
+        "Plan de viaje"@es,
+        "Bidaia-plana"@eu,
+        "Plan de viaxe"@gl ;
+    sh:description "Planificació d'un viatge que inclou l'itinerari previst, les parades, les activitats i els serveis, així com la seva organització al llarg del temps."@ca,
+        "Planificació d'un viatge que inclou l'itinerari previst, les parades, les activitats i els servicis, així com la seua organització al llarg del temps."@ca-valencia,
+        "Plan for a trip that includes the planned itinerary, stops, activities and services, as well as their organisation over time."@en,
+        "Planificación de un viaje que incluye el itinerario previsto, las paradas, las actividades y los servicios, así como su organización a lo largo del tiempo."@es,
+        "Bidaia baten plangintza, aurreikusitako ibilbidea, geldialdiak, jarduerak eta zerbitzuak barne hartzen dituena, baita horien denborako antolaketa ere."@eu,
+        "Planificación dunha viaxe que inclúe o itinerario previsto, as paradas, as actividades e os servizos, así como a súa organización ao longo do tempo."@gl ;
+    sh:name "Pla de viatge"@ca,
+        "Pla de viatge"@ca-valencia,
+        "Trip plan"@en,
+        "Plan de viaje"@es,
+        "Bidaia-plana"@eu,
+        "Plan de viaxe"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#0d11eec558c4f967f90091dc76b38ef9>,
+        <https://astrea.linkeddata.es/shapes#0fd30adbeac08c4c967c617556b14061>,
+        <https://astrea.linkeddata.es/shapes#4fe85e2aa5fe5b5c89191d094181fcd6>,
+        <https://astrea.linkeddata.es/shapes#b35576d345483478f2a652667603955a>,
+        <https://astrea.linkeddata.es/shapes#bf127f5ce36309a082c4dca8eb19259a>,
+        <https://astrea.linkeddata.es/shapes#cd0b6242227563b1eca4fb2d20141a65> ;
+    sh:targetClass :TripPlan .
+
 <https://astrea.linkeddata.es/shapes#5149fd07bf6b54fbe6814943cd7b39f6> a sh:NodeShape ;
     rdfs:label "Aqüeducte"@ca,
         "Aqüeducte"@ca-valencia,
@@ -2897,32 +2984,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#d4c55dc5b6807abb850fa7a55bc07421>,
         <https://astrea.linkeddata.es/shapes#ebb3415717c4bdf77204e30fd394383c> ;
     sh:targetClass :TourismEntity .
-
-<https://astrea.linkeddata.es/shapes#52987f3d086ebc6c47fd0fe52a0793f0> rdfs:label "Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
-        "té servei addicional del recurs històric o cultural"@ca,
-        "Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia,
-        "té servici addicional del recurs històric o cultural"@ca-valencia,
-        "Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
-        "has additional historical or cultural resource service"@en,
-        "Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es,
-        "tiene servicio adicional del recurso histórico o cultural"@es,
-        "Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu,
-        "baliabide historiko edo kulturalaren zerbitzu gehigarria du"@eu,
-        "Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl,
-        "ten servizo adicional do recurso histórico ou cultural"@gl ;
-    sh:description "Serveis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
-        "Servicis complementaris o addicionals que pot oferir un recurs històric o cultural juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia,
-        "Complementary or additional services that a historical or cultural resource may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
-        "Servicios complementarios o adicionales que puede ofrecer un recurso histórico o cultural junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es,
-        "Baliabide historiko edo kultural batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu,
-        "Servizos complementarios ou adicionais que pode ofrecer un recurso histórico ou cultural xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-    sh:name "té servei addicional del recurs històric o cultural"@ca,
-        "té servici addicional del recurs històric o cultural"@ca-valencia,
-        "has additional historical or cultural resource service"@en,
-        "tiene servicio adicional del recurso histórico o cultural"@es,
-        "baliabide historiko edo kulturalaren zerbitzu gehigarria du"@eu,
-        "ten servizo adicional do recurso histórico ou cultural"@gl ;
-    sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#5320d1f0464fa1e209242bbe4abb00b9> rdfs:label "Classificació utilitzada per agrupar jeràrquicament els diferents tipus d'esdeveniments que es duen a terme en funció de la seva naturalesa o temàtica."@ca,
         "tipus d'esdeveniment"@ca,
@@ -3043,31 +3104,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:targetClass :TaxiStand .
 
-<https://astrea.linkeddata.es/shapes#573f50035d5228ae30155c3809211601> rdfs:label "Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
-        "té servei addicional de la ruta"@ca,
-        "Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia,
-        "té servici addicional de la ruta"@ca-valencia,
-        "Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
-        "has additional route service"@en,
-        "Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es,
-        "tiene servicio adicional de la ruta"@es,
-        "Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu,
-        "ibilbidearen zerbitzu gehigarria du"@eu,
-        "Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl,
-        "ten servizo adicional da ruta"@gl ;
-    sh:description "Serveis complementaris o addicionals que pot oferir una ruta juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
-        "Servicis complementaris o addicionals que pot oferir una ruta juntament amb el seu servici o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca-valencia,
-        "Complementary or additional services that a route may offer alongside its main service or activity in order to enhance or improve the user experience."@en,
-        "Servicios complementarios o adicionales que puede ofrecer una ruta junto a su servicio o actividad principal para ampliar o mejorar la experiencia del usuario."@es,
-        "Ibilbide batek bere zerbitzu edo jarduera nagusiarekin batera eskain ditzakeen zerbitzu osagarri edo gehigarriak, erabiltzailearen esperientzia zabaltzeko edo hobetzeko."@eu,
-        "Servizos complementarios ou adicionais que pode ofrecer unha ruta xunto co seu servizo ou actividade principal para ampliar ou mellorar a experiencia do usuario."@gl ;
-    sh:name "té servei addicional de la ruta"@ca,
-        "té servici addicional de la ruta"@ca-valencia,
-        "has additional route service"@en,
-        "tiene servicio adicional de la ruta"@es,
-        "ibilbidearen zerbitzu gehigarria du"@eu,
-        "ten servizo adicional da ruta"@gl ;
-    sh:nodeKind sh:BlankNodeOrIRI .
+<https://astrea.linkeddata.es/shapes#573f50035d5228ae30155c3809211601> sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#58c23cc56af6b3103cec3d8f74a15843> a sh:NodeShape ;
     rdfs:label "Bar de vins"@ca,
@@ -3282,7 +3319,9 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#37341fbfd80b4eac9453f810056de942>,
         <https://astrea.linkeddata.es/shapes#61fd7e8fe688b2cf8143f9d2ef28f00a>,
         <https://astrea.linkeddata.es/shapes#79405cf5c1cd4e31b258f4bc1438ce58>,
-        <https://astrea.linkeddata.es/shapes#bc2d32debdd3cca6b781cf6a9011c810> ;
+        <https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353>,
+        <https://astrea.linkeddata.es/shapes#bc2d32debdd3cca6b781cf6a9011c810>,
+        <https://astrea.linkeddata.es/shapes#beed0b8d67d9d44a688863dcba60b34f> ;
     sh:targetClass :TourismIntermediary .
 
 <https://astrea.linkeddata.es/shapes#5ffc1a4bb765817275a0d7e2075a9baf> a sh:NodeShape ;
@@ -3349,8 +3388,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Instalazio agroturistikoa"@eu,
         "Instalación agroturística"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#4a5e556d339f23baf8a0f80100f70626>,
-        <https://astrea.linkeddata.es/shapes#897978b6691337e093b9a4a08b057afd>,
+    sh:property <https://astrea.linkeddata.es/shapes#897978b6691337e093b9a4a08b057afd>,
         <https://astrea.linkeddata.es/shapes#db45f42102c38eb8aa769583c4b9b040> ;
     sh:targetClass :AgrotourismFacility .
 
@@ -3396,8 +3434,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Turismo-bulegoa"@eu,
         "Oficina de turismo"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#3feb753a9bfc44aebeb28b58cf669986>,
-        <https://astrea.linkeddata.es/shapes#e25e358a3ec4ce4868a1a3001798130e> ;
+    sh:property <https://astrea.linkeddata.es/shapes#e25e358a3ec4ce4868a1a3001798130e> ;
     sh:targetClass :TouristInformationOffice .
 
 <https://astrea.linkeddata.es/shapes#65c4fa35d9c23ed59a94a0c352eb159f> a sh:NodeShape ;
@@ -4426,27 +4463,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Destino turístico"@gl ;
     sh:nodeKind sh:IRI ;
     sh:or ( [ sh:class :DestinationExperience ;
-                sh:path :offeredBy ] [ sh:class :TourismService ;
-                sh:path :offeredBy ] ),
-        ( [ sh:class :DestinationExperience ;
                 sh:path :offers ] [ sh:class :Event ;
                 sh:path :offers ] [ sh:class :Tour ;
-                sh:path :offers ] ),
-        ( [ sh:class :HistoricalOrCulturalResource ;
-                sh:path :nearTo ] [ sh:class :NaturalResource ;
-                sh:path :nearTo ] [ sh:class :PublicService ;
-                sh:path :nearTo ] [ sh:class :Route ;
-                sh:path :nearTo ] [ sh:class :TourismOrRelatedFacility ;
-                sh:path :nearTo ] [ sh:class :TransportInfrastructure ;
-                sh:path :nearTo ] ) ;
+                sh:path :offers ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#1441d35176536a4fe2cf0d1382549686>,
         <https://astrea.linkeddata.es/shapes#79405cf5c1cd4e31b258f4bc1438ce58>,
         <https://astrea.linkeddata.es/shapes#8f5f18b8d64cd4a85e0fe91212aef68d>,
         <https://astrea.linkeddata.es/shapes#9e85e337b3c72c3db61d4bc99d95358e>,
         <https://astrea.linkeddata.es/shapes#a5f678196f38f2048dfb23253c3a2e9d>,
         <https://astrea.linkeddata.es/shapes#adecad336cd3711bae94a51e411350f8>,
-        <https://astrea.linkeddata.es/shapes#b9626f34fe5ea39f8bfd0fe5678e53b7>,
-        <https://astrea.linkeddata.es/shapes#bffa0a17a79be4c78fd77eadd0b47e2f>,
         <https://astrea.linkeddata.es/shapes#c8cd6448e9cdc51085a4d191b68ff8b9>,
         <https://astrea.linkeddata.es/shapes#c90ab948b903f6ec4cfefcd8f50b259d>,
         <https://astrea.linkeddata.es/shapes#cc3f633a0fd37e3192558555b55f5ee8>,
@@ -4506,6 +4531,9 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Txartela edo sarrera"@eu,
         "Tícket ou entrada"@gl ;
     sh:nodeKind sh:IRI ;
+    sh:or ( [ sh:class :ComplementaryActivitiesCompany ;
+                sh:path :offeredBy ] [ sh:class :TourismDestination ;
+                sh:path :offeredBy ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#21353287636bb4f1928d3ec3dadfa2fd>,
         <https://astrea.linkeddata.es/shapes#4879ea88424051673d51ec48873dcd34>,
         <https://astrea.linkeddata.es/shapes#7d5da4183ad6802f89682c3653979d83>,
@@ -4953,44 +4981,18 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:property <https://astrea.linkeddata.es/shapes#16164f32d49570bec7a67b4297724aa2>,
         <https://astrea.linkeddata.es/shapes#39b4af30a79aedaa6dea29a383178961>,
         <https://astrea.linkeddata.es/shapes#4ea101c0cd34f7eafa5bb213efd7ef48>,
-        <https://astrea.linkeddata.es/shapes#793f582b9f83c8274ff081fd4fe9811c>,
         <https://astrea.linkeddata.es/shapes#84e67ff623978460e7dc218336545be0>,
         <https://astrea.linkeddata.es/shapes#98d8c95ace67c60bd79b653e00679325>,
         <https://astrea.linkeddata.es/shapes#ad61bf66761b98466c56cd4aaed0db52>,
         <https://astrea.linkeddata.es/shapes#b1ceef633395bb5eac4d1e4fd0c03919>,
         <https://astrea.linkeddata.es/shapes#b207525049eb5d79f8c0e4c0bbc0e265>,
         <https://astrea.linkeddata.es/shapes#bc7b76b63a6a6f6ed3b5dde904a3691b>,
+        <https://astrea.linkeddata.es/shapes#c1bcba9f57698fa1f5e9d9e379b0db43>,
         <https://astrea.linkeddata.es/shapes#c24cb9df25e1170f1c5e5ac8879be686>,
         <https://astrea.linkeddata.es/shapes#c2c09192ded3f25ede77963d7cbb7dae>,
         <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2>,
         <https://astrea.linkeddata.es/shapes#eb22bb43eccb59c7e3b05b324b663fdb> ;
     sh:targetClass :AgrotourismExperience .
-
-<https://astrea.linkeddata.es/shapes#8ec465f6faa8959f5c197a52ef1f7a1b> rdfs:label "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
-        "dificultat tècnica"@ca,
-        "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
-        "dificultat tècnica"@ca-valencia,
-        "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
-        "technical difficulty"@en,
-        "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
-        "dificultad técnica"@es,
-        "Turismo aktiboko jarduera baten zailtasun-maila, konplexutasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
-        "zailtasun teknikoa"@eu,
-        "Nivel de dificultade dunha actividade de turismo activo, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl,
-        "dificultade técnica"@gl ;
-    sh:description "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
-        "Nivell de dificultat d'una activitat de turisme actiu, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
-        "Difficulty level of an adventure activity, considering technical complexity, physical demand, and perceived risk."@en,
-        "Nivel de dificultad de una actividad de turismo activo, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
-        "Turismo aktiboko jarduera baten zailtasun-maila, konplexutasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
-        "Nivel de dificultade dunha actividade de turismo activo, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl ;
-    sh:name "dificultat tècnica"@ca,
-        "dificultat tècnica"@ca-valencia,
-        "technical difficulty"@en,
-        "dificultad técnica"@es,
-        "zailtasun teknikoa"@eu,
-        "dificultade técnica"@gl ;
-    sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#8ecb4c0f1ea28f7799ff793f36490048> a sh:NodeShape ;
     rdfs:label "Camp de tir"@ca,
@@ -5113,6 +5115,32 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Centro de masaxes"@gl ;
     sh:nodeKind sh:IRI ;
     sh:targetClass :MassageCentre .
+
+<https://astrea.linkeddata.es/shapes#8fc58c84ed9ac4ac1500681fd20238c4> rdfs:label "Grup específic de persones al qual s'adreça un preu o una proposta especial, segons l'edat."@ca,
+        "ritme"@ca,
+        "Grup específic de persones al qual s'adreça un preu o una proposta especial, segons l'edat."@ca-valencia,
+        "ritme"@ca-valencia,
+        "A specific group of people targeted by a price or special offer, based on their age."@en,
+        "pace"@en,
+        "Grupo específico de personas al que va dirigido un precio o una propuesta especial, según la edad."@es,
+        "ritmo"@es,
+        "Prezio edo proposamen berezi bat adinaren arabera zuzentzen zaion pertsona-talde zehatza."@eu,
+        "erritmo"@eu,
+        "Grupo específico de persoas ao que vai dirixido un prezo ou unha proposta especial, segundo a idade."@gl,
+        "ritmo"@gl ;
+    sh:description "Grup específic de persones al qual s'adreça un preu o una proposta especial, segons l'edat."@ca,
+        "Grup específic de persones al qual s'adreça un preu o una proposta especial, segons l'edat."@ca-valencia,
+        "A specific group of people targeted by a price or special offer, based on their age."@en,
+        "Grupo específico de personas al que va dirigido un precio o una propuesta especial, según la edad."@es,
+        "Prezio edo proposamen berezi bat adinaren arabera zuzentzen zaion pertsona-talde zehatza."@eu,
+        "Grupo específico de persoas ao que vai dirixido un prezo ou unha proposta especial, segundo a idade."@gl ;
+    sh:name "ritme"@ca,
+        "ritme"@ca-valencia,
+        "pace"@en,
+        "ritmo"@es,
+        "erritmo"@eu,
+        "ritmo"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI .
 
 <https://astrea.linkeddata.es/shapes#9005ecdebb58dafec8859256c874923e> rdfs:label "Serveis complementaris o addicionals que pot oferir una instal·lació educativa juntament amb el seu servei o activitat principal per ampliar o millorar l'experiència de l'usuari."@ca,
         "té servei addicional d'una instal·lació educativa"@ca,
@@ -5570,26 +5598,26 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#314514ed78cc9e828283379c33a60a53>,
         <https://astrea.linkeddata.es/shapes#3d7a041577991e00b13d9e9e367c2afb>,
         <https://astrea.linkeddata.es/shapes#40383df870b5a6e8d60436a2d17d2c0f>,
-        <https://astrea.linkeddata.es/shapes#431da8f545aa1c96f9985977c823695f>,
         <https://astrea.linkeddata.es/shapes#438e4faa07fb9727fac9a4cdcad7a248>,
         <https://astrea.linkeddata.es/shapes#4f31608be3f690336383aebfe11aa93e>,
         <https://astrea.linkeddata.es/shapes#58caea9e3e5524bbb5051590561bf82d>,
         <https://astrea.linkeddata.es/shapes#5f723ff8e99a8327af82333e65f2b878>,
         <https://astrea.linkeddata.es/shapes#6ab1a3241adeda24ffbf58390257eb11>,
+        <https://astrea.linkeddata.es/shapes#6f48b6a95dc6d2cf4c086b7d00451b1e>,
+        <https://astrea.linkeddata.es/shapes#7669a30c41531a4ad5480b9e59020723>,
         <https://astrea.linkeddata.es/shapes#814868c0a050d94fba970515b222b7db>,
-        <https://astrea.linkeddata.es/shapes#84708ca039ca0bf2e596f0697585d06b>,
         <https://astrea.linkeddata.es/shapes#949309a736aa4a3e74a7cdcc74a7c630>,
         <https://astrea.linkeddata.es/shapes#98310dc6101e2fbbc69791d26ae1839b>,
         <https://astrea.linkeddata.es/shapes#a090d48d24c618be49ed54f6f9d4e6bb>,
         <https://astrea.linkeddata.es/shapes#a31287553d1f82e477426a84b0a9c43e>,
         <https://astrea.linkeddata.es/shapes#aa836b9c0a199abfbf242e09f2e9cbb2>,
         <https://astrea.linkeddata.es/shapes#af653cfe20cfe300ab055d0caa2f257f>,
-        <https://astrea.linkeddata.es/shapes#b7dc91c685b7439b2b55dc8a904b1445>,
-        <https://astrea.linkeddata.es/shapes#bd4c6c6e0b2521e252ca9ad4cd016a3d>,
+        <https://astrea.linkeddata.es/shapes#bea0db372eb4fd2fafbaf2f21dd0b5cb>,
         <https://astrea.linkeddata.es/shapes#c0451a2eb6b06bf484340ecf542beaa7>,
         <https://astrea.linkeddata.es/shapes#c26f78c272b404b40794286a798217fa>,
         <https://astrea.linkeddata.es/shapes#cccb54ec0cd99340d136396c4dff6794>,
         <https://astrea.linkeddata.es/shapes#d7551aa2780712d803d109d751adf181>,
+        <https://astrea.linkeddata.es/shapes#d8f22784b18a68f75849f07d829a87d6>,
         <https://astrea.linkeddata.es/shapes#dc8375faf1ce0f4f238c49bde491d99c>,
         <https://astrea.linkeddata.es/shapes#ec14ef3074281d6470c05e7455b60dc9>,
         <https://astrea.linkeddata.es/shapes#ed9e6e7742e0cb8becaf464160ab60a8>,
@@ -5872,7 +5900,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Experiencia en vehículo"@gl ;
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#7c8f5606147498d122f1883075a026ef>,
-        <https://astrea.linkeddata.es/shapes#f00b111deee890417c0cc01a48fd23ec> ;
+        <https://astrea.linkeddata.es/shapes#f00b111deee890417c0cc01a48fd23ec>,
+        <https://astrea.linkeddata.es/shapes#f8b77ead005af901b8185782d6bdcaa6> ;
     sh:targetClass :VehicleExperience .
 
 <https://astrea.linkeddata.es/shapes#9f126b2c61329d742b7f8b82a8c311b3> a sh:NodeShape ;
@@ -5922,10 +5951,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#1bcee79cabdaadc275acf77d429ee21a>,
         <https://astrea.linkeddata.es/shapes#4a839e1ea9418c35f0fbbfe1e005acbc>,
         <https://astrea.linkeddata.es/shapes#4ea101c0cd34f7eafa5bb213efd7ef48>,
+        <https://astrea.linkeddata.es/shapes#52b3380ab1b6bd797c9933ab843178cb>,
         <https://astrea.linkeddata.es/shapes#55f56a0fd299dc12cf50dbcbcc00d02e>,
+        <https://astrea.linkeddata.es/shapes#67b11946568f5550fe9a0b45cbb406ab>,
+        <https://astrea.linkeddata.es/shapes#68f2138e96d52413a2c8d6dbd3a401fd>,
+        <https://astrea.linkeddata.es/shapes#79405cf5c1cd4e31b258f4bc1438ce58>,
+        <https://astrea.linkeddata.es/shapes#a2391598aa262c55f9dd7f4196462c0a>,
         <https://astrea.linkeddata.es/shapes#ad33789de82a80ad46e4a9e66c12b488>,
         <https://astrea.linkeddata.es/shapes#ad61bf66761b98466c56cd4aaed0db52>,
-        <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2> ;
+        <https://astrea.linkeddata.es/shapes#b50f3a6c986d166aa736c3f78bd93e40>,
+        <https://astrea.linkeddata.es/shapes#c459e3d273ffceb90d672491a0abbcb7>,
+        <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2>,
+        <https://astrea.linkeddata.es/shapes#d09e764169e1f974825ac609efc8e478>,
+        <https://astrea.linkeddata.es/shapes#ebc700ef529ffc91b6249a847e675675> ;
     sh:targetClass :DestinationExperience .
 
 <https://astrea.linkeddata.es/shapes#a2233b5a5bd2f9bd39f54123ceecbb9d> a sh:NodeShape ;
@@ -6159,35 +6197,42 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Ruta"@gl ;
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#05c57a598dc3b16bb217e11f4c23f4cc>,
-        <https://astrea.linkeddata.es/shapes#11fc6f74d96f8d33caa9ed2d72076b61>,
+        <https://astrea.linkeddata.es/shapes#0cc8675e73611d475514257a7c6592cc>,
         <https://astrea.linkeddata.es/shapes#1ee24c82e670bd799100675c54adf6b4>,
         <https://astrea.linkeddata.es/shapes#218cd198c5e7eba807fcb68a824dc313>,
         <https://astrea.linkeddata.es/shapes#293e6397d5e9703d6b6672dc5eb93705>,
         <https://astrea.linkeddata.es/shapes#3cedb12af8323db6b0dc91fa981533a7>,
         <https://astrea.linkeddata.es/shapes#490d124fd9dfed654f2b34762e5e21d4>,
+        <https://astrea.linkeddata.es/shapes#52a9b84292ccc55bda75e76a20f03079>,
+        <https://astrea.linkeddata.es/shapes#56df9ad89c6967b961be3ea8685f71aa>,
         <https://astrea.linkeddata.es/shapes#699b3892abee69998fc19fc29bdd3735>,
         <https://astrea.linkeddata.es/shapes#79405cf5c1cd4e31b258f4bc1438ce58>,
         <https://astrea.linkeddata.es/shapes#7f2b12630f7a3598fb9f2d64c56833e0>,
         <https://astrea.linkeddata.es/shapes#81ed921148d3c9508f4c7d2b84e57870>,
         <https://astrea.linkeddata.es/shapes#8828e9540c606b70bde71eb1bcd4a6bf>,
+        <https://astrea.linkeddata.es/shapes#8ec465f6faa8959f5c197a52ef1f7a1b>,
         <https://astrea.linkeddata.es/shapes#90cfb62ef0e85517ffb52bbd680a861d>,
         <https://astrea.linkeddata.es/shapes#967ccccbb5997af592e3dfc34d316e4a>,
         <https://astrea.linkeddata.es/shapes#99afd7c579f65f29d2a0c4dd25dfec98>,
         <https://astrea.linkeddata.es/shapes#9b77bf2525fa6f29a723fd3a58655b29>,
+        <https://astrea.linkeddata.es/shapes#9ba10946545d101223d6f8fa37880e3f>,
         <https://astrea.linkeddata.es/shapes#9c55ca9d985d0d440272099d12ed2649>,
         <https://astrea.linkeddata.es/shapes#9ffdffacd98b83fb32fcea62ac11976d>,
+        <https://astrea.linkeddata.es/shapes#b1af8772febb1cff853ca750d62219d9>,
         <https://astrea.linkeddata.es/shapes#b2920afa79ef614ff021748e0f1ff562>,
         <https://astrea.linkeddata.es/shapes#b908baf202a8f7770f10ad2d753f9d2a>,
-        <https://astrea.linkeddata.es/shapes#bb7cdd78dff6de9f100964d0bd3a8eab>,
         <https://astrea.linkeddata.es/shapes#be041322bb625de26387461f1dfd698f>,
         <https://astrea.linkeddata.es/shapes#bfd59199b91737f061ef8dfd32313ab6>,
         <https://astrea.linkeddata.es/shapes#c0d687ba831daaf6fb23536b28207597>,
         <https://astrea.linkeddata.es/shapes#c1df9e579cff16ebd407891232b271d7>,
+        <https://astrea.linkeddata.es/shapes#c96af0074a844999ab809d54f2759bb2>,
         <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2>,
         <https://astrea.linkeddata.es/shapes#cd757738c4b280243951884fbcf54f3d>,
         <https://astrea.linkeddata.es/shapes#d156a9027faff11aaaf8da2ca7710c96>,
         <https://astrea.linkeddata.es/shapes#df0f438ab8eee0424d1def647fcb6680>,
+        <https://astrea.linkeddata.es/shapes#e4115bfa6785bde8a198082e27d97727>,
         <https://astrea.linkeddata.es/shapes#e7905e5d18f77a901004481da5ab9467>,
+        <https://astrea.linkeddata.es/shapes#f2ee90c05543bef3626c724d1faa9e13>,
         <https://astrea.linkeddata.es/shapes#fa67553674dbfb45f7a860eb91ffd287>,
         <https://astrea.linkeddata.es/shapes#faabf007aeb490368cbb2d7eb12ccf57>,
         <https://astrea.linkeddata.es/shapes#ff5dc65c0ec67f92cb3785c8126d22b9>,
@@ -6830,7 +6875,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Aldi baterako turismo-informazioko puntua"@eu,
         "Punto de información turística temporal"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#0b8fd8c5e4d2ae405c12beaa74a5f2d3> ;
     sh:targetClass :TemporaryTouristInformationPoint .
 
 <https://astrea.linkeddata.es/shapes#b8840ae319dd17775a4c3ff2c43caeca> sh:nodeKind sh:Literal .
@@ -6965,7 +7009,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#7d5da4183ad6802f89682c3653979d83>,
         <https://astrea.linkeddata.es/shapes#809887cca75c69c2c723512d49803aff>,
         <https://astrea.linkeddata.es/shapes#83d592982b8e1b84a3c2679227ec0e96>,
-        <https://astrea.linkeddata.es/shapes#885be6cc74e88b93ea48dcc90a44ab4a>,
         <https://astrea.linkeddata.es/shapes#886d053b9ce287df3e28529e51925f24>,
         <https://astrea.linkeddata.es/shapes#890b967742b7f5f6a387e6a2311ec40d>,
         <https://astrea.linkeddata.es/shapes#8b649c0ae0f7a62442dc12fd4fc74230>,
@@ -6979,7 +7022,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#a2748c472fbcc64a692391d1f49f6aa1>,
         <https://astrea.linkeddata.es/shapes#a5221a0f5c1f5e2876d0718fb287016e>,
         <https://astrea.linkeddata.es/shapes#a75c51a9a0a33bcd6f11eb656aa5345e>,
-        <https://astrea.linkeddata.es/shapes#c6f0cd9bc9ee0071355c3bde0a14175e>,
+        <https://astrea.linkeddata.es/shapes#b1b7a1b6a4503b42c71bd07a80dd5058>,
         <https://astrea.linkeddata.es/shapes#ce9ed4ced4c6afdad239b179131eae29>,
         <https://astrea.linkeddata.es/shapes#cfc71225e4d77688d70b5d53c75d0124>,
         <https://astrea.linkeddata.es/shapes#d46f022a06372f865312a905acd41b00>,
@@ -6990,6 +7033,30 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#e98d8f43820916d8cf5e2eda39fe304a>,
         <https://astrea.linkeddata.es/shapes#ec5d79f78ef81a3a8142214281746919> ;
     sh:targetClass :Event .
+
+<https://astrea.linkeddata.es/shapes#bb472b2ae782c0ba45a91813f1563aeb> a sh:NodeShape ;
+    rdfs:label "Dificultat tècnica"@ca,
+        "Dificultat tècnica"@ca-valencia,
+        "Technical difficulty"@en,
+        "Dificultad técnica"@es,
+        "Zailtasun teknikoa"@eu,
+        "Dificultade técnica"@gl ;
+    sh:description "Dificultat tècnica associada a una ruta, tenint en compte un nivell de dificultat i un mode de locomoció."@ca,
+        "Dificultat tècnica associada a una ruta, tenint en compte un nivell de dificultat i un mode de locomoció."@ca-valencia,
+        "Technical difficulty associated with a route, considering a difficulty level and a mode of locomotion."@en,
+        "Dificultad técnica asociada a una ruta, considerando un nivel de dificultad y un modo de locomoción."@es,
+        "Ibilbide bati lotutako zailtasun teknikoa, zailtasun-maila eta lokomozio-modua kontuan hartuta."@eu,
+        "Dificultade técnica asociada a unha ruta, tendo en conta un nivel de dificultade e un modo de locomoción."@gl ;
+    sh:name "Dificultat tècnica"@ca,
+        "Dificultat tècnica"@ca-valencia,
+        "Technical difficulty"@en,
+        "Dificultad técnica"@es,
+        "Zailtasun teknikoa"@eu,
+        "Dificultade técnica"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:property <https://astrea.linkeddata.es/shapes#8585076c5223f15eb97352df101b5d11>,
+        <https://astrea.linkeddata.es/shapes#b470c96be32f6620a40717bee6969152> ;
+    sh:targetClass :TechnicalDifficulty .
 
 <https://astrea.linkeddata.es/shapes#bb48a93dba07799ad735021b166af47a> sh:nodeKind sh:Literal .
 
@@ -7352,6 +7419,32 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "clasificación do establecemento de restauración"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI .
 
+<https://astrea.linkeddata.es/shapes#c6f0cd9bc9ee0071355c3bde0a14175e> rdfs:label "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca,
+        "a prop de"@ca,
+        "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca-valencia,
+        "a prop de"@ca-valencia,
+        "Indicates relevant places that a particular place may be close to and whose proximity may be useful or interesting to tourists."@en,
+        "near to"@en,
+        "Señala lugares relevantes a los que un determinado lugar puede estar próximo y cuya proximidad puede ser útil o interesante para el turista."@es,
+        "cerca de"@es,
+        "Leku jakin batetik hurbil egon daitezkeen leku esanguratsuak adierazten ditu, haien hurbiltasuna turistarentzat baliagarria edo interesgarria izan daitekeenean."@eu,
+        "honetatik hurbil"@eu,
+        "Sinala lugares relevantes aos que un determinado lugar pode estar próximo e cuxa proximidade pode ser útil ou interesante para o turista."@gl,
+        "preto de"@gl ;
+    sh:description "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca,
+        "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca-valencia,
+        "Indicates relevant places that a particular place may be close to and whose proximity may be useful or interesting to tourists."@en,
+        "Señala lugares relevantes a los que un determinado lugar puede estar próximo y cuya proximidad puede ser útil o interesante para el turista."@es,
+        "Leku jakin batetik hurbil egon daitezkeen leku esanguratsuak adierazten ditu, haien hurbiltasuna turistarentzat baliagarria edo interesgarria izan daitekeenean."@eu,
+        "Sinala lugares relevantes aos que un determinado lugar pode estar próximo e cuxa proximidade pode ser útil ou interesante para o turista."@gl ;
+    sh:name "a prop de"@ca,
+        "a prop de"@ca-valencia,
+        "near to"@en,
+        "cerca de"@es,
+        "honetatik hurbil"@eu,
+        "preto de"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI .
+
 <https://astrea.linkeddata.es/shapes#c722195c8199b5cd335b7cbbb827e857> a sh:NodeShape ;
     rdfs:label "Perfil en xarxes socials"@ca,
         "Perfil en xarxes socials"@ca-valencia,
@@ -7376,6 +7469,28 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#f5b3b55738db8b452d7f355fc06cf183>,
         <https://astrea.linkeddata.es/shapes#ff74c03deef549d23d634b6bf8e0f3ba> ;
     sh:targetClass :SocialMediaProfile .
+
+<https://astrea.linkeddata.es/shapes#c81d15c3e1879e746a547ee06420faf0> a sh:NodeShape ;
+    rdfs:label "Apartament turístic"@ca,
+        "Apartament turístic"@ca-valencia,
+        "Tourist apartment"@en,
+        "Apartamento turístico"@es,
+        "Apartamentu turistikoa"@eu,
+        "Apartamento turístico"@gl ;
+    sh:description "Immoble l'ús del qual se cedeix en lloguer de manera habitual per a allotjament ocasional."@ca,
+        "Immoble l'ús del qual se cedix en lloguer de manera habitual per a allotjament ocasional."@ca-valencia,
+        "A property which is regularly rented out for short-term stays."@en,
+        "Inmueble cuyo uso se cede en alquiler de modo habitual para hospedaje ocasional."@es,
+        "Aldi baterako ostatu hartzeko ohiko moduan alokatzen den higiezina."@eu,
+        "Inmoble cuxo uso se cede en alugueiro de xeito habitual para hospedaxe ocasional."@gl ;
+    sh:name "Apartament turístic"@ca,
+        "Apartament turístic"@ca-valencia,
+        "Tourist apartment"@en,
+        "Apartamento turístico"@es,
+        "Apartamentu turistikoa"@eu,
+        "Apartamento turístico"@gl ;
+    sh:nodeKind sh:IRI ;
+    sh:targetClass :TouristApartment .
 
 <https://astrea.linkeddata.es/shapes#c8831f99faf42d43e53c704b01de8b21> a sh:NodeShape ;
     rdfs:label "Museu"@ca,
@@ -7821,7 +7936,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#957337e2f98c8249da1520b2619c34f4>,
         <https://astrea.linkeddata.es/shapes#a08545ffb9ca662ae0f0ed1e6c9b2625>,
         <https://astrea.linkeddata.es/shapes#bd84243b4947ff23b479da52a51d91c8>,
-        <https://astrea.linkeddata.es/shapes#c022bd9ad023c414eda19cbfe6cfce75>,
         <https://astrea.linkeddata.es/shapes#e6a5c8ba86b16e2ed1194bbbab584e28>,
         <https://astrea.linkeddata.es/shapes#e7b99eeeb50987b792a10c9fa1727b81> ;
     sh:targetClass :OpeningHours .
@@ -8098,8 +8212,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Zerbitzu publikoa"@eu,
         "Servizo público"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#66e9832ccd03a3578e352a9328b2342c>,
-        <https://astrea.linkeddata.es/shapes#6df3ed659face0cff3b98e026da72697>,
+    sh:property <https://astrea.linkeddata.es/shapes#6df3ed659face0cff3b98e026da72697>,
         <https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353> ;
     sh:targetClass :PublicService .
 
@@ -8463,6 +8576,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRI ;
     sh:or ( [ sh:class :ComplementaryActivitiesCompany ;
                 sh:path :offeredBy ] [ sh:class :TourGuide ;
+                sh:path :offeredBy ] [ sh:class :TourismDestination ;
                 sh:path :offeredBy ] ) ;
     sh:property <https://astrea.linkeddata.es/shapes#0001fb933fd510b99fc1a4e1044a3e12>,
         <https://astrea.linkeddata.es/shapes#0948946fb843d110f011af895b507eb2>,
@@ -8746,7 +8860,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <https://astrea.linkeddata.es/shapes#511f63a941af40943c493eb23981a109>,
         <https://astrea.linkeddata.es/shapes#5516a61cb1da06e69e5af84295ad149d>,
         <https://astrea.linkeddata.es/shapes#8db42b85ca9ee1cd0e7f885f45d8eae2>,
-        <https://astrea.linkeddata.es/shapes#c6f0cd9bc9ee0071355c3bde0a14175e>,
+        <https://astrea.linkeddata.es/shapes#b1b7a1b6a4503b42c71bd07a80dd5058>,
         <https://astrea.linkeddata.es/shapes#f3705310fe3249c3c2cfb0653c08c966>,
         <https://astrea.linkeddata.es/shapes#ff19624d4a935491ffb2742931130f72> ;
     sh:targetClass :Place .
@@ -9069,7 +9183,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Punto de contacto"@gl ;
     sh:nodeKind sh:IRI ;
     sh:property <https://astrea.linkeddata.es/shapes#12c2a10d75b0eed6c310099891a35bd8>,
-        <https://astrea.linkeddata.es/shapes#34b10616244a95f992877dae92f5decc>,
         <https://astrea.linkeddata.es/shapes#7a4ad0845775bdb0d2376e1b52d8618d>,
         <https://astrea.linkeddata.es/shapes#99ff74151cb4d131ec465db7612ecdc8>,
         <https://astrea.linkeddata.es/shapes#9bc897b9117d99bd56eb602bba7b3702>,
@@ -9384,7 +9497,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Ostatu-zerbitzua"@eu,
         "Servizo de hospedaxe"@gl ;
     sh:nodeKind sh:IRI ;
-    sh:property <https://astrea.linkeddata.es/shapes#20c4cf1c907ecf58ffb1effc7571e4af>,
+    sh:property <https://astrea.linkeddata.es/shapes#02dff5857fd0066060af273b87b39657>,
+        <https://astrea.linkeddata.es/shapes#20c4cf1c907ecf58ffb1effc7571e4af>,
         <https://astrea.linkeddata.es/shapes#2662396bf73c89d10935e2bcfbc2ef7d>,
         <https://astrea.linkeddata.es/shapes#4e865e83ecdfb4705cd50970e88f7ad5>,
         <https://astrea.linkeddata.es/shapes#58db66358b7c80bdbbfd6d232f23a8b4>,
@@ -9637,6 +9751,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :maxPrice ;
     sh:pattern "(\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)?|(\\+|-)?INF|NaN" .
 
+<https://astrea.linkeddata.es/shapes#02dff5857fd0066060af273b87b39657> a sh:PropertyShape ;
+    sh:class :TourismOrganisation ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :offeredBy .
+
 <https://astrea.linkeddata.es/shapes#0381e1f62b01973a72cd39c0277ab8a2> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -9651,38 +9770,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class :Tour ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :offers .
-
-<https://astrea.linkeddata.es/shapes#05c57a598dc3b16bb217e11f4c23f4cc> a sh:PropertyShape ;
-    rdfs:label "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca,
-        "orientació en l'itinerari"@ca,
-        "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca-valencia,
-        "orientació en l'itinerari"@ca-valencia,
-        "Degree of difficulty in orientation, such as the presence of signs, well-marked trails, single-track trails or the presence of landmarks needed to complete the route."@en,
-        "route navigation orientation"@en,
-        "Grado de dificultad en la orientación, como la presencia de señales, senderos bien señalizados, senderos de una sola vía o la presencia de puntos de referencia necesarios para completar la ruta."@es,
-        "orientación en el itinerario"@es,
-        "Orientatzeko zailtasun-maila, hala nola seinaleak, ondo seinaleztatutako bidezidorrak, bide bakarreko bidezidorrak edo ibilbidea osatzeko behar diren erreferentzia-puntuak egotea."@eu,
-        "ibilbidean orientatzea"@eu,
-        "Grao de dificultade na orientación, como a presenza de sinais, sendeiros ben sinalizados, sendeiros dunha soa vía ou puntos de referencia necesarios para completar a ruta."@gl,
-        "orientación no itinerario"@gl ;
-    sh:datatype xsd:int ;
-    sh:description "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca,
-        "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca-valencia,
-        "Degree of difficulty in orientation, such as the presence of signs, well-marked trails, single-track trails or the presence of landmarks needed to complete the route."@en,
-        "Grado de dificultad en la orientación, como la presencia de señales, senderos bien señalizados, senderos de una sola vía o la presencia de puntos de referencia necesarios para completar la ruta."@es,
-        "Orientatzeko zailtasun-maila, hala nola seinaleak, ondo seinaleztatutako bidezidorrak, bide bakarreko bidezidorrak edo ibilbidea osatzeko behar diren erreferentzia-puntuak egotea."@eu,
-        "Grao de dificultade na orientación, como a presenza de sinais, sendeiros ben sinalizados, sendeiros dunha soa vía ou puntos de referencia necesarios para completar a ruta."@gl ;
-    sh:maxInclusive 2147483647 ;
-    sh:minInclusive -2147483648 ;
-    sh:name "orientació en l'itinerari"@ca,
-        "orientació en l'itinerari"@ca-valencia,
-        "route navigation orientation"@en,
-        "orientación en el itinerario"@es,
-        "ibilbidean orientatzea"@eu,
-        "orientación no itinerario"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :routeNavigationOrientation ;
-    sh:pattern "[\\-+]?[0-9]+" .
 
 <https://astrea.linkeddata.es/shapes#05ead9963ceae881eba0c6e68a5d6031> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -9727,21 +9814,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :isAllinclusive .
 
-<https://astrea.linkeddata.es/shapes#0ad00fa0ae35e47a55547b1dea395b9f> a sh:PropertyShape ;
-    sh:class rdf:langString ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :additionalClassification .
-
 <https://astrea.linkeddata.es/shapes#0b5f1c6b4e11a77dd10eb47ea7f302d4> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :touristType .
 
-<https://astrea.linkeddata.es/shapes#0b8fd8c5e4d2ae405c12beaa74a5f2d3> a sh:PropertyShape ;
+<https://astrea.linkeddata.es/shapes#0c79bfbadc7f1a404fd6f8dea0ac328f> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :availableLanguage ;
-    sh:qualifiedMinCount 1 ;
-    sh:qualifiedValueShape [ sh:class skos:Concept ] .
+    sh:path :physicalEffort .
+
+<https://astrea.linkeddata.es/shapes#0cc8675e73611d475514257a7c6592cc> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :technicalDifficulty .
 
 <https://astrea.linkeddata.es/shapes#0cf9c1cb5dc6d0d71a821e60706ec1a1> a sh:PropertyShape ;
     rdfs:label "Indica si el preu del producte o servei inclou impostos i taxes addicionals."@ca,
@@ -9773,39 +9858,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :taxesAndFeesIncluded ;
     sh:pattern "true|false|0|1" .
 
-<https://astrea.linkeddata.es/shapes#0d11eec558c4f967f90091dc76b38ef9> a sh:PropertyShape ;
-    rdfs:label "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca,
-        "té element de l'itinerari"@ca,
-        "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca-valencia,
-        "té element de l'itinerari"@ca-valencia,
-        "A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary."@en,
-        "has itinerary element"@en,
-        "Punto de interés de referencia con, opcionalmente, la posición u orden numérico que ocupa en la secuencia de un itinerario."@es,
-        "tiene elemento del itinerario"@es,
-        "Erreferentziazko interesgunea, aukeran ibilbide baten sekuentzian duen posizioa edo zenbakizko ordena adierazita."@eu,
-        "ibilbideko elementua du"@eu,
-        "Punto de interese de referencia con, opcionalmente, a posición ou orde numérica que ocupa na secuencia dun itinerario."@gl,
-        "ten elemento do itinerario"@gl ;
-    sh:class :ItineraryElement ;
-    sh:description "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca,
-        "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca-valencia,
-        "A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary."@en,
-        "Punto de interés de referencia con, opcionalmente, la posición u orden numérico que ocupa en la secuencia de un itinerario."@es,
-        "Erreferentziazko interesgunea, aukeran ibilbide baten sekuentzian duen posizioa edo zenbakizko ordena adierazita."@eu,
-        "Punto de interese de referencia con, opcionalmente, a posición ou orde numérica que ocupa na secuencia dun itinerario."@gl ;
-    sh:name "té element de l'itinerari"@ca,
-        "té element de l'itinerari"@ca-valencia,
-        "has itinerary element"@en,
-        "tiene elemento del itinerario"@es,
-        "ibilbideko elementua du"@eu,
-        "ten elemento do itinerario"@gl ;
-    sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path :hasItineraryElement .
-
 <https://astrea.linkeddata.es/shapes#0d59971a445135c89f2d2b1161910c7d> a sh:PropertyShape ;
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :curiosities .
+
+<https://astrea.linkeddata.es/shapes#0e050821ddabfc775686cbd41ff2051f> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :difficultyLevel .
 
 <https://astrea.linkeddata.es/shapes#0e1e2e86da9bd992c00b2f5b31fbb138> a sh:PropertyShape ;
     sh:class :ContactPoint ;
@@ -9849,6 +9910,37 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :isIndoorParking .
 
+<https://astrea.linkeddata.es/shapes#0fd30adbeac08c4c967c617556b14061> a sh:PropertyShape ;
+    rdfs:label "Número del dia del viatge al qual correspon un pla de viatge determinat, considerant el conjunt de plans de viatge associats a un mateix viatge."@ca,
+        "dia del viatge"@ca,
+        "Número del dia del viatge al qual correspon un pla de viatge determinat, considerant el conjunt de plans de viatge associats a un mateix viatge."@ca-valencia,
+        "dia del viatge"@ca-valencia,
+        "Number of the trip day to which a specific trip plan corresponds, considering all trip plans associated with the same trip."@en,
+        "trip day"@en,
+        "Número del día del viaje al que corresponde un plan de viaje determinado, considerando el conjunto de planes de viaje asociados a un mismo viaje."@es,
+        "día del viaje"@es,
+        "Bidaia-plan jakin bati dagokion bidaia-egunaren zenbakia, bidaia berari lotutako bidaia-plan guztiak kontuan hartuta."@eu,
+        "bidaia-eguna"@eu,
+        "Número do día da viaxe ao que corresponde un plan de viaxe determinado, considerando o conxunto de plans de viaxe asociados a unha mesma viaxe."@gl,
+        "día da viaxe"@gl ;
+    sh:datatype xsd:nonNegativeInteger ;
+    sh:description "Número del dia del viatge al qual correspon un pla de viatge determinat, considerant el conjunt de plans de viatge associats a un mateix viatge."@ca,
+        "Número del dia del viatge al qual correspon un pla de viatge determinat, considerant el conjunt de plans de viatge associats a un mateix viatge."@ca-valencia,
+        "Number of the trip day to which a specific trip plan corresponds, considering all trip plans associated with the same trip."@en,
+        "Número del día del viaje al que corresponde un plan de viaje determinado, considerando el conjunto de planes de viaje asociados a un mismo viaje."@es,
+        "Bidaia-plan jakin bati dagokion bidaia-egunaren zenbakia, bidaia berari lotutako bidaia-plan guztiak kontuan hartuta."@eu,
+        "Número do día da viaxe ao que corresponde un plan de viaxe determinado, considerando o conxunto de plans de viaxe asociados a unha mesma viaxe."@gl ;
+    sh:minInclusive 0 ;
+    sh:name "dia del viatge"@ca,
+        "dia del viatge"@ca-valencia,
+        "trip day"@en,
+        "día del viaje"@es,
+        "bidaia-eguna"@eu,
+        "día da viaxe"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :tripDay ;
+    sh:pattern "[\\-+]?[0-9]+" .
+
 <https://astrea.linkeddata.es/shapes#100c7580999e6ea861eb4c07e69ca388> a sh:PropertyShape ;
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -9868,11 +9960,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :hasContactPoint ;
     sh:qualifiedMaxCount 1 ;
     sh:qualifiedValueShape [ sh:class :BookingChannel ] .
-
-<https://astrea.linkeddata.es/shapes#11fc6f74d96f8d33caa9ed2d72076b61> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :trailType .
 
 <https://astrea.linkeddata.es/shapes#1279657e195f6de4dd7490b90b790a13> a sh:PropertyShape ;
     sh:datatype xsd:int ;
@@ -9942,7 +10029,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:pattern "true|false|0|1" .
 
 <https://astrea.linkeddata.es/shapes#159fe14d80f28d52853d1ae9de11b74f> a sh:PropertyShape ;
-    sh:class :TourismDestination ;
+    sh:class :TourismOrganisation ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :offeredBy .
 
@@ -10045,6 +10132,14 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :petDeposit ;
     sh:pattern "(\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)?|(\\+|-)?INF|NaN" .
+
+<https://astrea.linkeddata.es/shapes#19a16de31c91e730ec92ec798af223ad> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :startTime .
+
+<https://astrea.linkeddata.es/shapes#1adae7da3a71f6903fd15592cd9e29c1> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :highestAltitude .
 
 <https://astrea.linkeddata.es/shapes#1ade7d382eb0e83187a3345f1dd4708e> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -10416,7 +10511,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :travelUnit .
 
 <https://astrea.linkeddata.es/shapes#29cc69bb3ad0548b8afd5c57031d5036> a sh:PropertyShape ;
-    sh:class :Place ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :nearTo .
 
@@ -10511,6 +10605,36 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :travelUnit .
 
+<https://astrea.linkeddata.es/shapes#2fed4dee2c7d71747885c9c60916347c> a sh:PropertyShape ;
+    rdfs:label "Hora a la qual està previst que finalitzi un element de l'itinerari."@ca,
+        "hora de finalització"@ca,
+        "Hora a la qual està previst que finalitze un element de l'itinerari."@ca-valencia,
+        "hora de finalització"@ca-valencia,
+        "Time at which an itinerary element is scheduled to end."@en,
+        "end time"@en,
+        "Hora a la que está previsto que finalice un elemento del itinerario."@es,
+        "hora de finalización"@es,
+        "Ibilbide-elementu bat amaitzeko aurreikusitako ordua."@eu,
+        "amaiera-ordua"@eu,
+        "Hora na que está previsto que remate un elemento do itinerario."@gl,
+        "hora de finalización"@gl ;
+    sh:datatype xsd:time ;
+    sh:description "Hora a la qual està previst que finalitzi un element de l'itinerari."@ca,
+        "Hora a la qual està previst que finalitze un element de l'itinerari."@ca-valencia,
+        "Time at which an itinerary element is scheduled to end."@en,
+        "Hora a la que está previsto que finalice un elemento del itinerario."@es,
+        "Ibilbide-elementu bat amaitzeko aurreikusitako ordua."@eu,
+        "Hora na que está previsto que remate un elemento do itinerario."@gl ;
+    sh:name "hora de finalització"@ca,
+        "hora de finalització"@ca-valencia,
+        "end time"@en,
+        "hora de finalización"@es,
+        "amaiera-ordua"@eu,
+        "hora de finalización"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :endTime ;
+    sh:pattern "(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
+
 <https://astrea.linkeddata.es/shapes#314514ed78cc9e828283379c33a60a53> a sh:PropertyShape ;
     rdfs:label "Necessitat de disposar d'un tipus d'assegurança de danys per la qual l'assegurador s'obliga a indemnitzar un tercer pels danys i perjudicis causats per un fet de les conseqüències del qual sigui responsable l'assegurat."@ca,
         "requereix assegurança de responsabilitat civil"@ca,
@@ -10541,34 +10665,14 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :civilLiabilityInsuranceRequired ;
     sh:pattern "true|false|0|1" .
 
-<https://astrea.linkeddata.es/shapes#3378428baf4a020af350c71619d5cbef> a sh:PropertyShape ;
-    rdfs:label "Punt d'interès dins de l'itinerari, expressat com a literal."@ca,
-        "punt d'interès de referència (text)"@ca,
-        "Punt d'interès dins de l'itinerari, expressat com a literal."@ca-valencia,
-        "punt d'interès de referència (text)"@ca-valencia,
-        "Point of interest within the itinerary, expressed as literal value."@en,
-        "reference point of interest (text)"@en,
-        "Punto de interés dentro del itinerario, expresado como un literal."@es,
-        "punto de interés de referencia (texto)"@es,
-        "Ibilbidearen barruko interesgunea, literal gisa adierazia."@eu,
-        "erreferentziazko interesgunea (testua)"@eu,
-        "Punto de interese dentro do itinerario, expresado como un literal."@gl,
-        "punto de interese de referencia (texto)"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Punt d'interès dins de l'itinerari, expressat com a literal."@ca,
-        "Punt d'interès dins de l'itinerari, expressat com a literal."@ca-valencia,
-        "Point of interest within the itinerary, expressed as literal value."@en,
-        "Punto de interés dentro del itinerario, expresado como un literal."@es,
-        "Ibilbidearen barruko interesgunea, literal gisa adierazia."@eu,
-        "Punto de interese dentro do itinerario, expresado como un literal."@gl ;
-    sh:name "punt d'interès de referència (text)"@ca,
-        "punt d'interès de referència (text)"@ca-valencia,
-        "reference point of interest (text)"@en,
-        "punto de interés de referencia (texto)"@es,
-        "erreferentziazko interesgunea (testua)"@eu,
-        "punto de interese de referencia (texto)"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :refPointOfInterestAsText .
+<https://astrea.linkeddata.es/shapes#3249fca99b11e5e2758a804832e32be7> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :terrainConditions .
+
+<https://astrea.linkeddata.es/shapes#3338dd822e510fcc56e063a07528cfa5> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :locomotionMode .
 
 <https://astrea.linkeddata.es/shapes#33f374e46f87e052b9db3498c26bf4d7> a sh:PropertyShape ;
     rdfs:label "Indica si el recurs o servei turístic és d'accés gratuït o no."@ca,
@@ -10604,10 +10708,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class :PriceSpecification ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasPriceSpecification .
-
-<https://astrea.linkeddata.es/shapes#34b10616244a95f992877dae92f5decc> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :url .
 
 <https://astrea.linkeddata.es/shapes#35045af904c8e5e64da1ab3a1ee15a1f> a sh:PropertyShape ;
     sh:class :Schedule ;
@@ -10832,6 +10932,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:qualifiedMinCount 1 ;
     sh:qualifiedValueShape [ sh:class :Multimedia ] .
 
+<https://astrea.linkeddata.es/shapes#3b4703f98c78371a28348a0bf019e1cf> a sh:PropertyShape ;
+    sh:datatype xsd:string ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :downhillElevation .
+
 <https://astrea.linkeddata.es/shapes#3b4c9311a2960331c9fe48e81f63d805> a sh:PropertyShape ;
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -10896,35 +11001,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :postalCode ;
     sh:pattern ".*" .
 
-<https://astrea.linkeddata.es/shapes#3cedb12af8323db6b0dc91fa981533a7> a sh:PropertyShape ;
-    rdfs:label "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca,
-        "altitud màxima"@ca,
-        "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca-valencia,
-        "altitud màxima"@ca-valencia,
-        "The highest elevation reached by a route above sea level."@en,
-        "highest altitude"@en,
-        "Límite superior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
-        "altitud máxima"@es,
-        "Ibilbide batek itsas mailarekiko altueran lortzen duen goiko muga."@eu,
-        "gehieneko altitudea"@eu,
-        "Límite superior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar."@gl,
-        "altitude máxima"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca,
-        "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca-valencia,
-        "The highest elevation reached by a route above sea level."@en,
-        "Límite superior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
-        "Ibilbide batek itsas mailarekiko altueran lortzen duen goiko muga."@eu,
-        "Límite superior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar."@gl ;
-    sh:name "altitud màxima"@ca,
-        "altitud màxima"@ca-valencia,
-        "highest altitude"@en,
-        "altitud máxima"@es,
-        "gehieneko altitudea"@eu,
-        "altitude máxima"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :highestAltitude .
-
 <https://astrea.linkeddata.es/shapes#3d7a041577991e00b13d9e9e367c2afb> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :minimumTimeRequiredSinceAntiRabiesVaccination .
@@ -10968,12 +11044,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :disabledParking .
 
-<https://astrea.linkeddata.es/shapes#3feb753a9bfc44aebeb28b58cf669986> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :availableLanguage ;
-    sh:qualifiedMinCount 1 ;
-    sh:qualifiedValueShape [ sh:class skos:Concept ] .
-
 <https://astrea.linkeddata.es/shapes#402a61045348714d1414f8f11a5fb04a> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -10982,6 +11052,36 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#40383df870b5a6e8d60436a2d17d2c0f> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :maximumNonStretchableLeashLength .
+
+<https://astrea.linkeddata.es/shapes#406b71de1908cccbc48afbf3a546caf8> a sh:PropertyShape ;
+    rdfs:label "Hora a la qual està previst que comenci un element de l'itinerari."@ca,
+        "hora d'inici"@ca,
+        "Hora a la qual està previst que comence un element de l'itinerari."@ca-valencia,
+        "hora d'inici"@ca-valencia,
+        "Time at which an itinerary element is scheduled to begin."@en,
+        "start time"@en,
+        "Hora a la que está previsto que comience un elemento del itinerario."@es,
+        "hora de comienzo"@es,
+        "Ibilbide-elementu bat hasteko aurreikusitako ordua."@eu,
+        "hasiera-ordua"@eu,
+        "Hora na que está previsto que comece un elemento do itinerario."@gl,
+        "hora de comezo"@gl ;
+    sh:datatype xsd:time ;
+    sh:description "Hora a la qual està previst que comenci un element de l'itinerari."@ca,
+        "Hora a la qual està previst que comence un element de l'itinerari."@ca-valencia,
+        "Time at which an itinerary element is scheduled to begin."@en,
+        "Hora a la que está previsto que comience un elemento del itinerario."@es,
+        "Ibilbide-elementu bat hasteko aurreikusitako ordua."@eu,
+        "Hora na que está previsto que comece un elemento do itinerario."@gl ;
+    sh:name "hora d'inici"@ca,
+        "hora d'inici"@ca-valencia,
+        "start time"@en,
+        "hora de comienzo"@es,
+        "hasiera-ordua"@eu,
+        "hora de comezo"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :startTime ;
+    sh:pattern "(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#4080cf194931381f02f7216e357259e5> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -10996,11 +11096,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#421722e5d2da4c80be1c567124549282> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :includes .
-
-<https://astrea.linkeddata.es/shapes#431da8f545aa1c96f9985977c823695f> a sh:PropertyShape ;
-    sh:datatype xsd:date ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :endDateTime .
 
 <https://astrea.linkeddata.es/shapes#438e4faa07fb9727fac9a4cdcad7a248> a sh:PropertyShape ;
     rdfs:label "Necessitat de complir el sistema d'identificació establert reglamentàriament per les autoritats competents, en el cas espanyol, un dispositiu d'identificació per radiofreqüència passiu i només de lectura."@ca,
@@ -11086,7 +11181,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :accessTip .
 
 <https://astrea.linkeddata.es/shapes#4879ea88424051673d51ec48873dcd34> a sh:PropertyShape ;
-    sh:class :ComplementaryActivitiesCompany ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :offeredBy .
 
@@ -11109,11 +11203,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :byDay .
-
-<https://astrea.linkeddata.es/shapes#4a5e556d339f23baf8a0f80100f70626> a sh:PropertyShape ;
-    sh:class :AgrotourismExperience ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :offers .
 
 <https://astrea.linkeddata.es/shapes#4a839e1ea9418c35f0fbbfe1e005acbc> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -11268,6 +11357,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :discount ;
     sh:pattern "(\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)?|(\\+|-)?INF|NaN" .
 
+<https://astrea.linkeddata.es/shapes#4fe85e2aa5fe5b5c89191d094181fcd6> a sh:PropertyShape ;
+    sh:class rdf:langString ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :name .
+
 <https://astrea.linkeddata.es/shapes#5020edd5636e97bd01a4308626598d72> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :autonomousCheckIn .
@@ -11276,16 +11370,44 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :naturalResourceContains .
 
-<https://astrea.linkeddata.es/shapes#521536ab86876ad463b611daea206df6> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasPriceSpecification ;
-    sh:qualifiedMaxCount 1 ;
-    sh:qualifiedValueShape [ sh:class :PriceSpecification ] .
-
 <https://astrea.linkeddata.es/shapes#524350073f98035adb457003cd5ee7a7> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalWineTourismFacilityService .
+
+<https://astrea.linkeddata.es/shapes#52a9b84292ccc55bda75e76a20f03079> a sh:PropertyShape ;
+    rdfs:label "Elevació sobre el nivell de la mar del punt d'arribada."@ca,
+        "altitud del punt d'arribada"@ca,
+        "Elevació sobre el nivell de la mar del punt d'arribada."@ca-valencia,
+        "altitud del punt d'arribada"@ca-valencia,
+        "Elevation above sea level at the finish point."@en,
+        "finish point altitude"@en,
+        "Elevación sobre el nivel del mar del punto de llegada."@es,
+        "altitud del punto de meta"@es,
+        "Helmuga-puntuaren itsas mailarekiko garaiera."@eu,
+        "helmuga-puntuaren altitudea"@eu,
+        "Elevación sobre o nivel do mar do punto de chegada."@gl,
+        "altitude do punto de chegada"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Elevació sobre el nivell de la mar del punt d'arribada."@ca,
+        "Elevació sobre el nivell de la mar del punt d'arribada."@ca-valencia,
+        "Elevation above sea level at the finish point."@en,
+        "Elevación sobre el nivel del mar del punto de llegada."@es,
+        "Helmuga-puntuaren itsas mailarekiko garaiera."@eu,
+        "Elevación sobre o nivel do mar do punto de chegada."@gl ;
+    sh:name "altitud del punt d'arribada"@ca,
+        "altitud del punt d'arribada"@ca-valencia,
+        "finish point altitude"@en,
+        "altitud del punto de meta"@es,
+        "helmuga-puntuaren altitudea"@eu,
+        "altitude do punto de chegada"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :finishPointAltitude .
+
+<https://astrea.linkeddata.es/shapes#52b3380ab1b6bd797c9933ab843178cb> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasTag .
 
 <https://astrea.linkeddata.es/shapes#5516a61cb1da06e69e5af84295ad149d> a sh:PropertyShape ;
     sh:class rdf:langString ;
@@ -11309,6 +11431,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:qualifiedMinCount 1 ;
     sh:qualifiedValueShape [ sh:class [ ] ] .
 
+<https://astrea.linkeddata.es/shapes#56df9ad89c6967b961be3ea8685f71aa> a sh:PropertyShape ;
+    rdfs:label "Elevació sobre el nivell del mar del punt de sortida."@ca,
+        "altitud del punt de sortida"@ca,
+        "Elevació sobre el nivell de la mar del punt d'eixida."@ca-valencia,
+        "altitud del punt d'eixida"@ca-valencia,
+        "Elevation above sea level at the starting point."@en,
+        "starting point altitude"@en,
+        "Elevación sobre el nivel del mar del punto de salida."@es,
+        "altitud del punto de salida"@es,
+        "Irteera-puntuaren itsas mailarekiko garaiera."@eu,
+        "irteera-puntuaren altitudea"@eu,
+        "Elevación sobre o nivel do mar do punto de saída."@gl,
+        "altitude do punto de saída"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Elevació sobre el nivell del mar del punt de sortida."@ca,
+        "Elevació sobre el nivell de la mar del punt d'eixida."@ca-valencia,
+        "Elevation above sea level at the starting point."@en,
+        "Elevación sobre el nivel del mar del punto de salida."@es,
+        "Irteera-puntuaren itsas mailarekiko garaiera."@eu,
+        "Elevación sobre o nivel do mar do punto de saída."@gl ;
+    sh:name "altitud del punt de sortida"@ca,
+        "altitud del punt d'eixida"@ca-valencia,
+        "starting point altitude"@en,
+        "altitud del punto de salida"@es,
+        "irteera-puntuaren altitudea"@eu,
+        "altitude do punto de saída"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :startingPointAltitude .
+
 <https://astrea.linkeddata.es/shapes#579c3cc725e413cc3aef29f03e8a52c3> a sh:PropertyShape ;
     rdfs:label "Hora de tancament d'un recurs o servei"@ca,
         "hora de tancament"@ca,
@@ -11322,7 +11473,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "itxiera-ordua"@eu,
         "Hora de peche dun recurso ou servizo"@gl,
         "hora de peche"@gl ;
-    sh:datatype xsd:time ;
+    sh:datatype xsd:string ;
     sh:description "Hora de tancament d'un recurs o servei"@ca,
         "Hora de tancament d'un recurs o servici"@ca-valencia,
         "Closing time of a resource or service"@en,
@@ -11337,7 +11488,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "hora de peche"@gl ;
     sh:nodeKind sh:Literal ;
     sh:path :closesAt ;
-    sh:pattern "(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
+    sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#58db66358b7c80bdbbfd6d232f23a8b4> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -11356,6 +11507,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalTourismOrRelatedFacilityService .
+
+<https://astrea.linkeddata.es/shapes#5e611b2a6beaf02779ce1d9196cd6858> a sh:PropertyShape ;
+    sh:class :Schedule ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :activitySchedule .
 
 <https://astrea.linkeddata.es/shapes#5e865233d716cd493c00a1d0c82c39c5> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -11428,11 +11584,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :serviceSchedule .
 
-<https://astrea.linkeddata.es/shapes#64d65a15abfe3e4846d15df96814e26b> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :technicalDifficulty .
-
 <https://astrea.linkeddata.es/shapes#65afde71c237b335430028728342c073> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -11444,46 +11595,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:qualifiedMaxCount 1 ;
     sh:qualifiedValueShape [ sh:class skos:Concept ] .
 
-<https://astrea.linkeddata.es/shapes#66e9832ccd03a3578e352a9328b2342c> a sh:PropertyShape ;
-    sh:class :Acknowledgement ;
+<https://astrea.linkeddata.es/shapes#67b11946568f5550fe9a0b45cbb406ab> a sh:PropertyShape ;
+    sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasAcknowledgement .
+    sh:path :timeOfTheYear .
 
 <https://astrea.linkeddata.es/shapes#68853b09450b4f0af900d082ecaf0115> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :refPointOfInterestAsText .
 
-<https://astrea.linkeddata.es/shapes#699b3892abee69998fc19fc29bdd3735> a sh:PropertyShape ;
-    rdfs:label "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca,
-        "esforç físic"@ca,
-        "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca-valencia,
-        "esforç físic"@ca-valencia,
-        "Amount of physical exertion required to complete the route, taking into account extension and unevenness (uphill and downhill), based on an average participant."@en,
-        "physical effort"@en,
-        "Cantidad de esfuerzo físico necesario para completar la ruta, teniendo en cuenta la extensión y las irregularidades (subidas y bajadas), basado en un participante medio."@es,
-        "esfuerzo físico"@es,
-        "Ibilbidea osatzeko behar den ahalegin fisikoaren kantitatea, luzera eta gorabeherak (igoerak eta jaitsierak) kontuan hartuta, batez besteko parte-hartzaile batean oinarritua."@eu,
-        "ahalegin fisikoa"@eu,
-        "Cantidade de esforzo físico necesario para completar a ruta, tendo en conta a extensión e as irregularidades (subidas e baixadas), baseada nun participante medio."@gl,
-        "esforzo físico"@gl ;
-    sh:datatype xsd:int ;
-    sh:description "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca,
-        "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca-valencia,
-        "Amount of physical exertion required to complete the route, taking into account extension and unevenness (uphill and downhill), based on an average participant."@en,
-        "Cantidad de esfuerzo físico necesario para completar la ruta, teniendo en cuenta la extensión y las irregularidades (subidas y bajadas), basado en un participante medio."@es,
-        "Ibilbidea osatzeko behar den ahalegin fisikoaren kantitatea, luzera eta gorabeherak (igoerak eta jaitsierak) kontuan hartuta, batez besteko parte-hartzaile batean oinarritua."@eu,
-        "Cantidade de esforzo físico necesario para completar a ruta, tendo en conta a extensión e as irregularidades (subidas e baixadas), baseada nun participante medio."@gl ;
-    sh:maxInclusive 2147483647 ;
-    sh:minInclusive -2147483648 ;
-    sh:name "esforç físic"@ca,
-        "esforç físic"@ca-valencia,
-        "physical effort"@en,
-        "esfuerzo físico"@es,
-        "ahalegin fisikoa"@eu,
-        "esforzo físico"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :physicalEffort ;
-    sh:pattern "[\\-+]?[0-9]+" .
+<https://astrea.linkeddata.es/shapes#68f2138e96d52413a2c8d6dbd3a401fd> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :pace .
 
 <https://astrea.linkeddata.es/shapes#69eabd38e272a6baf1f08d28a1a642a4> a sh:PropertyShape ;
     sh:class rdf:langString ;
@@ -11563,10 +11687,34 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasSubEvent .
 
-<https://astrea.linkeddata.es/shapes#6c627107c2473e54fe2f445dcd5799be> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasAdditionalVehicleRentalAgencyService .
+<https://astrea.linkeddata.es/shapes#6cf6534e56cf941bc06d2b57bc3c0917> a sh:PropertyShape ;
+    rdfs:label "Horari associat a una activitat que indica quan es duu a terme."@ca,
+        "horari de l'activitat"@ca,
+        "Horari associat a una activitat que indica quan es du a terme."@ca-valencia,
+        "horari de l'activitat"@ca-valencia,
+        "Schedule associated with an activity, indicating when it takes place."@en,
+        "activity schedule"@en,
+        "Horario asociado a una actividad que indica cuándo se realiza."@es,
+        "programación de la actividad"@es,
+        "Jarduera batekin lotutako ordutegia, jarduera hori noiz egiten den adierazten duena."@eu,
+        "jardueraren ordutegia"@eu,
+        "Horario asociado a unha actividade que indica cando se realiza."@gl,
+        "horario da actividade"@gl ;
+    sh:class :Schedule ;
+    sh:description "Horari associat a una activitat que indica quan es duu a terme."@ca,
+        "Horari associat a una activitat que indica quan es du a terme."@ca-valencia,
+        "Schedule associated with an activity, indicating when it takes place."@en,
+        "Horario asociado a una actividad que indica cuándo se realiza."@es,
+        "Jarduera batekin lotutako ordutegia, jarduera hori noiz egiten den adierazten duena."@eu,
+        "Horario asociado a unha actividade que indica cando se realiza."@gl ;
+    sh:name "horari de l'activitat"@ca,
+        "horari de l'activitat"@ca-valencia,
+        "activity schedule"@en,
+        "programación de la actividad"@es,
+        "jardueraren ordutegia"@eu,
+        "horario da actividade"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:path :activitySchedule .
 
 <https://astrea.linkeddata.es/shapes#6cf988800dde5424a4a932dc5d1bd9e0> a sh:PropertyShape ;
     sh:class :TourismEntity ;
@@ -11586,6 +11734,36 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasLakeService .
+
+<https://astrea.linkeddata.es/shapes#6f48b6a95dc6d2cf4c086b7d00451b1e> a sh:PropertyShape ;
+    rdfs:label "Data a partir de la qual entra en vigor una política d'admissió d'animals de companyia."@ca,
+        "data d'inici"@ca,
+        "Data a partir de la qual entra en vigor una política d'admissió d'animals de companyia."@ca-valencia,
+        "data d'inici"@ca-valencia,
+        "Date from which a pet admission policy becomes effective."@en,
+        "start date"@en,
+        "Fecha a partir de la cual entra en vigor una política de admisión de mascotas."@es,
+        "fecha de comienzo"@es,
+        "Maskotak onartzeari buruzko politika bat indarrean sartzen den data."@eu,
+        "hasiera-data"@eu,
+        "Data a partir da cal entra en vigor unha política de admisión de mascotas."@gl,
+        "data de comezo"@gl ;
+    sh:datatype xsd:date ;
+    sh:description "Data a partir de la qual entra en vigor una política d'admissió d'animals de companyia."@ca,
+        "Data a partir de la qual entra en vigor una política d'admissió d'animals de companyia."@ca-valencia,
+        "Date from which a pet admission policy becomes effective."@en,
+        "Fecha a partir de la cual entra en vigor una política de admisión de mascotas."@es,
+        "Maskotak onartzeari buruzko politika bat indarrean sartzen den data."@eu,
+        "Data a partir da cal entra en vigor unha política de admisión de mascotas."@gl ;
+    sh:name "data d'inici"@ca,
+        "data d'inici"@ca-valencia,
+        "start date"@en,
+        "fecha de comienzo"@es,
+        "hasiera-data"@eu,
+        "data de comezo"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :startDate ;
+    sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#6f6e344f4cb0f1f390ca6068ea238bd5> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -11767,10 +11945,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :historicalOrCulturalResourceContains .
 
+<https://astrea.linkeddata.es/shapes#7596c8a7ae74d0895d5de3a6f1aabdb5> a sh:PropertyShape ;
+    sh:datatype xsd:string ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :uphillElevation .
+
 <https://astrea.linkeddata.es/shapes#75cfc782b07c96197f9b10d3abf15a86> a sh:PropertyShape ;
     sh:datatype xsd:date ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :validThrough .
+
+<https://astrea.linkeddata.es/shapes#7669a30c41531a4ad5480b9e59020723> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :startDate .
 
 <https://astrea.linkeddata.es/shapes#7698076cbf10e6d622b77dada092cbea> a sh:PropertyShape ;
     sh:datatype xsd:int ;
@@ -11786,15 +11973,16 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalTourismOrRelatedFacilityService .
 
+<https://astrea.linkeddata.es/shapes#78cea1e5e0955f17c0b142d0820da18d> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :itinerary ;
+    sh:qualifiedMaxCount 1 ;
+    sh:qualifiedValueShape [ sh:class :Itinerary ] .
+
 <https://astrea.linkeddata.es/shapes#79291baa0f7f2ef687919517455e149b> a sh:PropertyShape ;
     sh:class :TimeSlot ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasTimeSlot .
-
-<https://astrea.linkeddata.es/shapes#793f582b9f83c8274ff081fd4fe9811c> a sh:PropertyShape ;
-    sh:class :Place ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :refPointOfInterest .
 
 <https://astrea.linkeddata.es/shapes#7940029bdeb8171a980ccd04616f74ca> a sh:PropertyShape ;
     rdfs:label "Text complet que proporciona una explicació detallada i contextualitzada sobre l'entitat descrita."@ca,
@@ -11905,37 +12093,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :vehicleExperienceType .
 
-<https://astrea.linkeddata.es/shapes#7f2b12630f7a3598fb9f2d64c56833e0> a sh:PropertyShape ;
-    rdfs:label "Aspectes trobats a la ruta en relació amb el terreny i les seves condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca,
-        "condicions del terreny"@ca,
-        "Aspectes trobats a la ruta en relació amb el terreny i les seues condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca-valencia,
-        "condicions del terreny"@ca-valencia,
-        "Aspects found on the route in relation to the ground and its conditions, such as types of terrain, sections with obstacles, sections with loose stones."@en,
-        "terrainConditions"@en,
-        "Aspectos encontrados en la ruta en relación con el terreno y sus condiciones, tales como tipos de terreno, tramos con obstáculos, tramos con piedras sueltas."@es,
-        "condiciones del terreno"@es,
-        "Ibilbidean aurkitzen diren lurzoruari eta haren baldintzei buruzko alderdiak, hala nola lurzoru motak, oztopoak dituzten tarteak eta harri solteak dituzten tarteak."@eu,
-        "lurzoruaren baldintzak"@eu,
-        "Aspectos atopados na ruta en relación co terreo e as súas condicións, tales como tipos de terreo, tramos con obstáculos e tramos con pedras soltas."@gl,
-        "condicións do terreo"@gl ;
-    sh:datatype xsd:int ;
-    sh:description "Aspectes trobats a la ruta en relació amb el terreny i les seves condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca,
-        "Aspectes trobats a la ruta en relació amb el terreny i les seues condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca-valencia,
-        "Aspects found on the route in relation to the ground and its conditions, such as types of terrain, sections with obstacles, sections with loose stones."@en,
-        "Aspectos encontrados en la ruta en relación con el terreno y sus condiciones, tales como tipos de terreno, tramos con obstáculos, tramos con piedras sueltas."@es,
-        "Ibilbidean aurkitzen diren lurzoruari eta haren baldintzei buruzko alderdiak, hala nola lurzoru motak, oztopoak dituzten tarteak eta harri solteak dituzten tarteak."@eu,
-        "Aspectos atopados na ruta en relación co terreo e as súas condicións, tales como tipos de terreo, tramos con obstáculos e tramos con pedras soltas."@gl ;
-    sh:maxInclusive 2147483647 ;
-    sh:minInclusive -2147483648 ;
-    sh:name "condicions del terreny"@ca,
-        "condicions del terreny"@ca-valencia,
-        "terrainConditions"@en,
-        "condiciones del terreno"@es,
-        "lurzoruaren baldintzak"@eu,
-        "condicións do terreo"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :terrainConditions ;
-    sh:pattern "[\\-+]?[0-9]+" .
+<https://astrea.linkeddata.es/shapes#7ddb6d6cce9108ee6bdf6a374acde71e> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasDescription ;
+    sh:qualifiedMaxCount 1 ;
+    sh:qualifiedValueShape [ sh:class :Description ] .
 
 <https://astrea.linkeddata.es/shapes#7fa480f0bc9e268fbfa1d2729c5fdfd8> a sh:PropertyShape ;
     sh:class :FoodAndBeverageService ;
@@ -12108,11 +12270,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :petFee ;
     sh:pattern "(\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)?|(\\+|-)?INF|NaN" .
 
-<https://astrea.linkeddata.es/shapes#84708ca039ca0bf2e596f0697585d06b> a sh:PropertyShape ;
-    sh:datatype xsd:dateTime ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :startDateTime .
-
 <https://astrea.linkeddata.es/shapes#84e22cc3e92dab330fccf02a2db63bac> a sh:PropertyShape ;
     rdfs:label "Població corresponent a una localització determinada."@ca,
         "localitat"@ca,
@@ -12133,7 +12290,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Población correspondiente a una localización determinada."@es,
         "Kokapen jakin bati dagokion herria."@eu,
         "Poboación correspondente a unha localización determinada."@gl ;
-    sh:maxCount 1 ;
     sh:name "localitat"@ca,
         "localitat"@ca-valencia,
         "locality"@en,
@@ -12145,6 +12301,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#84e67ff623978460e7dc218336545be0> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :notIncluded .
+
+<https://astrea.linkeddata.es/shapes#8585076c5223f15eb97352df101b5d11> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :locomotionMode .
 
 <https://astrea.linkeddata.es/shapes#8618b1c64272c83df5063ed2596beb7c> a sh:PropertyShape ;
     sh:datatype xsd:dateTime ;
@@ -12215,41 +12376,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#87b91221c9aee8f4b68674a89ea0349e> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :allowedPetAreasOnANonStrechtableLeash .
-
-<https://astrea.linkeddata.es/shapes#8828e9540c606b70bde71eb1bcd4a6bf> a sh:PropertyShape ;
-    rdfs:label "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca,
-        "desnivell negatiu"@ca,
-        "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca-valencia,
-        "desnivell negatiu"@ca-valencia,
-        "Difference in height that is lost when descending from a higher point to a lower one along a route, path, or terrain"@en,
-        "downhill elevation"@en,
-        "Diferencia de altura que se pierde al descender desde un punto más alto hasta uno más bajo en un recorrido, ruta o terreno."@es,
-        "desnivel negativo"@es,
-        "Ibilbide, bide edo lur-eremu batean puntu altuago batetik baxuago batera jaistean galtzen den altuera-aldea."@eu,
-        "beheranzko desnibela"@eu,
-        "Diferenza de altura que se perde ao descender desde un punto máis alto ata un máis baixo nun percorrido, ruta ou terreo."@gl,
-        "desnivel negativo"@gl ;
-    sh:datatype xsd:string ;
-    sh:description "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca,
-        "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca-valencia,
-        "Difference in height that is lost when descending from a higher point to a lower one along a route, path, or terrain"@en,
-        "Diferencia de altura que se pierde al descender desde un punto más alto hasta uno más bajo en un recorrido, ruta o terreno."@es,
-        "Ibilbide, bide edo lur-eremu batean puntu altuago batetik baxuago batera jaistean galtzen den altuera-aldea."@eu,
-        "Diferenza de altura que se perde ao descender desde un punto máis alto ata un máis baixo nun percorrido, ruta ou terreo."@gl ;
-    sh:name "desnivell negatiu"@ca,
-        "desnivell negatiu"@ca-valencia,
-        "downhill elevation"@en,
-        "desnivel negativo"@es,
-        "beheranzko desnibela"@eu,
-        "desnivel negativo"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :downhillElevation ;
-    sh:pattern ".*" .
-
-<https://astrea.linkeddata.es/shapes#885be6cc74e88b93ea48dcc90a44ab4a> a sh:PropertyShape ;
-    sh:class :Place ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :refPointOfInterest .
 
 <https://astrea.linkeddata.es/shapes#886d053b9ce287df3e28529e51925f24> a sh:PropertyShape ;
     rdfs:label "Lloc de celebració d'un esdeveniment."@ca,
@@ -12360,6 +12486,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :eventType .
 
+<https://astrea.linkeddata.es/shapes#8ec465f6faa8959f5c197a52ef1f7a1b> a sh:PropertyShape ;
+    rdfs:label "Nivell de dificultat d'una ruta, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
+        "dificultat tècnica"@ca,
+        "Nivell de dificultat d'una ruta, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
+        "dificultat tècnica"@ca-valencia,
+        "Difficulty level of a route, considering technical complexity, physical demand, and perceived risk."@en,
+        "technical difficulty"@en,
+        "Nivel de dificultad de una ruta, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
+        "dificultad técnica"@es,
+        "Ibilbide baten zailtasun-maila, zailtasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
+        "zailtasun teknikoa"@eu,
+        "Nivel de dificultade dunha ruta, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl,
+        "dificultade técnica"@gl ;
+    sh:class :TechnicalDifficulty ;
+    sh:description "Nivell de dificultat d'una ruta, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca,
+        "Nivell de dificultat d'una ruta, tenint en compte la complexitat tècnica, l'exigència física i el risc percebut."@ca-valencia,
+        "Difficulty level of a route, considering technical complexity, physical demand, and perceived risk."@en,
+        "Nivel de dificultad de una ruta, considerando la complejidad técnica, la exigencia física y el riesgo percibido."@es,
+        "Ibilbide baten zailtasun-maila, zailtasun teknikoa, eskakizun fisikoa eta hautemandako arriskua kontuan hartuta."@eu,
+        "Nivel de dificultade dunha ruta, considerando a complexidade técnica, a esixencia física e o risco percibido."@gl ;
+    sh:name "dificultat tècnica"@ca,
+        "dificultat tècnica"@ca-valencia,
+        "technical difficulty"@en,
+        "dificultad técnica"@es,
+        "zailtasun teknikoa"@eu,
+        "dificultade técnica"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:path :technicalDifficulty .
+
 <https://astrea.linkeddata.es/shapes#8f0595f68fa6f618f29819ea3f732946> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :isAllinclusive .
@@ -12384,35 +12539,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:qualifiedMaxCount 1 ;
     sh:qualifiedValueShape [ sh:class :BookingChannel ] .
 
-<https://astrea.linkeddata.es/shapes#90cfb62ef0e85517ffb52bbd680a861d> a sh:PropertyShape ;
-    rdfs:label "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca,
-        "altitud mínima"@ca,
-        "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca-valencia,
-        "altitud mínima"@ca-valencia,
-        "The lowest elevation reached by a route above sea level."@en,
-        "minimum altitude"@en,
-        "Límite inferior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
-        "altitud mínima"@es,
-        "Ibilbide batek itsas mailarekiko altueran lortzen duen beheko muga"@eu,
-        "gutxieneko altitudea"@eu,
-        "Límite inferior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar"@gl,
-        "altitude mínima"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca,
-        "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca-valencia,
-        "The lowest elevation reached by a route above sea level."@en,
-        "Límite inferior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
-        "Ibilbide batek itsas mailarekiko altueran lortzen duen beheko muga"@eu,
-        "Límite inferior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar"@gl ;
-    sh:name "altitud mínima"@ca,
-        "altitud mínima"@ca-valencia,
-        "minimum altitude"@en,
-        "altitud mínima"@es,
-        "gutxieneko altitudea"@eu,
-        "altitude mínima"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :lowestAltitude .
-
 <https://astrea.linkeddata.es/shapes#9170d2117a8d420f369e9f15d238bb59> a sh:PropertyShape ;
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -12430,7 +12556,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "Indicates tourism or related facilities that a resort may contain."@en,
         "resort contains"@en,
         "Indica instalaciones turísticas o vinculadas que un complejo turístico puede contener."@es,
-        "resort contiene"@es,
+        "complejo turístico contiene"@es,
         "Turismo-konplexu batek izan ditzakeen turismo-instalazioak edo haiei lotutako instalazioak adierazten ditu."@eu,
         "turismo-konplexuak dauka"@eu,
         "Indica instalacións turísticas ou vinculadas que un complexo turístico pode conter."@gl,
@@ -12445,7 +12571,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:name "el complex turístic conté"@ca,
         "el complex turístic conté"@ca-valencia,
         "resort contains"@en,
-        "resort contiene"@es,
+        "complejo turístico contiene"@es,
         "turismo-konplexuak dauka"@eu,
         "o complexo turístico contén"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
@@ -12460,6 +12586,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class :Visibility ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :isVisible .
+
+<https://astrea.linkeddata.es/shapes#943e477b57f553559b720b008b15c5d2> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasAdditionalWineTourismFacilityService .
 
 <https://astrea.linkeddata.es/shapes#949309a736aa4a3e74a7cdcc74a7c630> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -12494,11 +12625,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#975aced70d65757f8ccbc3202794b91f> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :numberedSeats .
-
-<https://astrea.linkeddata.es/shapes#98129f106e5351372fb718f7d28460a0> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :vehicleType .
 
 <https://astrea.linkeddata.es/shapes#98310dc6101e2fbbc69791d26ae1839b> a sh:PropertyShape ;
     rdfs:label "Edat mínima exigida a la mascota per permetre'n l'admissió."@ca,
@@ -12573,43 +12699,48 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :telephone ;
     sh:pattern ".*" .
 
+<https://astrea.linkeddata.es/shapes#9a198c2ee580f7c85751d09576f0d5d5> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :endTime .
+
 <https://astrea.linkeddata.es/shapes#9ad4f9be0026e1fb6b0d672753ddaa3f> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalEventService .
 
-<https://astrea.linkeddata.es/shapes#9b77bf2525fa6f29a723fd3a58655b29> a sh:PropertyShape ;
-    rdfs:label "Distància total del recorregut."@ca,
-        "longitud total"@ca,
-        "Distància total del recorregut."@ca-valencia,
-        "longitud total"@ca-valencia,
-        "The total distance of the route."@en,
-        "length"@en,
-        "Distancia total del recorrido."@es,
-        "longitud total"@es,
-        "Ibilbidearen guztizko distantzia."@eu,
-        "guztizko luzera"@eu,
-        "Distancia total do percorrido."@gl,
-        "lonxitude total"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Distància total del recorregut."@ca,
-        "Distància total del recorregut."@ca-valencia,
-        "The total distance of the route."@en,
-        "Distancia total del recorrido."@es,
-        "Ibilbidearen guztizko distantzia."@eu,
-        "Distancia total do percorrido."@gl ;
-    sh:name "longitud total"@ca,
-        "longitud total"@ca-valencia,
-        "length"@en,
-        "longitud total"@es,
-        "guztizko luzera"@eu,
-        "lonxitude total"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :length .
-
 <https://astrea.linkeddata.es/shapes#9b98f7665af7d97ae93d63747a1568aa> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :maximumAttendeeCapacity .
+
+<https://astrea.linkeddata.es/shapes#9ba10946545d101223d6f8fa37880e3f> a sh:PropertyShape ;
+    rdfs:label "Indica si l'itinerari és circular, és a dir, si el punt d'arribada coincideix amb el punt de sortida."@ca,
+        "itinerari circular"@ca,
+        "Indica si l'itinerari és circular, és a dir, si el punt d'arribada coincideix amb el punt d'eixida."@ca-valencia,
+        "itinerari circular"@ca-valencia,
+        "Indicates whether the itinerary is circular, i.e. whether the finish point coincides with the starting point."@en,
+        "circular itinerary"@en,
+        "Indica si el itinerario es circular, es decir, si el punto de llegada coincide con el punto de salida."@es,
+        "itinerario circular"@es,
+        "Ibilbidea zirkularra den adierazten du, hau da, helmuga-puntua eta irteera-puntua bat datozen."@eu,
+        "ibilbide zirkularra"@eu,
+        "Indica se o itinerario é circular, é dicir, se o punto de chegada coincide co punto de saída."@gl,
+        "itinerario circular"@gl ;
+    sh:datatype xsd:boolean ;
+    sh:description "Indica si l'itinerari és circular, és a dir, si el punt d'arribada coincideix amb el punt de sortida."@ca,
+        "Indica si l'itinerari és circular, és a dir, si el punt d'arribada coincideix amb el punt d'eixida."@ca-valencia,
+        "Indicates whether the itinerary is circular, i.e. whether the finish point coincides with the starting point."@en,
+        "Indica si el itinerario es circular, es decir, si el punto de llegada coincide con el punto de salida."@es,
+        "Ibilbidea zirkularra den adierazten du, hau da, helmuga-puntua eta irteera-puntua bat datozen."@eu,
+        "Indica se o itinerario é circular, é dicir, se o punto de chegada coincide co punto de saída."@gl ;
+    sh:name "itinerari circular"@ca,
+        "itinerari circular"@ca-valencia,
+        "circular itinerary"@en,
+        "itinerario circular"@es,
+        "ibilbide zirkularra"@eu,
+        "itinerario circular"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :isCircularItinerary ;
+    sh:pattern "true|false|0|1" .
 
 <https://astrea.linkeddata.es/shapes#9bc897b9117d99bd56eb602bba7b3702> a sh:PropertyShape ;
     sh:datatype xsd:string ;
@@ -12799,6 +12930,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :petAdmissionPolicy .
 
+<https://astrea.linkeddata.es/shapes#a2391598aa262c55f9dd7f4196462c0a> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :touristType .
+
 <https://astrea.linkeddata.es/shapes#a2659af8e0aaf565c4478d84af0698f3> a sh:PropertyShape ;
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -12863,6 +12999,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class :Acknowledgement ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAcknowledgement .
+
+<https://astrea.linkeddata.es/shapes#a68d5ba8f4476bda21fc635660102670> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :duration .
 
 <https://astrea.linkeddata.es/shapes#a71363aa2dccc3af19639ef1dfed10db> a sh:PropertyShape ;
     sh:class rdf:langString ;
@@ -12948,7 +13088,9 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 
 <https://astrea.linkeddata.es/shapes#a86115104cdc7b22a588a3508a286e62> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :refPointOfInterest .
+    sh:path :refPointOfInterest ;
+    sh:qualifiedMaxCount 1 ;
+    sh:qualifiedValueShape [ sh:class [ ] ] .
 
 <https://astrea.linkeddata.es/shapes#a8b65dd1fb3503f4461d71d2a2b0243d> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -13076,6 +13218,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :price .
 
+<https://astrea.linkeddata.es/shapes#ad2b0193e5567c739a742c3515ad92c7> a sh:PropertyShape ;
+    rdfs:label "Pla de viatge associat a un viatge, que descriu el seu itinerari previst, incloent-hi parades, activitats, serveis i la seva organització al llarg del temps."@ca,
+        "té pla de viatge"@ca,
+        "Pla de viatge associat a un viatge, que descriu el seu itinerari previst, incloent-hi parades, activitats, servicis i la seua organització al llarg del temps."@ca-valencia,
+        "té pla de viatge"@ca-valencia,
+        "Trip plan associated with a trip, describing its planned itinerary, including stops, activities, services and their organisation over time."@en,
+        "has trip plan"@en,
+        "Plan de viaje asociado a un viaje, que describe su itinerario previsto, incluyendo paradas, actividades, servicios y su organización a lo largo del tiempo."@es,
+        "tiene plan de viaje"@es,
+        "Bidaia bati lotutako bidaia-plana, aurreikusitako ibilbidea deskribatzen duena, geldialdiak, jarduerak, zerbitzuak eta horien denborako antolaketa barne."@eu,
+        "bidaia-plana du"@eu,
+        "Plan de viaxe asociado a unha viaxe, que describe o seu itinerario previsto, incluíndo paradas, actividades, servizos e a súa organización ao longo do tempo."@gl,
+        "ten plan de viaxe"@gl ;
+    sh:class :TripPlan ;
+    sh:description "Pla de viatge associat a un viatge, que descriu el seu itinerari previst, incloent-hi parades, activitats, serveis i la seva organització al llarg del temps."@ca,
+        "Pla de viatge associat a un viatge, que descriu el seu itinerari previst, incloent-hi parades, activitats, servicis i la seua organització al llarg del temps."@ca-valencia,
+        "Trip plan associated with a trip, describing its planned itinerary, including stops, activities, services and their organisation over time."@en,
+        "Plan de viaje asociado a un viaje, que describe su itinerario previsto, incluyendo paradas, actividades, servicios y su organización a lo largo del tiempo."@es,
+        "Bidaia bati lotutako bidaia-plana, aurreikusitako ibilbidea deskribatzen duena, geldialdiak, jarduerak, zerbitzuak eta horien denborako antolaketa barne."@eu,
+        "Plan de viaxe asociado a unha viaxe, que describe o seu itinerario previsto, incluíndo paradas, actividades, servizos e a súa organización ao longo do tempo."@gl ;
+    sh:name "té pla de viatge"@ca,
+        "té pla de viatge"@ca-valencia,
+        "has trip plan"@en,
+        "tiene plan de viaje"@es,
+        "bidaia-plana du"@eu,
+        "ten plan de viaxe"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:path :hasTripPlan .
+
 <https://astrea.linkeddata.es/shapes#ad33789de82a80ad46e4a9e66c12b488> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :endDateTime .
@@ -13148,6 +13319,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :question .
 
+<https://astrea.linkeddata.es/shapes#b1af8772febb1cff853ca750d62219d9> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :startingPointAltitude .
+
 <https://astrea.linkeddata.es/shapes#b1ceef633395bb5eac4d1e4fd0c03919> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :relatedTourismOrRelatedFacility ;
@@ -13183,6 +13358,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :author .
 
+<https://astrea.linkeddata.es/shapes#b35576d345483478f2a652667603955a> a sh:PropertyShape ;
+    sh:class :Description ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasDescription .
+
 <https://astrea.linkeddata.es/shapes#b374c31c31da8fba5af067ea038e30c1> a sh:PropertyShape ;
     rdfs:label "Part del cost monetari expressada en l'especificació del preu."@ca,
         "divisa del preu"@ca,
@@ -13213,10 +13393,24 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :priceCurrency ;
     sh:pattern ".*" .
 
+<https://astrea.linkeddata.es/shapes#b470c96be32f6620a40717bee6969152> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :difficultyLevel .
+
 <https://astrea.linkeddata.es/shapes#b4a7fd77fe48f43546e1312008231ea0> a sh:PropertyShape ;
     sh:class :Description ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasDescription .
+
+<https://astrea.linkeddata.es/shapes#b50f3a6c986d166aa736c3f78bd93e40> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :startDateTime .
+
+<https://astrea.linkeddata.es/shapes#b51c84e2b245a40de09e4a5df915ae9a> a sh:PropertyShape ;
+    sh:class :TripPlan ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasTripPlan .
 
 <https://astrea.linkeddata.es/shapes#b5641ab772a02b33cbe4443055467b37> a sh:PropertyShape ;
     sh:class rdf:langString ;
@@ -13263,10 +13457,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:qualifiedMaxCount 1 ;
     sh:qualifiedMinCount 1 ;
     sh:qualifiedValueShape [ sh:class :Itinerary ] .
-
-<https://astrea.linkeddata.es/shapes#b9626f34fe5ea39f8bfd0fe5678e53b7> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :nearTo .
 
 <https://astrea.linkeddata.es/shapes#b9ba9d25a8a228eaaf052440a6732427> a sh:PropertyShape ;
     sh:class :TourismDestination ;
@@ -13336,12 +13526,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "comunidade autónoma"@gl ;
     sh:path :autonomousCommunity .
 
-<https://astrea.linkeddata.es/shapes#bb7cdd78dff6de9f100964d0bd3a8eab> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasContactPoint ;
-    sh:qualifiedMaxCount 1 ;
-    sh:qualifiedValueShape [ sh:class :BookingChannel ] .
-
 <https://astrea.linkeddata.es/shapes#bbeb2c0c75a0fcba3fc0a6bd991e7e98> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -13361,10 +13545,23 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasDescription .
 
+<https://astrea.linkeddata.es/shapes#bea0db372eb4fd2fafbaf2f21dd0b5cb> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :endDate .
+
 <https://astrea.linkeddata.es/shapes#beb11cc6f59b79e19f1c0046ab07bc06> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalEducationalFacilityService .
+
+<https://astrea.linkeddata.es/shapes#beed0b8d67d9d44a688863dcba60b34f> a sh:PropertyShape ;
+    sh:class rdf:langString ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :additionalClassification .
+
+<https://astrea.linkeddata.es/shapes#bf127f5ce36309a082c4dca8eb19259a> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :tripDay .
 
 <https://astrea.linkeddata.es/shapes#bfa4cd16e810d1341ee02e9526941993> a sh:PropertyShape ;
     sh:datatype xsd:dateTime ;
@@ -13376,15 +13573,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAdditionalRouteService .
 
-<https://astrea.linkeddata.es/shapes#bffa0a17a79be4c78fd77eadd0b47e2f> a sh:PropertyShape ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :offeredBy .
-
-<https://astrea.linkeddata.es/shapes#c022bd9ad023c414eda19cbfe6cfce75> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :dayOfTheWeek .
-
 <https://astrea.linkeddata.es/shapes#c0c9bc9409109746271bb7c1dadc4741> a sh:PropertyShape ;
     sh:class :PriceSpecification ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -13394,43 +13582,15 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :physicalEffort .
 
-<https://astrea.linkeddata.es/shapes#c1df9e579cff16ebd407891232b271d7> a sh:PropertyShape ;
-    rdfs:label "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca,
-        "Severitat del medi natural"@ca,
-        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca-valencia,
-        "Severitat del medi natural"@ca-valencia,
-        "Dangers and other difficulties arising from the natural environment, such as temperature, rainfall, risk of falls, ease of rescue or self-rescue, which can be encountered along the way."@en,
-        "Severity of the environment"@en,
-        "Peligros y otras dificultades derivadas del entorno natural, como la temperatura, las precipitaciones, el riesgo de caídas, la facilidad de rescate o autorrescate, que pueden encontrarse a lo largo del recorrido."@es,
-        "Severidad del medio natural"@es,
-        "Ibilbidean aurki daitezkeen natura-ingurunetik eratorritako arriskuak eta beste zailtasun batzuk, hala nola tenperatura, prezipitazioak, erortzeko arriskua edo erreskaterako nahiz autoerreskaterako erraztasuna."@eu,
-        "Natura-ingurunearen gogortasuna"@eu,
-        "Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido."@gl,
-        "Severidade do medio natural"@gl ;
-    sh:datatype xsd:int ;
-    sh:description "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca,
-        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca-valencia,
-        "Dangers and other difficulties arising from the natural environment, such as temperature, rainfall, risk of falls, ease of rescue or self-rescue, which can be encountered along the way."@en,
-        "Peligros y otras dificultades derivadas del entorno natural, como la temperatura, las precipitaciones, el riesgo de caídas, la facilidad de rescate o autorrescate, que pueden encontrarse a lo largo del recorrido."@es,
-        "Ibilbidean aurki daitezkeen natura-ingurunetik eratorritako arriskuak eta beste zailtasun batzuk, hala nola tenperatura, prezipitazioak, erortzeko arriskua edo erreskaterako nahiz autoerreskaterako erraztasuna."@eu,
-        "Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido."@gl ;
-    sh:maxInclusive 2147483647 ;
-    sh:minInclusive -2147483648 ;
-    sh:name "Severitat del medi natural"@ca,
-        "Severitat del medi natural"@ca-valencia,
-        "Severity of the environment"@en,
-        "Severidad del medio natural"@es,
-        "Natura-ingurunearen gogortasuna"@eu,
-        "Severidade do medio natural"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :severityOfTheEnvironment ;
-    sh:pattern "[\\-+]?[0-9]+" .
+<https://astrea.linkeddata.es/shapes#c1bcba9f57698fa1f5e9d9e379b0db43> a sh:PropertyShape ;
+    sh:class :Itinerary ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :itinerary .
 
 <https://astrea.linkeddata.es/shapes#c1f01e1fc7180029349f306851e834ec> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :refPointOfInterest ;
     sh:qualifiedMaxCount 1 ;
-    sh:qualifiedMinCount 1 ;
     sh:qualifiedValueShape [ sh:class [ ] ] .
 
 <https://astrea.linkeddata.es/shapes#c20f84a9b97d13767d6e44f3e886dd9b> a sh:PropertyShape ;
@@ -13467,6 +13627,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#c3c968a905315e68f7beaefc17daef04> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :includes .
+
+<https://astrea.linkeddata.es/shapes#c459e3d273ffceb90d672491a0abbcb7> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :travelUnit .
 
 <https://astrea.linkeddata.es/shapes#c574bf461c802e07b7c4239ed73aa5a6> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -13524,6 +13689,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :audio .
+
+<https://astrea.linkeddata.es/shapes#c96af0074a844999ab809d54f2759bb2> a sh:PropertyShape ;
+    sh:class :Acknowledgement ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasAcknowledgement .
 
 <https://astrea.linkeddata.es/shapes#ca2d907cc12a482b34e014be45453cd2> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -13624,6 +13794,12 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasAcknowledgement .
 
+<https://astrea.linkeddata.es/shapes#cd0b6242227563b1eca4fb2d20141a65> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasItineraryElement ;
+    sh:qualifiedMinCount 1 ;
+    sh:qualifiedValueShape [ sh:class :ItineraryElement ] .
+
 <https://astrea.linkeddata.es/shapes#cd757738c4b280243951884fbcf54f3d> a sh:PropertyShape ;
     sh:datatype xsd:int ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -13673,6 +13849,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :hasSocialMediaProfile .
 
+<https://astrea.linkeddata.es/shapes#cf67aeb818ac06842d5ac12bbb7f67d6> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :length .
+
 <https://astrea.linkeddata.es/shapes#cfc17094f3c4eb2c8b89cf68949f9ab1> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :relatedTourismOrRelatedFacility ;
@@ -13687,6 +13867,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#d048926e4bf59544dd87146f8119f784> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :minPrice .
+
+<https://astrea.linkeddata.es/shapes#d09e764169e1f974825ac609efc8e478> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :locomotionMode .
 
 <https://astrea.linkeddata.es/shapes#d156a9027faff11aaaf8da2ca7710c96> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -13834,6 +14019,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :startDateTime .
 
+<https://astrea.linkeddata.es/shapes#d524b0117cb0fe6d2096841a6255a09b> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :lowestAltitude .
+
 <https://astrea.linkeddata.es/shapes#d56a7fef1483defcc4faf8bdc287292a> a sh:PropertyShape ;
     rdfs:label "Indica si el lavabo públic està adaptat a persones amb discapacitat."@ca,
         "lavabo públic adaptat"@ca,
@@ -13945,6 +14134,40 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#d83f22890c137261454d82b752706bdd> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :visibilityLevel .
+
+<https://astrea.linkeddata.es/shapes#d8b30285a28ece5a79d8e8388a9ab9a0> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :refPointOfInterestAsText .
+
+<https://astrea.linkeddata.es/shapes#d8f22784b18a68f75849f07d829a87d6> a sh:PropertyShape ;
+    rdfs:label "Data fins a la qual és vigent una política d'admissió d'animals de companyia."@ca,
+        "data de finalització"@ca,
+        "Data fins a la qual és vigent una política d'admissió d'animals de companyia."@ca-valencia,
+        "data de finalització"@ca-valencia,
+        "Date until which a pet admission policy remains effective."@en,
+        "end date"@en,
+        "Fecha hasta la cual permanece vigente una política de admisión de mascotas."@es,
+        "fecha de finalización"@es,
+        "Maskotak onartzeari buruzko politika bat indarrean egoten den azken data."@eu,
+        "amaiera-data"@eu,
+        "Data ata a cal permanece vixente unha política de admisión de mascotas."@gl,
+        "data de finalización"@gl ;
+    sh:datatype xsd:date ;
+    sh:description "Data fins a la qual és vigent una política d'admissió d'animals de companyia."@ca,
+        "Data fins a la qual és vigent una política d'admissió d'animals de companyia."@ca-valencia,
+        "Date until which a pet admission policy remains effective."@en,
+        "Fecha hasta la cual permanece vigente una política de admisión de mascotas."@es,
+        "Maskotak onartzeari buruzko politika bat indarrean egoten den azken data."@eu,
+        "Data ata a cal permanece vixente unha política de admisión de mascotas."@gl ;
+    sh:name "data de finalització"@ca,
+        "data de finalització"@ca-valencia,
+        "end date"@en,
+        "fecha de finalización"@es,
+        "amaiera-data"@eu,
+        "data de finalización"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :endDate ;
+    sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#db129fefe8128154c523b48119a2f91e> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -14077,6 +14300,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :video .
 
 <https://astrea.linkeddata.es/shapes#df0430328f8272d8dece9d99cdd6110e> a sh:PropertyShape ;
+    sh:class rdf:langString ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :locality .
 
@@ -14195,6 +14419,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :vehicleType .
+
+<https://astrea.linkeddata.es/shapes#e4115bfa6785bde8a198082e27d97727> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :isCircularItinerary .
 
 <https://astrea.linkeddata.es/shapes#e4669a9c077754a95d2992abb7c5e228> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -14360,6 +14588,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :curiosities .
 
+<https://astrea.linkeddata.es/shapes#ebc700ef529ffc91b6249a847e675675> a sh:PropertyShape ;
+    sh:class :Keyword ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :hasKeyword .
+
 <https://astrea.linkeddata.es/shapes#ec06fa52135faefb6f98d291947fbc37> a sh:PropertyShape ;
     rdfs:label "Canal de contacte que permet la comunicació en temps real entre dos o més usuaris a través d'internet, mitjançant l'intercanvi de missatges de text, veu, vídeo i fitxers."@ca,
         "servei de missatgeria instantània"@ca,
@@ -14455,6 +14688,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :numberOfPetsAllowedPerTravelContainer ;
     sh:pattern "[\\-+]?[0-9]+" .
 
+<https://astrea.linkeddata.es/shapes#eeb7d86550ee94c3e2f159eaaf7afde0> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :severityOfTheEnvironment .
+
 <https://astrea.linkeddata.es/shapes#eec5d6f393d2551a2cc9bf199572ae18> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :averagePricePerPerson .
@@ -14534,10 +14771,23 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :petPermanenceInTravelContainerRequired ;
     sh:pattern "true|false|0|1" .
 
+<https://astrea.linkeddata.es/shapes#f1de8c3034e4e49793b6e1e2abba3ebe> a sh:PropertyShape ;
+    sh:class rdf:langString ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :additionalClassification .
+
 <https://astrea.linkeddata.es/shapes#f27bdd7dfb5cd229aa85998b5701a474> a sh:PropertyShape ;
     sh:class skos:Concept ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :stationType .
+
+<https://astrea.linkeddata.es/shapes#f29ce2844492d4ac4bcdfb0395c4482e> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :routeNavigationOrientation .
+
+<https://astrea.linkeddata.es/shapes#f2ee90c05543bef3626c724d1faa9e13> a sh:PropertyShape ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :finishPointAltitude .
 
 <https://astrea.linkeddata.es/shapes#f314985921ee3714df255d7636eba895> a sh:PropertyShape ;
     rdfs:label "Unitat administrativa intermèdia entre el municipi i la comunitat autònoma corresponent a una localització determinada."@ca,
@@ -14627,9 +14877,19 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :petWeightLimitation .
 
+<https://astrea.linkeddata.es/shapes#f8b77ead005af901b8185782d6bdcaa6> a sh:PropertyShape ;
+    sh:class :TourismOrganisation ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :offeredBy .
+
 <https://astrea.linkeddata.es/shapes#f8e3bc283cdae0c5598ff8769e4d128a> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :numberOfAccommodationUnits .
+
+<https://astrea.linkeddata.es/shapes#f9eed7b969aad225ad0e62c964630b8e> a sh:PropertyShape ;
+    sh:class skos:Concept ;
+    sh:nodeKind sh:IRIOrLiteral ;
+    sh:path :trailType .
 
 <https://astrea.linkeddata.es/shapes#fa67553674dbfb45f7a860eb91ffd287> a sh:PropertyShape ;
     sh:class skos:Concept ;
@@ -14654,7 +14914,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "irekiera-ordua"@eu,
         "Hora de apertura dun recurso ou servizo"@gl,
         "hora de apertura"@gl ;
-    sh:datatype xsd:time ;
+    sh:datatype xsd:string ;
     sh:description "Hora d'obertura d'un recurs o servei"@ca,
         "Hora d'obertura d'un recurs o servici"@ca-valencia,
         "Opening time of a resource or service"@en,
@@ -14669,7 +14929,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "hora de apertura"@gl ;
     sh:nodeKind sh:Literal ;
     sh:path :opensAt ;
-    sh:pattern "(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
+    sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#fc0fbefd1da7045e3ffdb5b09c165c9e> a sh:PropertyShape ;
     sh:class :TourismOrRelatedFacility ;
@@ -14692,7 +14952,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :offeredBy ;
     sh:qualifiedMaxCount 1 ;
     sh:qualifiedMinCount 1 ;
-    sh:qualifiedValueShape [ sh:class [ ] ] .
+    sh:qualifiedValueShape [ sh:class :TourismOrganisation ] .
 
 <https://astrea.linkeddata.es/shapes#fd4c7ccda32ec3216749e30e82fbc8d3> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -14726,11 +14986,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "presencial"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :onSite .
-
-<https://astrea.linkeddata.es/shapes#fd839bf043cf296e8c4bd9de8ef7b585> a sh:PropertyShape ;
-    sh:class skos:Concept ;
-    sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasAdditionalHistoricalOrCulturalResourceService .
 
 <https://astrea.linkeddata.es/shapes#fdf345e7d4401b904782ac835b4728a2> a sh:PropertyShape ;
     rdfs:label "Necessitat que els animals utilitzin un dispositiu al musell perquè no mosseguin."@ca,
@@ -14799,7 +15054,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#ff19624d4a935491ffb2742931130f72> a sh:PropertyShape ;
     sh:class :ContactPoint ;
     sh:nodeKind sh:IRIOrLiteral ;
-    sh:path :hasContactPoint .
+    sh:path :hasContactPoint ;
+    sh:qualifiedMaxCount 1 ;
+    sh:qualifiedMinCount 1 ;
+    sh:qualifiedValueShape [ sh:class :BookingChannel ],
+        [ sh:class :ContactPoint ] .
 
 <https://astrea.linkeddata.es/shapes#ff29c53d432f8f51bd54387d27341cab> a sh:PropertyShape ;
     sh:class :Description ;
@@ -14811,39 +15070,8 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :closesAt .
 
 <https://astrea.linkeddata.es/shapes#ff49ca2c88972b1a99e47c58ee83e5ac> a sh:PropertyShape ;
-    sh:class :PassengerTransportCompany ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :offeredBy .
-
-<https://astrea.linkeddata.es/shapes#ff5dc65c0ec67f92cb3785c8126d22b9> a sh:PropertyShape ;
-    rdfs:label "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca,
-        "desnivell positiu"@ca,
-        "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca-valencia,
-        "desnivell positiu"@ca-valencia,
-        "Difference in height that is gained when ascending from a lower point to a higher one along a route, path, or terrain."@en,
-        "uphill elevation"@en,
-        "Diferencia de altura que se gana al ascender desde un punto más bajo hasta uno más alto en un recorrido, ruta o terreno."@es,
-        "desnivel positivo"@es,
-        "Ibilbide, bide edo lur-eremu batean puntu baxuago batetik altuago batera igotzean irabazten den altuera-aldea."@eu,
-        "goranzko desnibela"@eu,
-        "Diferenza de altura que se gaña ao ascender desde un punto máis baixo ata un máis alto nun percorrido, ruta ou terreo."@gl,
-        "desnivel positivo"@gl ;
-    sh:datatype xsd:string ;
-    sh:description "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca,
-        "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca-valencia,
-        "Difference in height that is gained when ascending from a lower point to a higher one along a route, path, or terrain."@en,
-        "Diferencia de altura que se gana al ascender desde un punto más bajo hasta uno más alto en un recorrido, ruta o terreno."@es,
-        "Ibilbide, bide edo lur-eremu batean puntu baxuago batetik altuago batera igotzean irabazten den altuera-aldea."@eu,
-        "Diferenza de altura que se gaña ao ascender desde un punto máis baixo ata un máis alto nun percorrido, ruta ou terreo."@gl ;
-    sh:name "desnivell positiu"@ca,
-        "desnivell positiu"@ca-valencia,
-        "uphill elevation"@en,
-        "desnivel positivo"@es,
-        "goranzko desnibela"@eu,
-        "desnivel positivo"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :uphillElevation ;
-    sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#ff74c03deef549d23d634b6bf8e0f3ba> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
@@ -14855,6 +15083,67 @@ tourism organisations, tourism or related facilities, tourism resources and serv
 <https://astrea.linkeddata.es/shapes#ff922127f37736a410a10c71f3f18a11> a sh:PropertyShape ;
     sh:nodeKind sh:IRIOrLiteral ;
     sh:path :lowestAltitude .
+
+<https://astrea.linkeddata.es/shapes#05c57a598dc3b16bb217e11f4c23f4cc> a sh:PropertyShape ;
+    rdfs:label "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca,
+        "orientació en l'itinerari"@ca,
+        "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca-valencia,
+        "orientació en l'itinerari"@ca-valencia,
+        "Degree of difficulty in orientation, such as the presence of signs, well-marked trails, single-track trails or the presence of landmarks needed to complete the route."@en,
+        "route navigation orientation"@en,
+        "Grado de dificultad en la orientación, como la presencia de señales, senderos bien señalizados, senderos de una sola vía o la presencia de puntos de referencia necesarios para completar la ruta."@es,
+        "orientación en el itinerario"@es,
+        "Orientatzeko zailtasun-maila, hala nola seinaleak, ondo seinaleztatutako bidezidorrak, bide bakarreko bidezidorrak edo ibilbidea osatzeko behar diren erreferentzia-puntuak egotea."@eu,
+        "ibilbidean orientatzea"@eu,
+        "Grao de dificultade na orientación, como a presenza de sinais, sendeiros ben sinalizados, sendeiros dunha soa vía ou puntos de referencia necesarios para completar a ruta."@gl,
+        "orientación no itinerario"@gl ;
+    sh:datatype xsd:int ;
+    sh:description "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca,
+        "Grau de dificultat d'orientació, com ara la presència de senyals, senders ben senyalitzats, senders d'una sola via o punts de referència necessaris per completar la ruta."@ca-valencia,
+        "Degree of difficulty in orientation, such as the presence of signs, well-marked trails, single-track trails or the presence of landmarks needed to complete the route."@en,
+        "Grado de dificultad en la orientación, como la presencia de señales, senderos bien señalizados, senderos de una sola vía o la presencia de puntos de referencia necesarios para completar la ruta."@es,
+        "Orientatzeko zailtasun-maila, hala nola seinaleak, ondo seinaleztatutako bidezidorrak, bide bakarreko bidezidorrak edo ibilbidea osatzeko behar diren erreferentzia-puntuak egotea."@eu,
+        "Grao de dificultade na orientación, como a presenza de sinais, sendeiros ben sinalizados, sendeiros dunha soa vía ou puntos de referencia necesarios para completar a ruta."@gl ;
+    sh:maxInclusive 2147483647 ;
+    sh:minInclusive -2147483648 ;
+    sh:name "orientació en l'itinerari"@ca,
+        "orientació en l'itinerari"@ca-valencia,
+        "route navigation orientation"@en,
+        "orientación en el itinerario"@es,
+        "ibilbidean orientatzea"@eu,
+        "orientación no itinerario"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :routeNavigationOrientation ;
+    sh:pattern "[\\-+]?[0-9]+" .
+
+<https://astrea.linkeddata.es/shapes#0d11eec558c4f967f90091dc76b38ef9> a sh:PropertyShape ;
+    rdfs:label "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca,
+        "té element de l'itinerari"@ca,
+        "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca-valencia,
+        "té element de l'itinerari"@ca-valencia,
+        "A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary."@en,
+        "has itinerary element"@en,
+        "Punto de interés de referencia con, opcionalmente, la posición u orden numérico que ocupa en la secuencia de un itinerario."@es,
+        "tiene elemento del itinerario"@es,
+        "Erreferentziazko interesgunea, aukeran ibilbide baten sekuentzian duen posizioa edo zenbakizko ordena adierazita."@eu,
+        "ibilbideko elementua du"@eu,
+        "Punto de interese de referencia con, opcionalmente, a posición ou orde numérica que ocupa na secuencia dun itinerario."@gl,
+        "ten elemento do itinerario"@gl ;
+    sh:class :ItineraryElement ;
+    sh:description "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca,
+        "Punt d'interès de referència amb, opcionalment, la posició o l'ordre numèric que ocupa en la seqüència d'un itinerari."@ca-valencia,
+        "A point of interest with, optionally, the position or numerical order it occupies in the sequence of an itinerary."@en,
+        "Punto de interés de referencia con, opcionalmente, la posición u orden numérico que ocupa en la secuencia de un itinerario."@es,
+        "Erreferentziazko interesgunea, aukeran ibilbide baten sekuentzian duen posizioa edo zenbakizko ordena adierazita."@eu,
+        "Punto de interese de referencia con, opcionalmente, a posición ou orde numérica que ocupa na secuencia dun itinerario."@gl ;
+    sh:name "té element de l'itinerari"@ca,
+        "té element de l'itinerari"@ca-valencia,
+        "has itinerary element"@en,
+        "tiene elemento del itinerario"@es,
+        "ibilbideko elementua du"@eu,
+        "ten elemento do itinerario"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:path :hasItineraryElement .
 
 <https://astrea.linkeddata.es/shapes#13c1b03046f88aeb813dce783c3bc0d9> a sh:PropertyShape ;
     rdfs:label "Detalls, dades o explicacions addicionals que complementen o amplien la informació principal proporcionada. Es tracta d'informació addicional que pot aportar aclariments, context o detalls específics sobre un tema determinat."@ca,
@@ -14884,6 +15173,64 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "ten información adicional"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :hasAdditionalInformation .
+
+<https://astrea.linkeddata.es/shapes#3378428baf4a020af350c71619d5cbef> a sh:PropertyShape ;
+    rdfs:label "Punt d'interès de referència, expressat com a literal."@ca,
+        "punt d'interès de referència (text)"@ca,
+        "Punt d'interès de referència, expressat com a literal."@ca-valencia,
+        "punt d'interès de referència (text)"@ca-valencia,
+        "Reference point of interest, expressed as a literal value."@en,
+        "reference point of interest (text)"@en,
+        "Punto de interés de referencia, expresado como un literal."@es,
+        "punto de interés de referencia (texto)"@es,
+        "Erreferentziazko interesgunea, literal gisa adierazia."@eu,
+        "erreferentziazko interesgunea (testua)"@eu,
+        "Punto de interese de referencia, expresado como un literal."@gl,
+        "punto de interese de referencia (texto)"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Punt d'interès de referència, expressat com a literal."@ca,
+        "Punt d'interès de referència, expressat com a literal."@ca-valencia,
+        "Reference point of interest, expressed as a literal value."@en,
+        "Punto de interés de referencia, expresado como un literal."@es,
+        "Erreferentziazko interesgunea, literal gisa adierazia."@eu,
+        "Punto de interese de referencia, expresado como un literal."@gl ;
+    sh:name "punt d'interès de referència (text)"@ca,
+        "punt d'interès de referència (text)"@ca-valencia,
+        "reference point of interest (text)"@en,
+        "punto de interés de referencia (texto)"@es,
+        "erreferentziazko interesgunea (testua)"@eu,
+        "punto de interese de referencia (texto)"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :refPointOfInterestAsText .
+
+<https://astrea.linkeddata.es/shapes#3cedb12af8323db6b0dc91fa981533a7> a sh:PropertyShape ;
+    rdfs:label "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca,
+        "altitud màxima"@ca,
+        "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca-valencia,
+        "altitud màxima"@ca-valencia,
+        "The highest elevation reached by a route above sea level."@en,
+        "highest altitude"@en,
+        "Límite superior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
+        "altitud máxima"@es,
+        "Ibilbide batek itsas mailarekiko altueran lortzen duen goiko muga."@eu,
+        "gehieneko altitudea"@eu,
+        "Límite superior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar."@gl,
+        "altitude máxima"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca,
+        "Límit superior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar."@ca-valencia,
+        "The highest elevation reached by a route above sea level."@en,
+        "Límite superior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
+        "Ibilbide batek itsas mailarekiko altueran lortzen duen goiko muga."@eu,
+        "Límite superior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar."@gl ;
+    sh:name "altitud màxima"@ca,
+        "altitud màxima"@ca-valencia,
+        "highest altitude"@en,
+        "altitud máxima"@es,
+        "gehieneko altitudea"@eu,
+        "altitude máxima"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :highestAltitude .
 
 <https://astrea.linkeddata.es/shapes#4e865e83ecdfb4705cd50970e88f7ad5> a sh:PropertyShape ;
     rdfs:label "Quantitat de llits de l'establiment d'allotjament."@ca,
@@ -15006,6 +15353,38 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :isAllinclusive ;
     sh:pattern "true|false|0|1" .
 
+<https://astrea.linkeddata.es/shapes#699b3892abee69998fc19fc29bdd3735> a sh:PropertyShape ;
+    rdfs:label "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca,
+        "esforç físic"@ca,
+        "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca-valencia,
+        "esforç físic"@ca-valencia,
+        "Amount of physical exertion required to complete the route, taking into account extension and unevenness (uphill and downhill), based on an average participant."@en,
+        "physical effort"@en,
+        "Cantidad de esfuerzo físico necesario para completar la ruta, teniendo en cuenta la extensión y las irregularidades (subidas y bajadas), basado en un participante medio."@es,
+        "esfuerzo físico"@es,
+        "Ibilbidea osatzeko behar den ahalegin fisikoaren kantitatea, luzera eta gorabeherak (igoerak eta jaitsierak) kontuan hartuta, batez besteko parte-hartzaile batean oinarritua."@eu,
+        "ahalegin fisikoa"@eu,
+        "Cantidade de esforzo físico necesario para completar a ruta, tendo en conta a extensión e as irregularidades (subidas e baixadas), baseada nun participante medio."@gl,
+        "esforzo físico"@gl ;
+    sh:datatype xsd:int ;
+    sh:description "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca,
+        "Quantitat d'esforç físic necessari per completar la ruta, tenint en compte l'extensió i les irregularitats (pujades i baixades), basada en un participant mitjà."@ca-valencia,
+        "Amount of physical exertion required to complete the route, taking into account extension and unevenness (uphill and downhill), based on an average participant."@en,
+        "Cantidad de esfuerzo físico necesario para completar la ruta, teniendo en cuenta la extensión y las irregularidades (subidas y bajadas), basado en un participante medio."@es,
+        "Ibilbidea osatzeko behar den ahalegin fisikoaren kantitatea, luzera eta gorabeherak (igoerak eta jaitsierak) kontuan hartuta, batez besteko parte-hartzaile batean oinarritua."@eu,
+        "Cantidade de esforzo físico necesario para completar a ruta, tendo en conta a extensión e as irregularidades (subidas e baixadas), baseada nun participante medio."@gl ;
+    sh:maxInclusive 2147483647 ;
+    sh:minInclusive -2147483648 ;
+    sh:name "esforç físic"@ca,
+        "esforç físic"@ca-valencia,
+        "physical effort"@en,
+        "esfuerzo físico"@es,
+        "ahalegin fisikoa"@eu,
+        "esforzo físico"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :physicalEffort ;
+    sh:pattern "[\\-+]?[0-9]+" .
+
 <https://astrea.linkeddata.es/shapes#7d5da4183ad6802f89682c3653979d83> a sh:PropertyShape ;
     rdfs:label "Data límit fins a la qual es manté activa la venda o comercialització d'un esdeveniment o servei, indicant el moment en què deixa d'estar disponible."@ca,
         "data de fi de la venda"@ca,
@@ -15035,6 +15414,68 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :saleEndDate ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
+
+<https://astrea.linkeddata.es/shapes#7f2b12630f7a3598fb9f2d64c56833e0> a sh:PropertyShape ;
+    rdfs:label "Aspectes trobats a la ruta en relació amb el terreny i les seves condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca,
+        "condicions del terreny"@ca,
+        "Aspectes trobats a la ruta en relació amb el terreny i les seues condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca-valencia,
+        "condicions del terreny"@ca-valencia,
+        "Aspects found on the route in relation to the ground and its conditions, such as types of terrain, sections with obstacles, sections with loose stones."@en,
+        "terrain conditions"@en,
+        "Aspectos encontrados en la ruta en relación con el terreno y sus condiciones, tales como tipos de terreno, tramos con obstáculos, tramos con piedras sueltas."@es,
+        "condiciones del terreno"@es,
+        "Ibilbidean aurkitzen diren lurzoruari eta haren baldintzei buruzko alderdiak, hala nola lurzoru motak, oztopoak dituzten tarteak eta harri solteak dituzten tarteak."@eu,
+        "lurzoruaren baldintzak"@eu,
+        "Aspectos atopados na ruta en relación co terreo e as súas condicións, tales como tipos de terreo, tramos con obstáculos e tramos con pedras soltas."@gl,
+        "condicións do terreo"@gl ;
+    sh:datatype xsd:int ;
+    sh:description "Aspectes trobats a la ruta en relació amb el terreny i les seves condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca,
+        "Aspectes trobats a la ruta en relació amb el terreny i les seues condicions, com ara tipus de terreny, trams amb obstacles i trams amb pedres soltes."@ca-valencia,
+        "Aspects found on the route in relation to the ground and its conditions, such as types of terrain, sections with obstacles, sections with loose stones."@en,
+        "Aspectos encontrados en la ruta en relación con el terreno y sus condiciones, tales como tipos de terreno, tramos con obstáculos, tramos con piedras sueltas."@es,
+        "Ibilbidean aurkitzen diren lurzoruari eta haren baldintzei buruzko alderdiak, hala nola lurzoru motak, oztopoak dituzten tarteak eta harri solteak dituzten tarteak."@eu,
+        "Aspectos atopados na ruta en relación co terreo e as súas condicións, tales como tipos de terreo, tramos con obstáculos e tramos con pedras soltas."@gl ;
+    sh:maxInclusive 2147483647 ;
+    sh:minInclusive -2147483648 ;
+    sh:name "condicions del terreny"@ca,
+        "condicions del terreny"@ca-valencia,
+        "terrain conditions"@en,
+        "condiciones del terreno"@es,
+        "lurzoruaren baldintzak"@eu,
+        "condicións do terreo"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :terrainConditions ;
+    sh:pattern "[\\-+]?[0-9]+" .
+
+<https://astrea.linkeddata.es/shapes#8828e9540c606b70bde71eb1bcd4a6bf> a sh:PropertyShape ;
+    rdfs:label "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca,
+        "desnivell negatiu"@ca,
+        "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca-valencia,
+        "desnivell negatiu"@ca-valencia,
+        "Difference in height that is lost when descending from a higher point to a lower one along a route, path, or terrain"@en,
+        "downhill elevation"@en,
+        "Diferencia de altura que se pierde al descender desde un punto más alto hasta uno más bajo en un recorrido, ruta o terreno."@es,
+        "desnivel negativo"@es,
+        "Ibilbide, bide edo lur-eremu batean puntu altuago batetik baxuago batera jaistean galtzen den altuera-aldea."@eu,
+        "beheranzko desnibela"@eu,
+        "Diferenza de altura que se perde ao descender desde un punto máis alto ata un máis baixo nun percorrido, ruta ou terreo."@gl,
+        "desnivel negativo"@gl ;
+    sh:datatype xsd:string ;
+    sh:description "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca,
+        "Diferència d'altura que es perd en baixar des d'un punt més alt fins a un de més baix en un recorregut, ruta o terreny."@ca-valencia,
+        "Difference in height that is lost when descending from a higher point to a lower one along a route, path, or terrain"@en,
+        "Diferencia de altura que se pierde al descender desde un punto más alto hasta uno más bajo en un recorrido, ruta o terreno."@es,
+        "Ibilbide, bide edo lur-eremu batean puntu altuago batetik baxuago batera jaistean galtzen den altuera-aldea."@eu,
+        "Diferenza de altura que se perde ao descender desde un punto máis alto ata un máis baixo nun percorrido, ruta ou terreo."@gl ;
+    sh:name "desnivell negatiu"@ca,
+        "desnivell negatiu"@ca-valencia,
+        "downhill elevation"@en,
+        "desnivel negativo"@es,
+        "beheranzko desnibela"@eu,
+        "desnivel negativo"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :downhillElevation ;
+    sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#8b649c0ae0f7a62442dc12fd4fc74230> a sh:PropertyShape ;
     rdfs:label "Indica si els seients associats a una activitat estan numerats o no."@ca,
@@ -15066,6 +15507,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :numberedSeats ;
     sh:pattern "true|false|0|1" .
 
+<https://astrea.linkeddata.es/shapes#90cfb62ef0e85517ffb52bbd680a861d> a sh:PropertyShape ;
+    rdfs:label "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca,
+        "altitud mínima"@ca,
+        "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca-valencia,
+        "altitud mínima"@ca-valencia,
+        "The lowest elevation reached by a route above sea level."@en,
+        "minimum altitude"@en,
+        "Límite inferior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
+        "altitud mínima"@es,
+        "Ibilbide batek itsas mailarekiko altueran lortzen duen beheko muga"@eu,
+        "gutxieneko altitudea"@eu,
+        "Límite inferior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar"@gl,
+        "altitude mínima"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca,
+        "Límit inferior al qual arriba una ruta pel que fa a l'elevació sobre el nivell del mar"@ca-valencia,
+        "The lowest elevation reached by a route above sea level."@en,
+        "Límite inferior al que llega una ruta con respecto a su elevación sobre el nivel del mar."@es,
+        "Ibilbide batek itsas mailarekiko altueran lortzen duen beheko muga"@eu,
+        "Límite inferior ao que chega unha ruta con respecto á súa elevación sobre o nivel do mar"@gl ;
+    sh:name "altitud mínima"@ca,
+        "altitud mínima"@ca-valencia,
+        "minimum altitude"@en,
+        "altitud mínima"@es,
+        "gutxieneko altitudea"@eu,
+        "altitude mínima"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :lowestAltitude .
+
 <https://astrea.linkeddata.es/shapes#9317a979ec355633a05210347f72f4b9> a sh:PropertyShape ;
     rdfs:label "Data a partir de la qual s'inicia la venda o comercialització d'un esdeveniment o servei, indicant el moment en què queda disponible."@ca,
         "data d'inici de la venda"@ca,
@@ -15095,6 +15565,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :saleStartDate ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
+
+<https://astrea.linkeddata.es/shapes#9b77bf2525fa6f29a723fd3a58655b29> a sh:PropertyShape ;
+    rdfs:label "Distància total del recorregut."@ca,
+        "longitud total"@ca,
+        "Distància total del recorregut."@ca-valencia,
+        "longitud total"@ca-valencia,
+        "The total distance of the route."@en,
+        "length"@en,
+        "Distancia total del recorrido."@es,
+        "longitud total"@es,
+        "Ibilbidearen guztizko distantzia."@eu,
+        "guztizko luzera"@eu,
+        "Distancia total do percorrido."@gl,
+        "lonxitude total"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Distància total del recorregut."@ca,
+        "Distància total del recorregut."@ca-valencia,
+        "The total distance of the route."@en,
+        "Distancia total del recorrido."@es,
+        "Ibilbidearen guztizko distantzia."@eu,
+        "Distancia total do percorrido."@gl ;
+    sh:name "longitud total"@ca,
+        "longitud total"@ca-valencia,
+        "length"@en,
+        "longitud total"@es,
+        "guztizko luzera"@eu,
+        "lonxitude total"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :length .
 
 <https://astrea.linkeddata.es/shapes#9fc3f8e9710f8de60f5186f48fac5640> a sh:PropertyShape ;
     rdfs:label "Destinació turística amb què es relaciona una entitat turística."@ca,
@@ -15153,6 +15652,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "ofrece recurso gastronómico"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :offersGastronomicResource .
+
+<https://astrea.linkeddata.es/shapes#b1b7a1b6a4503b42c71bd07a80dd5058> a sh:PropertyShape ;
+    rdfs:label "Experiència turística en una destinació amb què es relaciona un lloc o esdeveniment."@ca,
+        "experiència en destinació relacionada"@ca,
+        "Experiència turística en una destinació amb què es relaciona un lloc o esdeveniment."@ca-valencia,
+        "experiència en destinació relacionada"@ca-valencia,
+        "Destination experience with which a Place or Event is associated."@en,
+        "related destination experience"@en,
+        "Experiencia en destino con la que se relaciona un Lugar o Evento."@es,
+        "experiencia en destino relacionada"@es,
+        "Leku edo ekitaldi batekin lotutako helmugako esperientzia."@eu,
+        "lotutako helmugako esperientzia"@eu,
+        "Experiencia turística nun destino coa que se relaciona un lugar ou evento."@gl,
+        "experiencia en destino relacionada"@gl ;
+    sh:class :DestinationExperience ;
+    sh:description "Experiència turística en una destinació amb què es relaciona un lloc o esdeveniment."@ca,
+        "Experiència turística en una destinació amb què es relaciona un lloc o esdeveniment."@ca-valencia,
+        "Destination experience with which a Place or Event is associated."@en,
+        "Experiencia en destino con la que se relaciona un Lugar o Evento."@es,
+        "Leku edo ekitaldi batekin lotutako helmugako esperientzia."@eu,
+        "Experiencia turística nun destino coa que se relaciona un lugar ou evento."@gl ;
+    sh:name "experiència en destinació relacionada"@ca,
+        "experiència en destinació relacionada"@ca-valencia,
+        "related destination experience"@en,
+        "experiencia en destino relacionada"@es,
+        "lotutako helmugako esperientzia"@eu,
+        "experiencia en destino relacionada"@gl ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:path :relatedDestinationExperience .
 
 <https://astrea.linkeddata.es/shapes#b7dc91c685b7439b2b55dc8a904b1445> a sh:PropertyShape ;
     rdfs:label "La data de finalització, amb hora o sense, d'una programació."@ca,
@@ -15246,35 +15774,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:path :startDateTime ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
-<https://astrea.linkeddata.es/shapes#be041322bb625de26387461f1dfd698f> a sh:PropertyShape ;
-    rdfs:label "Temps estimat de durada de l'element descrit."@ca,
-        "durada"@ca,
-        "Temps estimat de durada de l'element descrit."@ca-valencia,
-        "durada"@ca-valencia,
-        "The estimated length of time that the described element lasts."@en,
-        "duration"@en,
-        "Tiempo estimado que dura el elemento descrito."@es,
-        "duración"@es,
-        "Deskribatutako elementuaren iraupen zenbatetsia."@eu,
-        "iraupena"@eu,
-        "Tempo estimado que dura o elemento descrito."@gl,
-        "duración"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Temps estimat de durada de l'element descrit."@ca,
-        "Temps estimat de durada de l'element descrit."@ca-valencia,
-        "The estimated length of time that the described element lasts."@en,
-        "Tiempo estimado que dura el elemento descrito."@es,
-        "Deskribatutako elementuaren iraupen zenbatetsia."@eu,
-        "Tempo estimado que dura o elemento descrito."@gl ;
-    sh:name "durada"@ca,
-        "durada"@ca-valencia,
-        "duration"@en,
-        "duración"@es,
-        "iraupena"@eu,
-        "duración"@gl ;
-    sh:nodeKind sh:Literal ;
-    sh:path :duration .
-
 <https://astrea.linkeddata.es/shapes#c0451a2eb6b06bf484340ecf542beaa7> a sh:PropertyShape ;
     rdfs:label "Anotacions o comentaris fets per registrar i destacar informació rellevant o peculiaritats sobre un tema, esdeveniment o situació en particular."@ca,
         "observacions"@ca,
@@ -15304,6 +15803,38 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :remarks .
 
+<https://astrea.linkeddata.es/shapes#c1df9e579cff16ebd407891232b271d7> a sh:PropertyShape ;
+    rdfs:label "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca,
+        "severitat del medi natural"@ca,
+        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca-valencia,
+        "severitat del medi natural"@ca-valencia,
+        "Dangers and other difficulties arising from the natural environment, such as temperature, rainfall, risk of falls, ease of rescue or self-rescue, which can be encountered along the way."@en,
+        "severity of the environment"@en,
+        "Peligros y otras dificultades derivadas del entorno natural, como la temperatura, las precipitaciones, el riesgo de caídas, la facilidad de rescate o autorrescate, que pueden encontrarse a lo largo del recorrido."@es,
+        "severidad del medio natural"@es,
+        "Ibilbidean aurki daitezkeen natura-ingurunetik eratorritako arriskuak eta beste zailtasun batzuk, hala nola tenperatura, prezipitazioak, erortzeko arriskua edo erreskaterako nahiz autoerreskaterako erraztasuna."@eu,
+        "natura-ingurunearen gogortasuna"@eu,
+        "Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido."@gl,
+        "severidade do medio natural"@gl ;
+    sh:datatype xsd:int ;
+    sh:description "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca,
+        "Perills i altres dificultats derivats del medi natural, com ara la temperatura, les precipitacions, el risc de caigudes o la facilitat de rescat o autorescat, que es poden trobar al llarg del recorregut."@ca-valencia,
+        "Dangers and other difficulties arising from the natural environment, such as temperature, rainfall, risk of falls, ease of rescue or self-rescue, which can be encountered along the way."@en,
+        "Peligros y otras dificultades derivadas del entorno natural, como la temperatura, las precipitaciones, el riesgo de caídas, la facilidad de rescate o autorrescate, que pueden encontrarse a lo largo del recorrido."@es,
+        "Ibilbidean aurki daitezkeen natura-ingurunetik eratorritako arriskuak eta beste zailtasun batzuk, hala nola tenperatura, prezipitazioak, erortzeko arriskua edo erreskaterako nahiz autoerreskaterako erraztasuna."@eu,
+        "Perigos e outras dificultades derivadas do medio natural, como a temperatura, as precipitacións, o risco de caídas ou a facilidade de rescate ou autorrescate, que se poden atopar ao longo do percorrido."@gl ;
+    sh:maxInclusive 2147483647 ;
+    sh:minInclusive -2147483648 ;
+    sh:name "severitat del medi natural"@ca,
+        "severitat del medi natural"@ca-valencia,
+        "severity of the environment"@en,
+        "severidad del medio natural"@es,
+        "natura-ingurunearen gogortasuna"@eu,
+        "severidade do medio natural"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :severityOfTheEnvironment ;
+    sh:pattern "[\\-+]?[0-9]+" .
+
 <https://astrea.linkeddata.es/shapes#c38db46182cd9762613524b80dc5aa91> a sh:PropertyShape ;
     rdfs:label "Destinació turística responsable de generar el contingut multimèdia d'una entitat turística."@ca,
         "autor"@ca,
@@ -15332,35 +15863,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "autor"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :author .
-
-<https://astrea.linkeddata.es/shapes#c6f0cd9bc9ee0071355c3bde0a14175e> a sh:PropertyShape ;
-    rdfs:label "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca,
-        "a prop de"@ca,
-        "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca-valencia,
-        "a prop de"@ca-valencia,
-        "Indicates relevant places that a particular place may be close to and whose proximity may be useful or interesting to tourists."@en,
-        "near to"@en,
-        "Señala lugares relevantes a los que un determinado lugar puede estar próximo y cuya proximidad puede ser útil o interesante para el turista."@es,
-        "cerca de"@es,
-        "Leku jakin batetik hurbil egon daitezkeen leku esanguratsuak adierazten ditu, haien hurbiltasuna turistarentzat baliagarria edo interesgarria izan daitekeenean."@eu,
-        "honetatik hurbil"@eu,
-        "Sinala lugares relevantes aos que un determinado lugar pode estar próximo e cuxa proximidade pode ser útil ou interesante para o turista."@gl,
-        "preto de"@gl ;
-    sh:class :Place ;
-    sh:description "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca,
-        "Assenyala llocs rellevants als quals un lloc determinat pot ser proper i la proximitat dels quals pot ser útil o interessant per al turista."@ca-valencia,
-        "Indicates relevant places that a particular place may be close to and whose proximity may be useful or interesting to tourists."@en,
-        "Señala lugares relevantes a los que un determinado lugar puede estar próximo y cuya proximidad puede ser útil o interesante para el turista."@es,
-        "Leku jakin batetik hurbil egon daitezkeen leku esanguratsuak adierazten ditu, haien hurbiltasuna turistarentzat baliagarria edo interesgarria izan daitekeenean."@eu,
-        "Sinala lugares relevantes aos que un determinado lugar pode estar próximo e cuxa proximidade pode ser útil ou interesante para o turista."@gl ;
-    sh:name "a prop de"@ca,
-        "a prop de"@ca-valencia,
-        "near to"@en,
-        "cerca de"@es,
-        "honetatik hurbil"@eu,
-        "preto de"@gl ;
-    sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path :nearTo .
 
 <https://astrea.linkeddata.es/shapes#c9e89b65702dfedf23fc9495d8572104> a sh:PropertyShape ;
     rdfs:label "Lloc geogràficament definit on les persones que reben un servei turístic es reuneixen per iniciar, coordinar o desenvolupar una activitat"@ca,
@@ -15419,6 +15921,36 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "URL"@gl ;
     sh:nodeKind sh:Literal ;
     sh:path :url ;
+    sh:pattern ".*" .
+
+<https://astrea.linkeddata.es/shapes#ff5dc65c0ec67f92cb3785c8126d22b9> a sh:PropertyShape ;
+    rdfs:label "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca,
+        "desnivell positiu"@ca,
+        "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca-valencia,
+        "desnivell positiu"@ca-valencia,
+        "Difference in height that is gained when ascending from a lower point to a higher one along a route, path, or terrain."@en,
+        "uphill elevation"@en,
+        "Diferencia de altura que se gana al ascender desde un punto más bajo hasta uno más alto en un recorrido, ruta o terreno."@es,
+        "desnivel positivo"@es,
+        "Ibilbide, bide edo lur-eremu batean puntu baxuago batetik altuago batera igotzean irabazten den altuera-aldea."@eu,
+        "goranzko desnibela"@eu,
+        "Diferenza de altura que se gaña ao ascender desde un punto máis baixo ata un máis alto nun percorrido, ruta ou terreo."@gl,
+        "desnivel positivo"@gl ;
+    sh:datatype xsd:string ;
+    sh:description "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca,
+        "Diferència d'altura que es guanya en pujar des d'un punt més baix fins a un de més alt en un recorregut, ruta o terreny."@ca-valencia,
+        "Difference in height that is gained when ascending from a lower point to a higher one along a route, path, or terrain."@en,
+        "Diferencia de altura que se gana al ascender desde un punto más bajo hasta uno más alto en un recorrido, ruta o terreno."@es,
+        "Ibilbide, bide edo lur-eremu batean puntu baxuago batetik altuago batera igotzean irabazten den altuera-aldea."@eu,
+        "Diferenza de altura que se gaña ao ascender desde un punto máis baixo ata un máis alto nun percorrido, ruta ou terreo."@gl ;
+    sh:name "desnivell positiu"@ca,
+        "desnivell positiu"@ca-valencia,
+        "uphill elevation"@en,
+        "desnivel positivo"@es,
+        "goranzko desnibela"@eu,
+        "desnivel positivo"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :uphillElevation ;
     sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#1adf3e737243ea82cefc84b346f7092e> a sh:PropertyShape ;
@@ -15537,6 +16069,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:Literal ;
     sh:path :publicAccess ;
     sh:pattern "true|false|0|1" .
+
+<https://astrea.linkeddata.es/shapes#be041322bb625de26387461f1dfd698f> a sh:PropertyShape ;
+    rdfs:label "Temps estimat de durada de l'element descrit."@ca,
+        "durada"@ca,
+        "Temps estimat de durada de l'element descrit."@ca-valencia,
+        "durada"@ca-valencia,
+        "The estimated length of time that the described element lasts."@en,
+        "duration"@en,
+        "Tiempo estimado que dura el elemento descrito."@es,
+        "duración"@es,
+        "Deskribatutako elementuaren iraupen zenbatetsia."@eu,
+        "iraupena"@eu,
+        "Tempo estimado que dura o elemento descrito."@gl,
+        "duración"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Temps estimat de durada de l'element descrit."@ca,
+        "Temps estimat de durada de l'element descrit."@ca-valencia,
+        "The estimated length of time that the described element lasts."@en,
+        "Tiempo estimado que dura el elemento descrito."@es,
+        "Deskribatutako elementuaren iraupen zenbatetsia."@eu,
+        "Tempo estimado que dura o elemento descrito."@gl ;
+    sh:name "durada"@ca,
+        "durada"@ca-valencia,
+        "duration"@en,
+        "duración"@es,
+        "iraupena"@eu,
+        "duración"@gl ;
+    sh:nodeKind sh:Literal ;
+    sh:path :duration .
 
 <https://astrea.linkeddata.es/shapes#c24cb9df25e1170f1c5e5ac8879be686> a sh:PropertyShape ;
     rdfs:label "Despeses o serveis addicionals que no estan coberts pel cost total d'un servei turístic."@ca,
@@ -15774,35 +16335,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :hasTourismOrRelatedFacility .
 
-<https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353> a sh:PropertyShape ;
-    rdfs:label "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca,
-        "classificació addicional"@ca,
-        "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca-valencia,
-        "classificació addicional"@ca-valencia,
-        "Supplementary values to represent specific internal or proprietary classifications that are not formally included in the model."@en,
-        "additional classification"@en,
-        "Valores complementarios para representar clasificaciones internas o propias específicas que no están incluidas formalmente en el modelo."@es,
-        "clasificación adicional"@es,
-        "Ereduan formalki jasota ez dauden barne-sailkapen edo sailkapen propio zehatzak adierazteko balio osagarriak."@eu,
-        "sailkapen gehigarria"@eu,
-        "Valores complementarios para representar clasificacións internas ou propias específicas que non están incluídas formalmente no modelo."@gl,
-        "clasificación adicional"@gl ;
-    sh:datatype rdf:langString ;
-    sh:description "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca,
-        "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca-valencia,
-        "Supplementary values to represent specific internal or proprietary classifications that are not formally included in the model."@en,
-        "Valores complementarios para representar clasificaciones internas o propias específicas que no están incluidas formalmente en el modelo."@es,
-        "Ereduan formalki jasota ez dauden barne-sailkapen edo sailkapen propio zehatzak adierazteko balio osagarriak."@eu,
-        "Valores complementarios para representar clasificacións internas ou propias específicas que non están incluídas formalmente no modelo."@gl ;
-    sh:maxCount 1 ;
-    sh:name "classificació addicional"@ca,
-        "classificació addicional"@ca-valencia,
-        "additional classification"@en,
-        "clasificación adicional"@es,
-        "sailkapen gehigarria"@eu,
-        "clasificación adicional"@gl ;
-    sh:path :additionalClassification .
-
 <https://astrea.linkeddata.es/shapes#caf70a72236e56bbf0d60bbbeb704bf2> a sh:PropertyShape ;
     rdfs:label "Col·lecció de punts d'interès de referència associats a la realització d'una ruta o servei turístic."@ca,
         "itinerari"@ca,
@@ -15860,6 +16392,35 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         "ten recoñecemento"@gl ;
     sh:nodeKind sh:BlankNodeOrIRI ;
     sh:path :hasAcknowledgement .
+
+<https://astrea.linkeddata.es/shapes#a6cb48e1f1292236d8008d08a3dfa353> a sh:PropertyShape ;
+    rdfs:label "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca,
+        "classificació addicional"@ca,
+        "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca-valencia,
+        "classificació addicional"@ca-valencia,
+        "Supplementary values to represent specific internal or proprietary classifications that are not formally included in the model."@en,
+        "additional classification"@en,
+        "Valores complementarios para representar clasificaciones internas o propias específicas que no están incluidas formalmente en el modelo."@es,
+        "clasificación adicional"@es,
+        "Ereduan formalki jasota ez dauden barne-sailkapen edo sailkapen propio zehatzak adierazteko balio osagarriak."@eu,
+        "sailkapen gehigarria"@eu,
+        "Valores complementarios para representar clasificacións internas ou propias específicas que non están incluídas formalmente no modelo."@gl,
+        "clasificación adicional"@gl ;
+    sh:datatype rdf:langString ;
+    sh:description "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca,
+        "Valors complementaris per representar classificacions internes o pròpies específiques que no estan incloses formalment en el model."@ca-valencia,
+        "Supplementary values to represent specific internal or proprietary classifications that are not formally included in the model."@en,
+        "Valores complementarios para representar clasificaciones internas o propias específicas que no están incluidas formalmente en el modelo."@es,
+        "Ereduan formalki jasota ez dauden barne-sailkapen edo sailkapen propio zehatzak adierazteko balio osagarriak."@eu,
+        "Valores complementarios para representar clasificacións internas ou propias específicas que non están incluídas formalmente no modelo."@gl ;
+    sh:maxCount 1 ;
+    sh:name "classificació addicional"@ca,
+        "classificació addicional"@ca-valencia,
+        "additional classification"@en,
+        "clasificación adicional"@es,
+        "sailkapen gehigarria"@eu,
+        "clasificación adicional"@gl ;
+    sh:path :additionalClassification .
 
 <https://astrea.linkeddata.es/shapes#ad61bf66761b98466c56cd4aaed0db52> a sh:PropertyShape ;
     rdfs:label "Instal·lació turística o vinculada amb què es relaciona una proposta especial o un servei turístic."@ca,
