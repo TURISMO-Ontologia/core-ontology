@@ -219,9 +219,6 @@
       <root>
         <mxCell id="JuoWmsIPhFJ_dWQABLtc-0" />
         <mxCell id="JuoWmsIPhFJ_dWQABLtc-1" parent="JuoWmsIPhFJ_dWQABLtc-0" />
-        <mxCell id="LVJCrJYEI1J5U4zU-gEs-0" parent="JuoWmsIPhFJ_dWQABLtc-1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];dashed=1;align=left;" value="additional classification&lt;br&gt;(clasificación adicional)" vertex="1">
-          <mxGeometry height="30" width="200" x="520.31" y="-550" as="geometry" />
-        </mxCell>
         <mxCell id="miCwyxtUTzGL4PBKfEeP-0" edge="1" parent="JuoWmsIPhFJ_dWQABLtc-1" source="miCwyxtUTzGL4PBKfEeP-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endArrow=none;endFill=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">

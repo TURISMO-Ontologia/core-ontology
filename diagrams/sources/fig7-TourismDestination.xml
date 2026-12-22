@@ -201,9 +201,6 @@
             <mxPoint x="-426" y="385" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="2jwTTuHFAlKBKIz88pB3-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="&lt;div&gt;Destination experience&lt;/div&gt;&lt;div&gt;(Experiencia en destino)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="32" width="140" x="440" y="474" as="geometry" />
-        </mxCell>
         <mxCell id="2jwTTuHFAlKBKIz88pB3-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;snapToPoint=1;points=[[0.1,0],[0.2,0],[0.3,0],[0.4,0],[0.5,0],[0.6,0],[0.7,0],[0.8,0],[0.9,0],[0,0.1],[0,0.3],[0,0.5],[0,0.7],[0,0.9],[0.1,1],[0.2,1],[0.3,1],[0.4,1],[0.5,1],[0.6,1],[0.7,1],[0.8,1],[0.9,1],[1,0.1],[1,0.3],[1,0.5],[1,0.7],[1,0.9]];" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Event&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;(Evento)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="32" width="66" x="585" y="474" as="geometry" />
         </mxCell>
@@ -232,16 +229,6 @@
             </Array>
             <mxPoint x="570" y="460" as="sourcePoint" />
             <mxPoint x="552" y="488" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="2jwTTuHFAlKBKIz88pB3-31" edge="1" parent="1" source="2jwTTuHFAlKBKIz88pB3-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;" target="2jwTTuHFAlKBKIz88pB3-16">
-          <mxGeometry relative="1" x="-0.2104" as="geometry">
-            <Array as="points">
-              <mxPoint x="618" y="460" />
-              <mxPoint x="524" y="460" />
-            </Array>
-            <mxPoint x="760" y="360" as="sourcePoint" />
-            <mxPoint x="830" y="460" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="2jwTTuHFAlKBKIz88pB3-32" edge="1" parent="1" source="2jwTTuHFAlKBKIz88pB3-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="2jwTTuHFAlKBKIz88pB3-24">
