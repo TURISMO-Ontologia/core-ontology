@@ -7,6 +7,7 @@
 
 ex:ChurreriaSanLorenzo a estur:ChurroShop ;
   estur:name "Churrería San Lorenzo"@es ;
+  estur:averagePricePerPerson "5"^^xsd:float ;
   estur:hasLocation ex:ChurreriaSanLorenzoLocation .
 
 ex:ChurreriaSanLorenzoLocation a estur:Location ;
