@@ -2707,9 +2707,9 @@ It is possible that this annotation property is taken out in the future from the
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#OldTown"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Park"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Quarter"/>
                     <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Square"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#UrbanPark"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
@@ -10636,15 +10636,10 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:comment xml:lang="ca-es-valencia">Terreny on es cultiven espècies vegetals, amb la possible incorporació d&apos;altres elements com ara fonts, escultures o zones de lleure.</rdfs:comment>
         <rdfs:comment xml:lang="gl">Terreo onde se cultivan especies vexetais, coa posible incorporación doutros elementos como fontes, esculturas ou zonas de lecer.</rdfs:comment>
         <rdfs:label xml:lang="en">Garden</rdfs:label>
-        <rdfs:label xml:lang="eu">Hiri-parkea</rdfs:label>
         <rdfs:label xml:lang="ca">Jardí</rdfs:label>
         <rdfs:label xml:lang="ca-es-valencia">Jardí</rdfs:label>
         <rdfs:label xml:lang="es">Jardín</rdfs:label>
         <rdfs:label xml:lang="eu">Lorategia</rdfs:label>
-        <rdfs:label xml:lang="ca">Parc urbà</rdfs:label>
-        <rdfs:label xml:lang="ca-es-valencia">Parc urbà</rdfs:label>
-        <rdfs:label xml:lang="gl">Parque urbano</rdfs:label>
-        <rdfs:label xml:lang="en">Urban park</rdfs:label>
         <rdfs:label xml:lang="gl">Xardín</rdfs:label>
         <skos:altLabel xml:lang="es">Parque urbano</skos:altLabel>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
@@ -12537,40 +12532,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-es-valencia">Paqueteria i missatgeria</rdfs:label>
         <rdfs:label xml:lang="es">Paquetería y mensajería</rdfs:label>
         <rdfs:label xml:lang="en">Parcel and courier</rdfs:label>
-        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
-    </owl:Class>
-    
-
-
-    <!-- https://ontologia.segittur.es/turismo/def/core#Park -->
-
-    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#Park">
-        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">An area set aside for lawns, gardens and trees, featuring a variety of decorative features, for the enjoyment of its residents.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Belardi, lorategi eta zuhaitzetarako erreserbatutako eremua, hainbat apaingarri dituena, bizilagunen gozamenerako.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Espacio que se dedica a praderas, jardines y arbolado, con ornamentos diversos, para el esparcimiento de sus habitantes.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Una zona reservada per a gespa, jardins i arbres, amb diversos elements decoratius, per al gaudi dels seus residents.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-es-valencia">Una zona reservada per a gespa, jardins i arbres, amb diversos elements decoratius, per al gaudi dels seus residents.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Unha zona reservada para céspede, xardíns e árbores, que presenta unha variedade de elementos decorativos, para o desfrute dos seus residentes.</rdfs:comment>
-        <rdfs:label xml:lang="ca">Parc</rdfs:label>
-        <rdfs:label xml:lang="ca-es-valencia">Parc</rdfs:label>
-        <rdfs:label xml:lang="en">Park</rdfs:label>
-        <rdfs:label xml:lang="eu">Parkea</rdfs:label>
-        <rdfs:label xml:lang="es">Parque</rdfs:label>
-        <rdfs:label xml:lang="gl">Parque</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
@@ -16196,6 +16157,40 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="ca-es-valencia">Celler subterrani</rdfs:label>
         <rdfs:label xml:lang="eu">Lurpeko upategia</rdfs:label>
         <rdfs:label xml:lang="en">Underground wine cellar</rdfs:label>
+        <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
+    </owl:Class>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#UrbanPark -->
+
+    <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#UrbanPark">
+        <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#historicalOrCulturalResourceContains"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#HistoricalOrCulturalResource"/>
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrRelatedFacility"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An area set aside for lawns, gardens and trees, featuring a variety of decorative features, for the enjoyment of its residents.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Belardi, lorategi eta zuhaitzetarako erreserbatutako eremua, hainbat apaingarri dituena, bizilagunen gozamenerako.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Espacio que se dedica a praderas, jardines y arbolado, con ornamentos diversos, para el esparcimiento de sus habitantes.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Una zona reservada per a gespa, jardins i arbres, amb diversos elements decoratius, per al gaudi dels seus residents.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-es-valencia">Una zona reservada per a gespa, jardins i arbres, amb diversos elements decoratius, per al gaudi dels seus residents.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Unha zona reservada para céspede, xardíns e árbores, que presenta unha variedade de elementos decorativos, para o desfrute dos seus residentes.</rdfs:comment>
+        <rdfs:label xml:lang="eu">Hiri-parkea</rdfs:label>
+        <rdfs:label xml:lang="ca">Parc urbá</rdfs:label>
+        <rdfs:label xml:lang="es">Parque urbano</rdfs:label>
+        <rdfs:label xml:lang="gl">Parque urbano</rdfs:label>
+        <rdfs:label xml:lang="en">Urban park</rdfs:label>
+        <rdfs:label xml:lang="ca-es-valencia">Parc urbá</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</estur-annot:visibleResource>
     </owl:Class>
     
