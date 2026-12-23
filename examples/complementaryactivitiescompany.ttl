@@ -10,7 +10,7 @@ ex:AlmazaraX a estur:ComplementaryActivitiesCompany ;
   estur:name "Almazara-X"@es ;
   estur:hasContactPoint ex:AlmazaraXContacto ;
   estur:hasTourismOrRelatedFacility ex:AlmazaraUbeda , ex:OlivarLomaUbeda ;
-  estur:offers ex:ExperienciaAceiteUbeda ;
+  estur:tourismOrganisationOffers ex:ExperienciaAceiteUbeda ;
   estur:hasSocialMediaProfile ex:AlmazaraXInstagram , ex:AlmazaraXPerfilX ;
   estur:hasAcknowledgement ex:AlmazaraXCertificacionEcologica , ex:AlmazaraXProductoProximidad .
 
