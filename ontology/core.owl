@@ -3115,43 +3115,6 @@ It is possible that this annotation property is taken out in the future from the
     
 
 
-    <!-- https://ontologia.segittur.es/turismo/def/core#offers -->
-
-    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#offers">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#SpecialOffer"/>
-                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:range>
-        <rdfs:comment xml:lang="es">Asociación de una organización o destino turístico con los eventos, propuestas especiales y/o servicios turísticos que estos ponen a disposición de los turistas.</rdfs:comment>
-        <rdfs:comment xml:lang="gl">Asociación dunha organización ou destino turístico cos eventos, propostas especiais e/ou servizos turísticos que poñen á disposición dos turistas.</rdfs:comment>
-        <rdfs:comment xml:lang="ca">Associació d&apos;una organització o destinació turística amb els esdeveniments, propostes especials i/o serveis turístics que posen a disposició dels turistes.</rdfs:comment>
-        <rdfs:comment xml:lang="ca-valencia">Associació d&apos;una organització o destinació turística amb els esdeveniments, propostes especials i/o servicis turístics que posen a disposició dels turistes.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Association of a tourism organisation or destination with the events, special offers and tourism services that they provide to tourists.</rdfs:comment>
-        <rdfs:comment xml:lang="eu">Erakunde edo helmuga turistiko bat turisten eskura jartzen dituen ekitaldiekin, proposamen bereziekin eta/edo turismo-zerbitzuekin lotzea.</rdfs:comment>
-        <rdfs:label xml:lang="eu">eskaintzen du</rdfs:label>
-        <rdfs:label xml:lang="ca">ofereix</rdfs:label>
-        <rdfs:label xml:lang="ca-valencia">oferix</rdfs:label>
-        <rdfs:label xml:lang="en">offers</rdfs:label>
-        <rdfs:label xml:lang="es">ofrece</rdfs:label>
-        <rdfs:label xml:lang="gl">ofrece</rdfs:label>
-        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
-    </owl:ObjectProperty>
-    
-
-
     <!-- https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource -->
 
     <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#offersGastronomicResource">
@@ -3892,6 +3855,68 @@ It is possible that this annotation property is taken out in the future from the
         <rdfs:label xml:lang="ca">especialitat de la visita guiada</rdfs:label>
         <rdfs:label xml:lang="ca-valencia">especialitat de la visita guiada</rdfs:label>
         <rdfs:label xml:lang="en">tour specialty</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers -->
+
+    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TicketOrEntrance"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Tour"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TransportService"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment xml:lang="es">Asociación de un destino turístico con los eventos, visitas guiadas, servicios de transporte tickets o entradas y/o experiencias en destino que pone a disposición de los turistas.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Asociación dun destino turístico cos eventos, visitas guiadas, servizos de transporte, billetes ou entradas e/ou experiencias no destino que pon á disposición dos turistas.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Associació d&apos;una destinació turística amb els esdeveniments, visites guiades, serveis de transport, tiquets o entrades i/o experiències a la destinació que posa a disposició dels turistes.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Associació d&apos;una destinació turística amb els esdeveniments, visites guiades, servicis de transport, tiquets o entrades i/o experiències en la destinació que posa a disposició dels turistes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Association of a tourism destination with the events, guided tours, transport services, tickets or admission passes, and/or destination experiences that it makes available to tourists.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Turismo-helmuga batek turisten eskura jartzen dituen ekitaldiekin, bisita gidatuekin, garraio-zerbitzuekin, txartelekin edo sarrerekin eta/edo helmugako esperientziekin duen lotura.</rdfs:comment>
+        <rdfs:label xml:lang="ca">destinació turística ofereix</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">destinació turística oferix</rdfs:label>
+        <rdfs:label xml:lang="es">destino turístico ofrece</rdfs:label>
+        <rdfs:label xml:lang="gl">destino turístico ofrece</rdfs:label>
+        <rdfs:label xml:lang="en">tourism destination offers</rdfs:label>
+        <rdfs:label xml:lang="eu">turismo-helmugak eskaintzen ditu</rdfs:label>
+        <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers -->
+
+    <owl:ObjectProperty rdf:about="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers">
+        <rdfs:domain rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#SpecialOffer"/>
+                    <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment xml:lang="es">Asociación de una organización turística con los eventos, propuestas especiales y/o servicios turísticos que estos ponen a disposición de los turistas.</rdfs:comment>
+        <rdfs:comment xml:lang="gl">Asociación dunha organización turística cos eventos, propostas especiais e/ou servizos turísticos que poñen á disposición dos turistas.</rdfs:comment>
+        <rdfs:comment xml:lang="ca">Associació d&apos;una organització turística amb els esdeveniments, propostes especials i/o serveis turístics que posen a disposició dels turistes.</rdfs:comment>
+        <rdfs:comment xml:lang="ca-valencia">Associació d&apos;una organització turística amb els esdeveniments, propostes especials i/o servicis turístics que posen a disposició dels turistes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Association of a tourism organisation with the events, special offers and tourism services that they provide to tourists.</rdfs:comment>
+        <rdfs:comment xml:lang="eu">Turismo-erakunde batek turistei eskaintzen dizkien ekitaldiekin, eskaintza bereziekin eta turismo-zerbitzuekin duen lotura.</rdfs:comment>
+        <rdfs:label xml:lang="ca">organització turística ofereix</rdfs:label>
+        <rdfs:label xml:lang="ca-valencia">organització turística oferix</rdfs:label>
+        <rdfs:label xml:lang="es">organización turística ofrece</rdfs:label>
+        <rdfs:label xml:lang="gl">organización turística ofrece</rdfs:label>
+        <rdfs:label xml:lang="en">tourism organisation offers</rdfs:label>
+        <rdfs:label xml:lang="eu">turismo-erakundeak eskaintzen ditu</rdfs:label>
         <estur-annot:presentationOrderCategory>other</estur-annot:presentationOrderCategory>
     </owl:ObjectProperty>
     
@@ -9263,7 +9288,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
@@ -11231,7 +11256,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#ItineraryElement -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#ItineraryElement">
-        <rdfs:subClassOf rdf:nodeID="genid816"/>
+        <rdfs:subClassOf rdf:nodeID="genid819"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
@@ -11288,7 +11313,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="en">Itinerary element</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid816">
+    <owl:Restriction rdf:nodeID="genid819">
         <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
         <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
         <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
@@ -11296,7 +11321,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid816"/>
+        <owl:annotatedTarget rdf:nodeID="genid819"/>
         <estur-annot:tooltip xml:lang="es">Describe la navegación paso a paso</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Describe the journey step by step</estur-annot:tooltip>
     </owl:Axiom>
@@ -12605,7 +12630,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TransportService"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -13791,7 +13816,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#FoodAndBeverageService"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -15154,14 +15179,14 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Tour"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourSpecialty"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourSpecialty"/>
-                <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Tour"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -15219,22 +15244,24 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismDestinationOffers"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TicketOrEntrance"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Tour"/>
+                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TransportService"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTourismDestination"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismDestination"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -15332,7 +15359,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#HolidayPackage"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -15486,23 +15513,22 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTo"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:allValuesFrom>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#SpecialOffer"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
                         </owl:unionOf>
                     </owl:Class>
                 </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#relatedTo"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismEntity"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -15514,12 +15540,11 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offers"/>
+                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#tourismOrganisationOffers"/>
                 <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
                 <owl:onClass>
                     <owl:Class>
                         <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#DestinationExperience"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#Event"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#SpecialOffer"/>
                             <rdf:Description rdf:about="https://ontologia.segittur.es/turismo/def/core#TourismService"/>
