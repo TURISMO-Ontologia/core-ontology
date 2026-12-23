@@ -9597,12 +9597,6 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#offeredBy"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#TourismOrganisation"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#pace"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
             </owl:Restriction>
@@ -11237,7 +11231,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <!-- https://ontologia.segittur.es/turismo/def/core#ItineraryElement -->
 
     <owl:Class rdf:about="https://ontologia.segittur.es/turismo/def/core#ItineraryElement">
-        <rdfs:subClassOf rdf:nodeID="genid817"/>
+        <rdfs:subClassOf rdf:nodeID="genid816"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#refPointOfInterest"/>
@@ -11294,7 +11288,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:label xml:lang="en">Itinerary element</rdfs:label>
         <estur-annot:visibleResource rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</estur-annot:visibleResource>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid817">
+    <owl:Restriction rdf:nodeID="genid816">
         <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#hasDescription"/>
         <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
         <owl:onClass rdf:resource="https://ontologia.segittur.es/turismo/def/core#Description"/>
@@ -11302,7 +11296,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://ontologia.segittur.es/turismo/def/core#ItineraryElement"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid817"/>
+        <owl:annotatedTarget rdf:nodeID="genid816"/>
         <estur-annot:tooltip xml:lang="es">Describe la navegación paso a paso</estur-annot:tooltip>
         <estur-annot:tooltip xml:lang="en">Describe the journey step by step</estur-annot:tooltip>
     </owl:Axiom>
