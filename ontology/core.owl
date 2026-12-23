@@ -8512,7 +8512,7 @@ tourism organisations, tourism or related facilities, tourism resources and serv
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://ontologia.segittur.es/turismo/def/core#onSite"/>
-                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Location"/>
+                <owl:allValuesFrom rdf:resource="https://ontologia.segittur.es/turismo/def/core#Place"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="eu">Leku, ekitaldi edo erakunde batek erreserba egiteko eskura jartzen dituen bitartekoak edo plataformak.</rdfs:comment>
