@@ -55,10 +55,10 @@ ex:ChurreriaSanLorenzoHorarioDomingo a estur:DailyOpeningHours ;
 
 ex:Franja0700a1200 a estur:TimeSlot ;
   rdfs:label "De 7:00 a 12:00"@es ;
-  estur:opensAt "07:00:00"^^xsd:time ;
-  estur:closesAt "12:00:00"^^xsd:time .
+  estur:opensAt "07:00:00" ;
+  estur:closesAt "12:00:00" .
 
 ex:Franja0700a1400 a estur:TimeSlot ;
   rdfs:label "De 7:00 a 14:00"@es ;
-  estur:opensAt "07:00:00"^^xsd:time ;
-  estur:closesAt "14:00:00"^^xsd:time .
+  estur:opensAt "07:00:00" ;
+  estur:closesAt "14:00:00" .
